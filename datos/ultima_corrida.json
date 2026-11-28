@@ -1,12 +1,12 @@
 {
   "corregidas": 0,
-  "descartadas": 1173,
-  "errores": 1,
-  "fin": "2026-11-28T03:56:47-04:00",
+  "descartadas": 1180,
+  "errores": 0,
+  "fin": "2026-11-28T16:12:30-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 1,
-      "leidos": 1,
+      "descartados": 38,
+      "leidos": 38,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -47,14 +47,14 @@
       "repetidos": 2
     },
     "diariolibre_portada": {
-      "descartados": 29,
-      "leidos": 29,
+      "descartados": 41,
+      "leidos": 41,
       "nuevos": 0,
       "repetidos": 0
     },
     "diariolibre_sitemap": {
-      "descartados": 446,
-      "leidos": 453,
+      "descartados": 404,
+      "leidos": 411,
       "nuevos": 0,
       "repetidos": 7
     },
@@ -77,9 +77,9 @@
       "repetidos": 10
     },
     "eldia": {
-      "descartados": 14,
+      "descartados": 15,
       "leidos": 15,
-      "nuevos": 1,
+      "nuevos": 0,
       "repetidos": 0
     },
     "eldinero": {
@@ -101,8 +101,8 @@
       "repetidos": 1
     },
     "hoy_portada": {
-      "descartados": 71,
-      "leidos": 71,
+      "descartados": 73,
+      "leidos": 73,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -119,8 +119,8 @@
       "repetidos": 2
     },
     "listin_sitemap": {
-      "descartados": 246,
-      "leidos": 248,
+      "descartados": 233,
+      "leidos": 235,
       "nuevos": 0,
       "repetidos": 2
     },
@@ -137,7 +137,10 @@
       "repetidos": 0
     },
     "panorama": {
-      "error": "HTTPError: 415 Client Error: Unsupported Media Type for url: https://panorama.com.do/feed/"
+      "descartados": 10,
+      "leidos": 10,
+      "nuevos": 0,
+      "repetidos": 0
     },
     "proconsumidor_noticias": {
       "descartados": 0,
@@ -176,8 +179,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-11-28T03:56:17-04:00",
-  "nuevas": 1,
+  "inicio": "2026-11-28T16:12:11-04:00",
+  "nuevas": 0,
   "repetidas": 118,
   "total_historial": 414
 }
