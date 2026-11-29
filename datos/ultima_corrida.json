@@ -1,12 +1,12 @@
 {
   "corregidas": 0,
-  "descartadas": 1180,
+  "descartadas": 1067,
   "errores": 0,
-  "fin": "2026-11-28T16:12:30-04:00",
+  "fin": "2026-11-29T03:36:33-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 38,
-      "leidos": 38,
+      "descartados": 8,
+      "leidos": 8,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -35,10 +35,10 @@
       "repetidos": 0
     },
     "diariolibre_actualidad": {
-      "descartados": 29,
+      "descartados": 30,
       "leidos": 30,
       "nuevos": 0,
-      "repetidos": 1
+      "repetidos": 0
     },
     "diariolibre_economia": {
       "descartados": 28,
@@ -47,16 +47,16 @@
       "repetidos": 2
     },
     "diariolibre_portada": {
-      "descartados": 41,
-      "leidos": 41,
+      "descartados": 50,
+      "leidos": 50,
       "nuevos": 0,
       "repetidos": 0
     },
     "diariolibre_sitemap": {
-      "descartados": 404,
-      "leidos": 411,
+      "descartados": 346,
+      "leidos": 351,
       "nuevos": 0,
-      "repetidos": 7
+      "repetidos": 5
     },
     "diariosalud": {
       "descartados": 12,
@@ -101,8 +101,8 @@
       "repetidos": 1
     },
     "hoy_portada": {
-      "descartados": 73,
-      "leidos": 73,
+      "descartados": 74,
+      "leidos": 74,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -119,10 +119,10 @@
       "repetidos": 2
     },
     "listin_sitemap": {
-      "descartados": 233,
-      "leidos": 235,
-      "nuevos": 0,
-      "repetidos": 2
+      "descartados": 197,
+      "leidos": 198,
+      "nuevos": 1,
+      "repetidos": 0
     },
     "ndigital": {
       "descartados": 14,
@@ -179,8 +179,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-11-28T16:12:11-04:00",
-  "nuevas": 0,
-  "repetidas": 118,
-  "total_historial": 414
+  "inicio": "2026-11-29T03:36:12-04:00",
+  "nuevas": 1,
+  "repetidas": 113,
+  "total_historial": 415
 }
