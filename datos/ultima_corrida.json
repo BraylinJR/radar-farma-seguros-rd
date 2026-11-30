@@ -1,12 +1,12 @@
 {
   "corregidas": 0,
-  "descartadas": 1094,
-  "errores": 0,
-  "fin": "2026-11-29T16:37:33-04:00",
+  "descartadas": 997,
+  "errores": 1,
+  "fin": "2026-11-30T04:34:55-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 57,
-      "leidos": 57,
+      "descartados": 8,
+      "leidos": 8,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -43,26 +43,26 @@
     "diariolibre_economia": {
       "descartados": 28,
       "leidos": 30,
-      "nuevos": 1,
-      "repetidos": 1
+      "nuevos": 0,
+      "repetidos": 2
     },
     "diariolibre_portada": {
-      "descartados": 66,
-      "leidos": 67,
-      "nuevos": 1,
+      "descartados": 42,
+      "leidos": 42,
+      "nuevos": 0,
       "repetidos": 0
     },
     "diariolibre_sitemap": {
-      "descartados": 317,
-      "leidos": 320,
+      "descartados": 297,
+      "leidos": 300,
       "nuevos": 0,
       "repetidos": 3
     },
     "diariosalud": {
-      "descartados": 12,
+      "descartados": 14,
       "leidos": 16,
       "nuevos": 0,
-      "repetidos": 4
+      "repetidos": 2
     },
     "digemaps_alertas": {
       "descartados": 0,
@@ -77,16 +77,13 @@
       "repetidos": 10
     },
     "eldia": {
-      "descartados": 15,
-      "leidos": 15,
-      "nuevos": 0,
-      "repetidos": 0
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://eldia.com.do/feed/"
     },
     "eldinero": {
-      "descartados": 19,
+      "descartados": 20,
       "leidos": 20,
       "nuevos": 0,
-      "repetidos": 1
+      "repetidos": 0
     },
     "elnuevodiario": {
       "descartados": 10,
@@ -101,8 +98,8 @@
       "repetidos": 1
     },
     "hoy_portada": {
-      "descartados": 74,
-      "leidos": 74,
+      "descartados": 73,
+      "leidos": 73,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -113,15 +110,15 @@
       "repetidos": 3
     },
     "listin_la_republica": {
-      "descartados": 98,
-      "leidos": 100,
+      "descartados": 97,
+      "leidos": 99,
       "nuevos": 0,
       "repetidos": 2
     },
     "listin_sitemap": {
-      "descartados": 188,
-      "leidos": 189,
-      "nuevos": 0,
+      "descartados": 198,
+      "leidos": 200,
+      "nuevos": 1,
       "repetidos": 1
     },
     "ndigital": {
@@ -179,8 +176,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-11-29T16:37:14-04:00",
-  "nuevas": 2,
-  "repetidas": 111,
-  "total_historial": 417
+  "inicio": "2026-11-30T04:34:25-04:00",
+  "nuevas": 1,
+  "repetidas": 109,
+  "total_historial": 418
 }
