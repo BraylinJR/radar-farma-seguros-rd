@@ -1,12 +1,12 @@
 {
   "corregidas": 0,
-  "descartadas": 997,
-  "errores": 1,
-  "fin": "2026-11-30T04:34:55-04:00",
+  "descartadas": 1062,
+  "errores": 0,
+  "fin": "2026-11-30T22:21:55-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 8,
-      "leidos": 8,
+      "descartados": 0,
+      "leidos": 0,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -41,22 +41,22 @@
       "repetidos": 0
     },
     "diariolibre_economia": {
-      "descartados": 28,
+      "descartados": 29,
       "leidos": 30,
       "nuevos": 0,
-      "repetidos": 2
+      "repetidos": 1
     },
     "diariolibre_portada": {
-      "descartados": 42,
-      "leidos": 42,
+      "descartados": 60,
+      "leidos": 60,
       "nuevos": 0,
       "repetidos": 0
     },
     "diariolibre_sitemap": {
-      "descartados": 297,
-      "leidos": 300,
+      "descartados": 304,
+      "leidos": 306,
       "nuevos": 0,
-      "repetidos": 3
+      "repetidos": 2
     },
     "diariosalud": {
       "descartados": 14,
@@ -73,11 +73,14 @@
     "digemaps_noticias": {
       "descartados": 0,
       "leidos": 10,
-      "nuevos": 0,
-      "repetidos": 10
+      "nuevos": 1,
+      "repetidos": 9
     },
     "eldia": {
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://eldia.com.do/feed/"
+      "descartados": 15,
+      "leidos": 15,
+      "nuevos": 0,
+      "repetidos": 0
     },
     "eldinero": {
       "descartados": 20,
@@ -98,26 +101,26 @@
       "repetidos": 1
     },
     "hoy_portada": {
-      "descartados": 73,
-      "leidos": 73,
+      "descartados": 77,
+      "leidos": 77,
       "nuevos": 0,
       "repetidos": 0
     },
     "listin_economia": {
-      "descartados": 97,
+      "descartados": 98,
       "leidos": 100,
       "nuevos": 0,
-      "repetidos": 3
+      "repetidos": 2
     },
     "listin_la_republica": {
-      "descartados": 97,
-      "leidos": 99,
+      "descartados": 98,
+      "leidos": 100,
       "nuevos": 0,
       "repetidos": 2
     },
     "listin_sitemap": {
-      "descartados": 198,
-      "leidos": 200,
+      "descartados": 224,
+      "leidos": 226,
       "nuevos": 1,
       "repetidos": 1
     },
@@ -172,12 +175,12 @@
     "sisalril_noticias": {
       "descartados": 0,
       "leidos": 10,
-      "nuevos": 0,
-      "repetidos": 10
+      "nuevos": 1,
+      "repetidos": 9
     }
   },
-  "inicio": "2026-11-30T04:34:25-04:00",
-  "nuevas": 1,
-  "repetidas": 109,
-  "total_historial": 418
+  "inicio": "2026-11-30T22:21:34-04:00",
+  "nuevas": 3,
+  "repetidas": 104,
+  "total_historial": 421
 }
