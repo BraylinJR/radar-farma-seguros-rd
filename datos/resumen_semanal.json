@@ -1,15 +1,15 @@
 {
   "periodo": {
-    "inicio": "2026-11-23T00:00:00-04:00",
-    "fin": "2026-11-30T22:21:58-04:00",
-    "texto": "del 23 de noviembre de 2026 al 30 de noviembre de 2026"
+    "inicio": "2026-11-24T00:00:00-04:00",
+    "fin": "2026-12-01T22:48:40-04:00",
+    "texto": "del 24 de noviembre de 2026 al 1 de diciembre de 2026"
   },
-  "total": 66,
-  "de_medios": 54,
+  "total": 57,
+  "de_medios": 45,
   "de_organismos": 12,
   "por_prioridad": {
-    "alta": 4,
-    "media": 40,
+    "alta": 3,
+    "media": 32,
     "baja": 22
   },
   "alta": [
@@ -48,53 +48,37 @@
       "tipo": "noticia",
       "prioridad": "alta",
       "motivo": "Menciona «FONAMAT»"
-    },
-    {
-      "id": "cf137fb973dc",
-      "titulo": "Pro Consumidor decomisa productos peligrosos en negocios chinos",
-      "medio": "Diario Libre",
-      "enlace": "https://www.diariolibre.com/economia/negocios/2026/11/23/pro-consumidor-decomisa-productos-peligrosos-en-negocios-chinos/3729174",
-      "fecha": "2026-11-23T09:05:00-04:00",
-      "precision": "dia",
-      "tema": "Alertas sanitarias",
-      "tipo": "noticia",
-      "prioridad": "alta",
-      "motivo": "Menciona «registro sanitario»"
     }
   ],
   "por_sector": {
-    "Regulación y gobierno": 29,
-    "Seguros de salud (ARS)": 28,
-    "Laboratorios": 15,
-    "Seguros generales": 9,
-    "Farmacia": 2
+    "Regulación y gobierno": 28,
+    "Seguros de salud (ARS)": 22,
+    "Laboratorios": 14,
+    "Seguros generales": 7,
+    "Farmacia": 3
   },
   "por_tema": {
-    "Otros": 51,
+    "Otros": 45,
     "Regulación": 8,
-    "Alertas sanitarias": 4,
-    "Precios": 3
+    "Precios": 2,
+    "Alertas sanitarias": 2
   },
   "empresas_mas_mencionadas": [
     [
       "Pro Consumidor",
-      12
+      11
     ],
     [
       "SISALRIL",
       11
     ],
     [
-      "SeNaSa",
-      8
-    ],
-    [
       "ARS Semma",
       3
     ],
     [
-      "Ministerio de Salud Pública",
-      3
+      "SeNaSa",
+      2
     ],
     [
       "DIDA",
@@ -102,6 +86,10 @@
     ],
     [
       "Farmacia Carol",
+      2
+    ],
+    [
+      "Ministerio de Salud Pública",
       2
     ],
     [
@@ -120,11 +108,11 @@
   "medios_mas_activos": [
     [
       "Diario Libre",
-      13
+      11
     ],
     [
       "Listín Diario",
-      12
+      9
     ],
     [
       "Diario Salud",
@@ -135,11 +123,11 @@
       6
     ],
     [
-      "Acento",
-      6
+      "El Día",
+      4
     ],
     [
-      "El Día",
+      "Acento",
       4
     ],
     [
@@ -147,19 +135,31 @@
       3
     ],
     [
-      "Hoy",
-      3
-    ],
-    [
       "N Digital",
       3
     ],
     [
-      "Revista Mercado",
+      "Hoy",
       2
+    ],
+    [
+      "DIGEMAPS",
+      1
     ]
   ],
   "regulatorias": [
+    {
+      "id": "a33884fada81",
+      "titulo": "Pro Consumidor capacita a personal de El Salvador en protección al consumidor y vigilancia de mercados",
+      "medio": "Pro Consumidor",
+      "enlace": "https://proconsumidor.gob.do/pro-consumidor-capacita-a-personal-de-el-salvador-en-proteccion-al-consumidor-y-vigilancia-de-mercados/",
+      "fecha": "2026-12-01T12:32:16-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
     {
       "id": "dc9f1722724b",
       "titulo": "CECCOM y DIGEMAPS realizan mesa de trabajo para fortalecer estrategias conjuntas contra el comercio ilícito",
@@ -240,18 +240,6 @@
       "fecha": "2026-11-24T17:13:37-04:00",
       "precision": "dia",
       "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
-    },
-    {
-      "id": "123d832ea54f",
-      "titulo": "Pro Consumidor destruye más de 35 mil productos ilícitos decomisados en negocios chinos que ponían en riesgo la salud",
-      "medio": "Pro Consumidor",
-      "enlace": "https://proconsumidor.gob.do/pro-consumidor-destruye-mas-de-35-mil-productos-ilicitos-decomisados-en-negocios-chinos-que-ponian-en-riesgo-la-salud/",
-      "fecha": "2026-11-23T11:10:57-04:00",
-      "precision": "dia",
-      "tema": "Alertas sanitarias",
       "tipo": "noticia",
       "prioridad": "media",
       "motivo": "Noticia del sector"
