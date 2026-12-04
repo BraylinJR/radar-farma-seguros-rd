@@ -1,18 +1,30 @@
 {
   "periodo": {
-    "inicio": "2026-11-26T00:00:00-04:00",
-    "fin": "2026-12-03T03:36:39-04:00",
-    "texto": "del 26 de noviembre de 2026 al 3 de diciembre de 2026"
+    "inicio": "2026-11-27T00:00:00-04:00",
+    "fin": "2026-12-04T03:59:33-04:00",
+    "texto": "del 27 de noviembre de 2026 al 4 de diciembre de 2026"
   },
-  "total": 46,
-  "de_medios": 35,
+  "total": 38,
+  "de_medios": 27,
   "de_organismos": 11,
   "por_prioridad": {
     "alta": 3,
-    "media": 25,
-    "baja": 18
+    "media": 22,
+    "baja": 13
   },
   "alta": [
+    {
+      "id": "a357bba7eecd",
+      "titulo": "Pro Consumidor sanciona otros ocho negocios de capital chino: qué irregularidades encontró y dónde",
+      "medio": "Revista Mercado",
+      "enlace": "https://revistamercado.do/money-invest/daily-news/pro-consumidor-sanciona-otros-ocho-negocios-de-capital-chino-que-irregularidades-encontro-y-donde/?utm_source=rss&utm_medium=rss&utm_campaign=pro-consumidor-sanciona-otros-ocho-negocios-de-capital-chino-que-irregularidades-encontro-y-donde",
+      "fecha": "2026-12-03T15:45:14-04:00",
+      "precision": "dia",
+      "tema": "Regulación",
+      "tipo": "noticia",
+      "prioridad": "alta",
+      "motivo": "Menciona «registro sanitario»"
+    },
     {
       "id": "2337f2214a4f",
       "titulo": "El antes y el después de la seguridad social en RD",
@@ -36,72 +48,53 @@
       "tipo": "noticia",
       "prioridad": "alta",
       "motivo": "Menciona «registro sanitario»"
-    },
-    {
-      "id": "042ff48f15fe",
-      "titulo": "Elías Báez denuncia cobro indebido a paciente accidentado",
-      "medio": "Diario Libre",
-      "enlace": "https://www.diariolibre.com/actualidad/salud/2026/11/26/elias-baez-denuncia-cobro-indebido-a-paciente-accidentado/3732271",
-      "fecha": "2026-11-26T05:07:00-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "alta",
-      "motivo": "Menciona «FONAMAT»"
     }
   ],
   "por_sector": {
-    "Regulación y gobierno": 22,
-    "Seguros de salud (ARS)": 20,
-    "Laboratorios": 9,
-    "Farmacia": 5,
+    "Seguros de salud (ARS)": 18,
+    "Regulación y gobierno": 16,
+    "Laboratorios": 8,
+    "Farmacia": 6,
     "Seguros generales": 5
   },
   "por_tema": {
-    "Otros": 35,
-    "Regulación": 8,
-    "Alertas sanitarias": 2,
+    "Otros": 29,
+    "Regulación": 6,
+    "Lanzamientos": 1,
+    "Alertas sanitarias": 1,
     "Precios": 1
   },
   "empresas_mas_mencionadas": [
     [
       "SISALRIL",
-      9
-    ],
-    [
-      "Pro Consumidor",
       8
     ],
     [
       "SeNaSa",
-      4
+      7
     ],
     [
-      "ARS Semma",
-      3
-    ],
-    [
-      "DIDA",
-      2
+      "Pro Consumidor",
+      5
     ],
     [
       "DIGEMAPS",
       2
     ],
     [
+      "Seguros Crecer",
+      1
+    ],
+    [
+      "DIDA",
+      1
+    ],
+    [
       "Seguros Sura",
       1
     ],
     [
-      "Servicio Nacional de Salud",
-      1
-    ],
-    [
-      "CNSS",
-      1
-    ],
-    [
-      "CADOAR",
+      "ARS Semma",
       1
     ]
   ],
@@ -111,43 +104,67 @@
       9
     ],
     [
+      "SISALRIL",
+      7
+    ],
+    [
       "Listín Diario",
       6
     ],
     [
-      "Diario Salud",
-      5
-    ],
-    [
-      "SISALRIL",
-      5
-    ],
-    [
       "N Digital",
-      4
+      3
+    ],
+    [
+      "Diario Salud",
+      3
     ],
     [
       "elDinero",
-      3
-    ],
-    [
-      "Pro Consumidor",
-      3
-    ],
-    [
-      "El Día",
-      3
+      2
     ],
     [
       "DIGEMAPS",
       2
     ],
     [
-      "Hoy",
+      "Pro Consumidor",
       2
+    ],
+    [
+      "Revista Mercado",
+      1
+    ],
+    [
+      "El Nuevo Diario",
+      1
     ]
   ],
   "regulatorias": [
+    {
+      "id": "ff43ea288cda",
+      "titulo": "SISALRIL e IETS de Colombia intercambian experiencias para fortalecer la evaluación de dispositivos médicos",
+      "medio": "SISALRIL",
+      "enlace": "https://www.sisalril.gob.do/sisalril-e-iets-de-colombia-intercambian-experiencias-para-fortalecer-la-evaluacion-de-dispositivos-medicos/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-e-iets-de-colombia-intercambian-experiencias-para-fortalecer-la-evaluacion-de-dispositivos-medicos",
+      "fecha": "2026-12-03T09:01:48-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
+    {
+      "id": "de64b8ed256e",
+      "titulo": "SISALRIL orienta a miembros del Ejército en brigada de Villa Mella",
+      "medio": "SISALRIL",
+      "enlace": "https://www.sisalril.gob.do/sisalril-orienta-a-miembros-del-ejercito-en-brigada-de-villa-mella/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-orienta-a-miembros-del-ejercito-en-brigada-de-villa-mella",
+      "fecha": "2026-12-03T08:58:17-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
     {
       "id": "7fdfc6c4a496",
       "titulo": "DIGEMAPS reconoce la excelencia y el compromiso de colaboradores de la Dirección de Registro Sanitario",
@@ -216,18 +233,6 @@
       "fecha": "2026-11-27T10:25:14-04:00",
       "precision": "dia",
       "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
-    },
-    {
-      "id": "69111facfa60",
-      "titulo": "Pro Consumidor sanciona a otros ocho comercios de capital chino",
-      "medio": "Pro Consumidor",
-      "enlace": "https://proconsumidor.gob.do/pro-consumidor-sanciona-a-otros-ocho-comercios-de-capital-chino/",
-      "fecha": "2026-11-26T12:33:35-04:00",
-      "precision": "dia",
-      "tema": "Regulación",
       "tipo": "noticia",
       "prioridad": "media",
       "motivo": "Noticia del sector"
