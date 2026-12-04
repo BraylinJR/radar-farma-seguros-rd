@@ -1,16 +1,16 @@
 {
   "periodo": {
     "inicio": "2026-11-27T00:00:00-04:00",
-    "fin": "2026-12-04T03:59:33-04:00",
+    "fin": "2026-12-04T16:56:14-04:00",
     "texto": "del 27 de noviembre de 2026 al 4 de diciembre de 2026"
   },
-  "total": 38,
-  "de_medios": 27,
+  "total": 45,
+  "de_medios": 34,
   "de_organismos": 11,
   "por_prioridad": {
     "alta": 3,
-    "media": 22,
-    "baja": 13
+    "media": 27,
+    "baja": 15
   },
   "alta": [
     {
@@ -51,35 +51,43 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 18,
-    "Regulación y gobierno": 16,
-    "Laboratorios": 8,
-    "Farmacia": 6,
-    "Seguros generales": 5
+    "Seguros de salud (ARS)": 22,
+    "Regulación y gobierno": 17,
+    "Laboratorios": 10,
+    "Seguros generales": 6,
+    "Farmacia": 6
   },
   "por_tema": {
-    "Otros": 29,
-    "Regulación": 6,
+    "Otros": 35,
+    "Regulación": 7,
     "Lanzamientos": 1,
     "Alertas sanitarias": 1,
     "Precios": 1
   },
   "empresas_mas_mencionadas": [
     [
-      "SISALRIL",
-      8
+      "SeNaSa",
+      9
     ],
     [
-      "SeNaSa",
-      7
+      "SISALRIL",
+      9
     ],
     [
       "Pro Consumidor",
       5
     ],
     [
+      "ARS Semma",
+      3
+    ],
+    [
       "DIGEMAPS",
       2
+    ],
+    [
+      "Ministerio de Salud Pública",
+      1
     ],
     [
       "Seguros Crecer",
@@ -92,16 +100,12 @@
     [
       "Seguros Sura",
       1
-    ],
-    [
-      "ARS Semma",
-      1
     ]
   ],
   "medios_mas_activos": [
     [
       "Diario Libre",
-      9
+      10
     ],
     [
       "SISALRIL",
@@ -112,15 +116,23 @@
       6
     ],
     [
+      "Diario Salud",
+      4
+    ],
+    [
+      "elDinero",
+      3
+    ],
+    [
+      "Acento",
+      3
+    ],
+    [
       "N Digital",
       3
     ],
     [
-      "Diario Salud",
-      3
-    ],
-    [
-      "elDinero",
+      "Revista Mercado",
       2
     ],
     [
@@ -130,14 +142,6 @@
     [
       "Pro Consumidor",
       2
-    ],
-    [
-      "Revista Mercado",
-      1
-    ],
-    [
-      "El Nuevo Diario",
-      1
     ]
   ],
   "regulatorias": [
