@@ -1,16 +1,16 @@
 {
   "periodo": {
     "inicio": "2026-11-28T00:00:00-04:00",
-    "fin": "2026-12-05T03:56:42-04:00",
+    "fin": "2026-12-05T16:36:33-04:00",
     "texto": "del 28 de noviembre de 2026 al 5 de diciembre de 2026"
   },
-  "total": 36,
-  "de_medios": 30,
+  "total": 38,
+  "de_medios": 32,
   "de_organismos": 6,
   "por_prioridad": {
     "alta": 3,
     "media": 22,
-    "baja": 11
+    "baja": 13
   },
   "alta": [
     {
@@ -52,13 +52,13 @@
   ],
   "por_sector": {
     "Seguros de salud (ARS)": 18,
-    "Laboratorios": 9,
+    "Laboratorios": 10,
     "Regulación y gobierno": 9,
-    "Seguros generales": 6,
+    "Seguros generales": 7,
     "Farmacia": 6
   },
   "por_tema": {
-    "Otros": 27,
+    "Otros": 29,
     "Regulación": 7,
     "Lanzamientos": 1,
     "Alertas sanitarias": 1
@@ -104,7 +104,7 @@
   "medios_mas_activos": [
     [
       "Diario Libre",
-      9
+      10
     ],
     [
       "Listín Diario",
@@ -123,6 +123,10 @@
       3
     ],
     [
+      "El Nuevo Diario",
+      2
+    ],
+    [
       "Diario Salud",
       2
     ],
@@ -137,10 +141,6 @@
     [
       "DIGEMAPS",
       2
-    ],
-    [
-      "De Último Minuto",
-      1
     ]
   ],
   "regulatorias": [

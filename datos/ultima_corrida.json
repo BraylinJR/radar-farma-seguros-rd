@@ -1,12 +1,12 @@
 {
   "corregidas": 0,
-  "descartadas": 1252,
+  "descartadas": 1215,
   "errores": 0,
-  "fin": "2026-12-05T03:56:40-04:00",
+  "fin": "2026-12-05T16:36:30-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 2,
-      "leidos": 2,
+      "descartados": 31,
+      "leidos": 31,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -29,16 +29,16 @@
       "repetidos": 10
     },
     "deultimominuto": {
-      "descartados": 9,
+      "descartados": 10,
       "leidos": 10,
-      "nuevos": 1,
+      "nuevos": 0,
       "repetidos": 0
     },
     "diariolibre_actualidad": {
-      "descartados": 29,
+      "descartados": 30,
       "leidos": 30,
       "nuevos": 0,
-      "repetidos": 1
+      "repetidos": 0
     },
     "diariolibre_economia": {
       "descartados": 30,
@@ -47,15 +47,15 @@
       "repetidos": 0
     },
     "diariolibre_portada": {
-      "descartados": 64,
-      "leidos": 65,
+      "descartados": 83,
+      "leidos": 84,
       "nuevos": 0,
       "repetidos": 1
     },
     "diariolibre_sitemap": {
-      "descartados": 440,
-      "leidos": 446,
-      "nuevos": 0,
+      "descartados": 386,
+      "leidos": 393,
+      "nuevos": 1,
       "repetidos": 6
     },
     "diariosalud": {
@@ -89,9 +89,9 @@
       "repetidos": 1
     },
     "elnuevodiario": {
-      "descartados": 10,
+      "descartados": 9,
       "leidos": 10,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 0
     },
     "hoy_economia": {
@@ -101,8 +101,8 @@
       "repetidos": 0
     },
     "hoy_portada": {
-      "descartados": 74,
-      "leidos": 74,
+      "descartados": 76,
+      "leidos": 76,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -119,8 +119,8 @@
       "repetidos": 1
     },
     "listin_sitemap": {
-      "descartados": 244,
-      "leidos": 245,
+      "descartados": 210,
+      "leidos": 211,
       "nuevos": 0,
       "repetidos": 1
     },
@@ -179,8 +179,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-12-05T03:56:20-04:00",
-  "nuevas": 1,
-  "repetidas": 109,
-  "total_historial": 451
+  "inicio": "2026-12-05T16:36:06-04:00",
+  "nuevas": 2,
+  "repetidas": 108,
+  "total_historial": 453
 }
