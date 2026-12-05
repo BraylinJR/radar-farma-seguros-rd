@@ -1,16 +1,16 @@
 {
   "periodo": {
-    "inicio": "2026-11-27T00:00:00-04:00",
-    "fin": "2026-12-04T16:56:14-04:00",
-    "texto": "del 27 de noviembre de 2026 al 4 de diciembre de 2026"
+    "inicio": "2026-11-28T00:00:00-04:00",
+    "fin": "2026-12-05T03:56:42-04:00",
+    "texto": "del 28 de noviembre de 2026 al 5 de diciembre de 2026"
   },
-  "total": 45,
-  "de_medios": 34,
-  "de_organismos": 11,
+  "total": 36,
+  "de_medios": 30,
+  "de_organismos": 6,
   "por_prioridad": {
     "alta": 3,
-    "media": 27,
-    "baja": 15
+    "media": 22,
+    "baja": 11
   },
   "alta": [
     {
@@ -51,18 +51,17 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 22,
-    "Regulación y gobierno": 17,
-    "Laboratorios": 10,
+    "Seguros de salud (ARS)": 18,
+    "Laboratorios": 9,
+    "Regulación y gobierno": 9,
     "Seguros generales": 6,
     "Farmacia": 6
   },
   "por_tema": {
-    "Otros": 35,
+    "Otros": 27,
     "Regulación": 7,
     "Lanzamientos": 1,
-    "Alertas sanitarias": 1,
-    "Precios": 1
+    "Alertas sanitarias": 1
   },
   "empresas_mas_mencionadas": [
     [
@@ -71,15 +70,15 @@
     ],
     [
       "SISALRIL",
-      9
-    ],
-    [
-      "Pro Consumidor",
-      5
+      4
     ],
     [
       "ARS Semma",
       3
+    ],
+    [
+      "Pro Consumidor",
+      2
     ],
     [
       "DIGEMAPS",
@@ -105,26 +104,18 @@
   "medios_mas_activos": [
     [
       "Diario Libre",
-      10
-    ],
-    [
-      "SISALRIL",
-      7
+      9
     ],
     [
       "Listín Diario",
-      6
-    ],
-    [
-      "Diario Salud",
-      4
+      5
     ],
     [
       "elDinero",
       3
     ],
     [
-      "Acento",
+      "SISALRIL",
       3
     ],
     [
@@ -132,7 +123,15 @@
       3
     ],
     [
+      "Diario Salud",
+      2
+    ],
+    [
       "Revista Mercado",
+      2
+    ],
+    [
+      "Acento",
       2
     ],
     [
@@ -140,8 +139,8 @@
       2
     ],
     [
-      "Pro Consumidor",
-      2
+      "De Último Minuto",
+      1
     ]
   ],
   "regulatorias": [
@@ -199,42 +198,6 @@
       "medio": "DIGEMAPS",
       "enlace": "https://digemaps.gob.do/general/ceccom-y-digemaps-realizan-mesa-de-trabajo-para-fortalecer-estrategias-conjuntas-contra-el-comercio-ilicito/",
       "fecha": "2026-11-30T06:41:57-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
-    },
-    {
-      "id": "f25daa46ddb1",
-      "titulo": "Pro Consumidor moviliza más de 100 inspectores para vigilar las ofertas del Viernes Negro",
-      "medio": "Pro Consumidor",
-      "enlace": "https://proconsumidor.gob.do/pro-consumidor-moviliza-mas-de-100-inspectores-para-vigilar-las-ofertas-del-viernes-negro/",
-      "fecha": "2026-11-27T10:59:48-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
-    },
-    {
-      "id": "2daca1b01092",
-      "titulo": "SISALRIL Y OGTIC ACERCAN LOS SERVICIOS DE SALUD Y RIESGOS LABORALES A COMUNITARIOS DE SDN",
-      "medio": "SISALRIL",
-      "enlace": "https://www.sisalril.gob.do/sisalril-y-ogtic-acercan-los-servicios-de-salud-y-riesgos-laborales-a-comunitarios-de-sdn/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-y-ogtic-acercan-los-servicios-de-salud-y-riesgos-laborales-a-comunitarios-de-sdn",
-      "fecha": "2026-11-27T10:29:27-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
-    },
-    {
-      "id": "5c7ee120273e",
-      "titulo": "Miguel Ceara destaca en la CISS avances en interoperabilidad para evitar que afiliados carguen trámites entre instituciones",
-      "medio": "SISALRIL",
-      "enlace": "https://www.sisalril.gob.do/miguel-ceara-destaca-en-la-ciss-avances-en-interoperabilidad-para-evitar-que-afiliados-carguen-tramites-entre-instituciones/?utm_source=rss&utm_medium=rss&utm_campaign=miguel-ceara-destaca-en-la-ciss-avances-en-interoperabilidad-para-evitar-que-afiliados-carguen-tramites-entre-instituciones",
-      "fecha": "2026-11-27T10:25:14-04:00",
       "precision": "dia",
       "tema": "Otros",
       "tipo": "noticia",
