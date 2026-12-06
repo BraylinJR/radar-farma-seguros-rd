@@ -1,15 +1,15 @@
 {
   "periodo": {
     "inicio": "2026-11-29T00:00:00-04:00",
-    "fin": "2026-12-06T03:42:12-04:00",
+    "fin": "2026-12-06T16:38:02-04:00",
     "texto": "del 29 de noviembre de 2026 al 6 de diciembre de 2026"
   },
-  "total": 36,
-  "de_medios": 30,
+  "total": 37,
+  "de_medios": 31,
   "de_organismos": 6,
   "por_prioridad": {
     "alta": 3,
-    "media": 22,
+    "media": 23,
     "baja": 11
   },
   "alta": [
@@ -51,14 +51,14 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 17,
+    "Seguros de salud (ARS)": 18,
     "Laboratorios": 10,
     "Regulación y gobierno": 9,
     "Seguros generales": 6,
     "Farmacia": 6
   },
   "por_tema": {
-    "Otros": 27,
+    "Otros": 28,
     "Regulación": 7,
     "Lanzamientos": 1,
     "Alertas sanitarias": 1
@@ -69,12 +69,12 @@
       9
     ],
     [
-      "SISALRIL",
+      "ARS Semma",
       4
     ],
     [
-      "ARS Semma",
-      3
+      "SISALRIL",
+      4
     ],
     [
       "Pro Consumidor",

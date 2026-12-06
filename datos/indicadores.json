@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T03:42:09-04:00",
+  "actualizado": "2026-12-06T16:37:59-04:00",
   "fuente": "Banco Central de la República Dominicana",
   "pagina_fuente": "https://www.bancentral.gov.do/a/d/2533-sector-real",
   "tarjetas": [
@@ -337,17 +337,13 @@
     {
       "id": "inflacion_salud",
       "nombre": "Inflación salud",
-      "valor": 5.03,
+      "valor": 4.78,
       "decimales": 2,
-      "texto_valor": "5.03 %",
-      "periodo": "octubre 2026 · interanual",
-      "comparacion": "Septiembre: 5.02 % · mensual: 0.35 %",
-      "direccion": "sube",
+      "texto_valor": "4.78 %",
+      "periodo": "noviembre 2026 · interanual",
+      "comparacion": "Octubre: 5.03 % · mensual: 0.16 %",
+      "direccion": "baja",
       "serie": [
-        {
-          "etiqueta": "oct 2025",
-          "valor": 5.03
-        },
         {
           "etiqueta": "nov 2025",
           "valor": 5.12
@@ -395,6 +391,10 @@
         {
           "etiqueta": "oct 2026",
           "valor": 5.03
+        },
+        {
+          "etiqueta": "nov 2026",
+          "valor": 4.78
         }
       ],
       "fuente": {
