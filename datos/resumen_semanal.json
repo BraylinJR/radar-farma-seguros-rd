@@ -1,16 +1,16 @@
 {
   "periodo": {
-    "inicio": "2026-11-28T00:00:00-04:00",
-    "fin": "2026-12-05T16:36:33-04:00",
-    "texto": "del 28 de noviembre de 2026 al 5 de diciembre de 2026"
+    "inicio": "2026-11-29T00:00:00-04:00",
+    "fin": "2026-12-06T03:42:12-04:00",
+    "texto": "del 29 de noviembre de 2026 al 6 de diciembre de 2026"
   },
-  "total": 38,
-  "de_medios": 32,
+  "total": 36,
+  "de_medios": 30,
   "de_organismos": 6,
   "por_prioridad": {
     "alta": 3,
     "media": 22,
-    "baja": 13
+    "baja": 11
   },
   "alta": [
     {
@@ -51,14 +51,14 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 18,
+    "Seguros de salud (ARS)": 17,
     "Laboratorios": 10,
     "Regulación y gobierno": 9,
-    "Seguros generales": 7,
+    "Seguros generales": 6,
     "Farmacia": 6
   },
   "por_tema": {
-    "Otros": 29,
+    "Otros": 27,
     "Regulación": 7,
     "Lanzamientos": 1,
     "Alertas sanitarias": 1
@@ -108,7 +108,7 @@
     ],
     [
       "Listín Diario",
-      5
+      4
     ],
     [
       "elDinero",
