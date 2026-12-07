@@ -1,12 +1,12 @@
 {
   "corregidas": 0,
-  "descartadas": 1024,
+  "descartadas": 1004,
   "errores": 0,
-  "fin": "2026-12-06T16:37:59-04:00",
+  "fin": "2026-12-07T04:24:26-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 35,
-      "leidos": 35,
+      "descartados": 1,
+      "leidos": 1,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -35,10 +35,10 @@
       "repetidos": 0
     },
     "diariolibre_actualidad": {
-      "descartados": 30,
+      "descartados": 28,
       "leidos": 30,
       "nuevos": 0,
-      "repetidos": 0
+      "repetidos": 2
     },
     "diariolibre_economia": {
       "descartados": 30,
@@ -47,14 +47,14 @@
       "repetidos": 0
     },
     "diariolibre_portada": {
-      "descartados": 29,
-      "leidos": 29,
-      "nuevos": 0,
+      "descartados": 40,
+      "leidos": 42,
+      "nuevos": 2,
       "repetidos": 0
     },
     "diariolibre_sitemap": {
-      "descartados": 294,
-      "leidos": 298,
+      "descartados": 280,
+      "leidos": 284,
       "nuevos": 0,
       "repetidos": 4
     },
@@ -77,9 +77,9 @@
       "repetidos": 10
     },
     "eldia": {
-      "descartados": 14,
+      "descartados": 15,
       "leidos": 15,
-      "nuevos": 1,
+      "nuevos": 0,
       "repetidos": 0
     },
     "eldinero": {
@@ -101,9 +101,9 @@
       "repetidos": 0
     },
     "hoy_portada": {
-      "descartados": 74,
+      "descartados": 73,
       "leidos": 74,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 0
     },
     "listin_economia": {
@@ -119,8 +119,8 @@
       "repetidos": 1
     },
     "listin_sitemap": {
-      "descartados": 163,
-      "leidos": 163,
+      "descartados": 181,
+      "leidos": 181,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -155,10 +155,10 @@
       "repetidos": 10
     },
     "revistamercado": {
-      "descartados": 39,
+      "descartados": 40,
       "leidos": 40,
       "nuevos": 0,
-      "repetidos": 1
+      "repetidos": 0
     },
     "sis_documentos": {
       "descartados": 0,
@@ -179,8 +179,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-12-06T16:37:42-04:00",
-  "nuevas": 1,
-  "repetidas": 104,
-  "total_historial": 454
+  "inicio": "2026-12-07T04:24:05-04:00",
+  "nuevas": 3,
+  "repetidas": 105,
+  "total_historial": 457
 }

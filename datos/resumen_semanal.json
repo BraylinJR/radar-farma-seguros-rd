@@ -1,8 +1,8 @@
 {
   "periodo": {
-    "inicio": "2026-11-29T00:00:00-04:00",
-    "fin": "2026-12-06T16:38:02-04:00",
-    "texto": "del 29 de noviembre de 2026 al 6 de diciembre de 2026"
+    "inicio": "2026-11-30T00:00:00-04:00",
+    "fin": "2026-12-07T04:24:29-04:00",
+    "texto": "del 30 de noviembre de 2026 al 7 de diciembre de 2026"
   },
   "total": 37,
   "de_medios": 31,
@@ -51,22 +51,22 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 18,
+    "Seguros de salud (ARS)": 19,
     "Laboratorios": 10,
     "Regulación y gobierno": 9,
     "Seguros generales": 6,
     "Farmacia": 6
   },
   "por_tema": {
-    "Otros": 28,
-    "Regulación": 7,
+    "Otros": 30,
+    "Regulación": 5,
     "Lanzamientos": 1,
     "Alertas sanitarias": 1
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      9
+      10
     ],
     [
       "ARS Semma",
@@ -77,16 +77,16 @@
       4
     ],
     [
+      "Ministerio de Salud Pública",
+      3
+    ],
+    [
       "Pro Consumidor",
       2
     ],
     [
       "DIGEMAPS",
       2
-    ],
-    [
-      "Ministerio de Salud Pública",
-      1
     ],
     [
       "Seguros Crecer",
@@ -107,11 +107,11 @@
       10
     ],
     [
-      "Listín Diario",
-      4
+      "elDinero",
+      3
     ],
     [
-      "elDinero",
+      "Listín Diario",
       3
     ],
     [
