@@ -1,16 +1,16 @@
 {
   "periodo": {
     "inicio": "2026-11-30T00:00:00-04:00",
-    "fin": "2026-12-07T04:24:29-04:00",
+    "fin": "2026-12-07T22:11:03-04:00",
     "texto": "del 30 de noviembre de 2026 al 7 de diciembre de 2026"
   },
-  "total": 37,
-  "de_medios": 31,
-  "de_organismos": 6,
+  "total": 48,
+  "de_medios": 40,
+  "de_organismos": 8,
   "por_prioridad": {
     "alta": 3,
-    "media": 23,
-    "baja": 11
+    "media": 31,
+    "baja": 14
   },
   "alta": [
     {
@@ -51,67 +51,83 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 19,
-    "Laboratorios": 10,
-    "Regulación y gobierno": 9,
-    "Seguros generales": 6,
-    "Farmacia": 6
+    "Seguros de salud (ARS)": 24,
+    "Regulación y gobierno": 14,
+    "Laboratorios": 12,
+    "Farmacia": 7,
+    "Seguros generales": 6
   },
   "por_tema": {
-    "Otros": 30,
-    "Regulación": 5,
+    "Otros": 39,
+    "Regulación": 7,
     "Lanzamientos": 1,
     "Alertas sanitarias": 1
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      10
+      13
+    ],
+    [
+      "SISALRIL",
+      6
+    ],
+    [
+      "Ministerio de Salud Pública",
+      4
     ],
     [
       "ARS Semma",
       4
     ],
     [
-      "SISALRIL",
-      4
+      "Colegio Médico Dominicano",
+      3
     ],
     [
-      "Ministerio de Salud Pública",
+      "DIDA",
       3
     ],
     [
       "Pro Consumidor",
-      2
+      3
     ],
     [
       "DIGEMAPS",
       2
     ],
     [
-      "Seguros Crecer",
+      "ARS CMD",
       1
     ],
     [
-      "DIDA",
-      1
-    ],
-    [
-      "Seguros Sura",
+      "CNSS",
       1
     ]
   ],
   "medios_mas_activos": [
     [
       "Diario Libre",
-      10
-    ],
-    [
-      "elDinero",
-      3
+      11
     ],
     [
       "Listín Diario",
+      5
+    ],
+    [
+      "N Digital",
+      4
+    ],
+    [
+      "Revista Mercado",
+      3
+    ],
+    [
+      "Diario Salud",
+      3
+    ],
+    [
+      "elDinero",
       3
     ],
     [
@@ -119,31 +135,31 @@
       3
     ],
     [
-      "N Digital",
-      3
-    ],
-    [
-      "El Nuevo Diario",
+      "El Día",
       2
     ],
     [
-      "Diario Salud",
+      "Panorama",
       2
     ],
     [
-      "Revista Mercado",
-      2
-    ],
-    [
-      "Acento",
-      2
-    ],
-    [
-      "DIGEMAPS",
+      "Pro Consumidor",
       2
     ]
   ],
   "regulatorias": [
+    {
+      "id": "60f802ee6461",
+      "titulo": "CNSS comparte experiencia dominicana en protección social durante los V Diálogos de Alto Nivel de la CISS",
+      "medio": "CNSS",
+      "enlace": "https://cnss.gob.do/noticias/cnss-comparte-experiencia-dominicana-en-proteccion-social-durante-los-v-dialogos-de-alto-nivel-de-la-ciss/",
+      "fecha": "2026-12-07T11:21:46-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
     {
       "id": "ff43ea288cda",
       "titulo": "SISALRIL e IETS de Colombia intercambian experiencias para fortalecer la evaluación de dispositivos médicos",
