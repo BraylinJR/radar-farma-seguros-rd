@@ -1,16 +1,16 @@
 {
   "periodo": {
-    "inicio": "2026-11-30T00:00:00-04:00",
-    "fin": "2026-12-07T22:11:03-04:00",
-    "texto": "del 30 de noviembre de 2026 al 7 de diciembre de 2026"
+    "inicio": "2026-12-01T00:00:00-04:00",
+    "fin": "2026-12-08T14:39:32-04:00",
+    "texto": "del 1 de diciembre de 2026 al 8 de diciembre de 2026"
   },
-  "total": 48,
-  "de_medios": 40,
-  "de_organismos": 8,
+  "total": 55,
+  "de_medios": 48,
+  "de_organismos": 7,
   "por_prioridad": {
     "alta": 3,
-    "media": 31,
-    "baja": 14
+    "media": 35,
+    "baja": 17
   },
   "alta": [
     {
@@ -51,22 +51,22 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 24,
+    "Seguros de salud (ARS)": 29,
+    "Laboratorios": 16,
     "Regulación y gobierno": 14,
-    "Laboratorios": 12,
     "Farmacia": 7,
-    "Seguros generales": 6
+    "Seguros generales": 5
   },
   "por_tema": {
-    "Otros": 39,
-    "Regulación": 7,
+    "Otros": 45,
+    "Regulación": 8,
     "Lanzamientos": 1,
     "Alertas sanitarias": 1
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      13
+      15
     ],
     [
       "SISALRIL",
@@ -74,6 +74,14 @@
     ],
     [
       "Ministerio de Salud Pública",
+      5
+    ],
+    [
+      "Colegio Médico Dominicano",
+      4
+    ],
+    [
+      "Pro Consumidor",
       4
     ],
     [
@@ -81,53 +89,41 @@
       4
     ],
     [
-      "Colegio Médico Dominicano",
-      3
-    ],
-    [
       "DIDA",
       3
     ],
     [
-      "Pro Consumidor",
-      3
-    ],
-    [
-      "DIGEMAPS",
+      "ARS CMD",
       2
     ],
     [
-      "ARS CMD",
+      "CNSS",
       1
     ],
     [
-      "CNSS",
+      "Servicio Nacional de Salud",
       1
     ]
   ],
   "medios_mas_activos": [
     [
       "Diario Libre",
-      11
-    ],
-    [
-      "Listín Diario",
-      5
+      16
     ],
     [
       "N Digital",
-      4
-    ],
-    [
-      "Revista Mercado",
-      3
+      5
     ],
     [
       "Diario Salud",
-      3
+      4
     ],
     [
-      "elDinero",
+      "Listín Diario",
+      4
+    ],
+    [
+      "Acento",
       3
     ],
     [
@@ -135,19 +131,35 @@
       3
     ],
     [
+      "Revista Mercado",
+      3
+    ],
+    [
+      "elDinero",
+      3
+    ],
+    [
+      "Hoy",
+      2
+    ],
+    [
       "El Día",
-      2
-    ],
-    [
-      "Panorama",
-      2
-    ],
-    [
-      "Pro Consumidor",
       2
     ]
   ],
   "regulatorias": [
+    {
+      "id": "251232a34a73",
+      "titulo": "SISALRIL apoya a niñas y niños con cáncer a través de “Tapitas X Quimio”",
+      "medio": "SISALRIL",
+      "enlace": "https://www.sisalril.gob.do/sisalril-apoya-a-ninas-y-ninos-con-cancer-a-traves-de-tapitas-x-quimio/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-apoya-a-ninas-y-ninos-con-cancer-a-traves-de-tapitas-x-quimio",
+      "fecha": "2026-12-08T10:37:41-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
     {
       "id": "60f802ee6461",
       "titulo": "CNSS comparte experiencia dominicana en protección social durante los V Diálogos de Alto Nivel de la CISS",
@@ -202,18 +214,6 @@
       "medio": "Pro Consumidor",
       "enlace": "https://proconsumidor.gob.do/pro-consumidor-capacita-a-personal-de-el-salvador-en-proteccion-al-consumidor-y-vigilancia-de-mercados/",
       "fecha": "2026-12-01T12:32:16-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
-    },
-    {
-      "id": "dc9f1722724b",
-      "titulo": "CECCOM y DIGEMAPS realizan mesa de trabajo para fortalecer estrategias conjuntas contra el comercio ilícito",
-      "medio": "DIGEMAPS",
-      "enlace": "https://digemaps.gob.do/general/ceccom-y-digemaps-realizan-mesa-de-trabajo-para-fortalecer-estrategias-conjuntas-contra-el-comercio-ilicito/",
-      "fecha": "2026-11-30T06:41:57-04:00",
       "precision": "dia",
       "tema": "Otros",
       "tipo": "noticia",
