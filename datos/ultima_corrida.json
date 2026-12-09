@@ -1,13 +1,13 @@
 {
   "corregidas": 0,
-  "descartadas": 1243,
+  "descartadas": 1302,
   "errores": 0,
-  "fin": "2026-12-08T14:39:30-04:00",
+  "fin": "2026-12-09T07:35:07-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 71,
-      "leidos": 72,
-      "nuevos": 1,
+      "descartados": 66,
+      "leidos": 66,
+      "nuevos": 0,
       "repetidos": 0
     },
     "arecoa": {
@@ -37,8 +37,8 @@
     "diariolibre_actualidad": {
       "descartados": 29,
       "leidos": 30,
-      "nuevos": 0,
-      "repetidos": 1
+      "nuevos": 1,
+      "repetidos": 0
     },
     "diariolibre_economia": {
       "descartados": 29,
@@ -47,16 +47,16 @@
       "repetidos": 1
     },
     "diariolibre_portada": {
-      "descartados": 51,
-      "leidos": 53,
-      "nuevos": 1,
-      "repetidos": 1
+      "descartados": 36,
+      "leidos": 36,
+      "nuevos": 0,
+      "repetidos": 0
     },
     "diariolibre_sitemap": {
-      "descartados": 363,
-      "leidos": 371,
-      "nuevos": 4,
-      "repetidos": 4
+      "descartados": 436,
+      "leidos": 445,
+      "nuevos": 0,
+      "repetidos": 9
     },
     "diariosalud": {
       "descartados": 14,
@@ -101,8 +101,8 @@
       "repetidos": 1
     },
     "hoy_portada": {
-      "descartados": 77,
-      "leidos": 78,
+      "descartados": 74,
+      "leidos": 75,
       "nuevos": 1,
       "repetidos": 0
     },
@@ -119,15 +119,15 @@
       "repetidos": 1
     },
     "listin_sitemap": {
-      "descartados": 255,
-      "leidos": 257,
+      "descartados": 265,
+      "leidos": 267,
       "nuevos": 0,
       "repetidos": 2
     },
     "ndigital": {
-      "descartados": 13,
+      "descartados": 12,
       "leidos": 14,
-      "nuevos": 1,
+      "nuevos": 2,
       "repetidos": 0
     },
     "noticiassin": {
@@ -157,8 +157,8 @@
     "revistamercado": {
       "descartados": 39,
       "leidos": 40,
-      "nuevos": 0,
-      "repetidos": 1
+      "nuevos": 1,
+      "repetidos": 0
     },
     "sis_documentos": {
       "descartados": 0,
@@ -175,12 +175,12 @@
     "sisalril_noticias": {
       "descartados": 0,
       "leidos": 10,
-      "nuevos": 1,
-      "repetidos": 9
+      "nuevos": 0,
+      "repetidos": 10
     }
   },
-  "inicio": "2026-12-08T14:39:10-04:00",
-  "nuevas": 10,
-  "repetidas": 108,
-  "total_historial": 478
+  "inicio": "2026-12-09T07:34:13-04:00",
+  "nuevas": 6,
+  "repetidas": 111,
+  "total_historial": 484
 }

@@ -1,15 +1,15 @@
 {
   "periodo": {
-    "inicio": "2026-12-01T00:00:00-04:00",
-    "fin": "2026-12-08T14:39:32-04:00",
-    "texto": "del 1 de diciembre de 2026 al 8 de diciembre de 2026"
+    "inicio": "2026-12-02T00:00:00-04:00",
+    "fin": "2026-12-09T07:35:09-04:00",
+    "texto": "del 2 de diciembre de 2026 al 9 de diciembre de 2026"
   },
-  "total": 55,
-  "de_medios": 48,
-  "de_organismos": 7,
+  "total": 58,
+  "de_medios": 52,
+  "de_organismos": 6,
   "por_prioridad": {
     "alta": 3,
-    "media": 35,
+    "media": 38,
     "baja": 17
   },
   "alta": [
@@ -51,45 +51,45 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 29,
-    "Laboratorios": 16,
-    "Regulación y gobierno": 14,
-    "Farmacia": 7,
-    "Seguros generales": 5
+    "Seguros de salud (ARS)": 30,
+    "Regulación y gobierno": 16,
+    "Laboratorios": 15,
+    "Seguros generales": 6,
+    "Farmacia": 5
   },
   "por_tema": {
-    "Otros": 45,
+    "Otros": 48,
     "Regulación": 8,
-    "Lanzamientos": 1,
-    "Alertas sanitarias": 1
+    "Precios": 1,
+    "Lanzamientos": 1
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      15
+      16
+    ],
+    [
+      "Colegio Médico Dominicano",
+      6
     ],
     [
       "SISALRIL",
       6
     ],
     [
-      "Ministerio de Salud Pública",
+      "DIDA",
       5
     ],
     [
-      "Colegio Médico Dominicano",
-      4
-    ],
-    [
-      "Pro Consumidor",
-      4
+      "Ministerio de Salud Pública",
+      5
     ],
     [
       "ARS Semma",
       4
     ],
     [
-      "DIDA",
+      "Pro Consumidor",
       3
     ],
     [
@@ -97,11 +97,11 @@
       2
     ],
     [
-      "CNSS",
+      "TSS",
       1
     ],
     [
-      "Servicio Nacional de Salud",
+      "CNSS",
       1
     ]
   ],
@@ -112,15 +112,23 @@
     ],
     [
       "N Digital",
-      5
+      7
     ],
     [
       "Diario Salud",
       4
     ],
     [
+      "Revista Mercado",
+      4
+    ],
+    [
       "Listín Diario",
       4
+    ],
+    [
+      "Hoy",
+      3
     ],
     [
       "Acento",
@@ -131,16 +139,8 @@
       3
     ],
     [
-      "Revista Mercado",
-      3
-    ],
-    [
       "elDinero",
       3
-    ],
-    [
-      "Hoy",
-      2
     ],
     [
       "El Día",
@@ -207,18 +207,6 @@
       "tipo": "noticia",
       "prioridad": "alta",
       "motivo": "Menciona «registro sanitario»"
-    },
-    {
-      "id": "a33884fada81",
-      "titulo": "Pro Consumidor capacita a personal de El Salvador en protección al consumidor y vigilancia de mercados",
-      "medio": "Pro Consumidor",
-      "enlace": "https://proconsumidor.gob.do/pro-consumidor-capacita-a-personal-de-el-salvador-en-proteccion-al-consumidor-y-vigilancia-de-mercados/",
-      "fecha": "2026-12-01T12:32:16-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
     }
   ]
 }
