@@ -1,16 +1,16 @@
 {
   "periodo": {
     "inicio": "2026-12-02T00:00:00-04:00",
-    "fin": "2026-12-09T07:35:09-04:00",
+    "fin": "2026-12-09T23:13:03-04:00",
     "texto": "del 2 de diciembre de 2026 al 9 de diciembre de 2026"
   },
-  "total": 58,
-  "de_medios": 52,
+  "total": 65,
+  "de_medios": 59,
   "de_organismos": 6,
   "por_prioridad": {
     "alta": 3,
-    "media": 38,
-    "baja": 17
+    "media": 44,
+    "baja": 18
   },
   "alta": [
     {
@@ -51,34 +51,34 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 30,
-    "Regulación y gobierno": 16,
+    "Seguros de salud (ARS)": 33,
+    "Regulación y gobierno": 19,
     "Laboratorios": 15,
-    "Seguros generales": 6,
-    "Farmacia": 5
+    "Seguros generales": 7,
+    "Farmacia": 6
   },
   "por_tema": {
-    "Otros": 48,
-    "Regulación": 8,
+    "Otros": 54,
+    "Regulación": 9,
     "Precios": 1,
     "Lanzamientos": 1
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      16
+      18
     ],
     [
       "Colegio Médico Dominicano",
+      7
+    ],
+    [
+      "DIDA",
       6
     ],
     [
       "SISALRIL",
       6
-    ],
-    [
-      "DIDA",
-      5
     ],
     [
       "Ministerio de Salud Pública",
@@ -97,33 +97,37 @@
       2
     ],
     [
-      "TSS",
+      "ARS Universal",
       1
     ],
     [
-      "CNSS",
+      "SIPEN",
       1
     ]
   ],
   "medios_mas_activos": [
     [
       "Diario Libre",
-      16
+      17
     ],
     [
       "N Digital",
       7
     ],
     [
-      "Diario Salud",
-      4
+      "elDinero",
+      6
     ],
     [
-      "Revista Mercado",
-      4
+      "Diario Salud",
+      6
     ],
     [
       "Listín Diario",
+      5
+    ],
+    [
+      "Revista Mercado",
       4
     ],
     [
@@ -136,10 +140,6 @@
     ],
     [
       "SISALRIL",
-      3
-    ],
-    [
-      "elDinero",
       3
     ],
     [
