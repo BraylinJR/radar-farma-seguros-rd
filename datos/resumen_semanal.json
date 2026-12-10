@@ -1,18 +1,66 @@
 {
   "periodo": {
-    "inicio": "2026-12-02T00:00:00-04:00",
-    "fin": "2026-12-09T23:13:03-04:00",
-    "texto": "del 2 de diciembre de 2026 al 9 de diciembre de 2026"
+    "inicio": "2026-12-03T00:00:00-04:00",
+    "fin": "2026-12-10T18:56:01-04:00",
+    "texto": "del 3 de diciembre de 2026 al 10 de diciembre de 2026"
   },
-  "total": 65,
-  "de_medios": 59,
-  "de_organismos": 6,
+  "total": 70,
+  "de_medios": 63,
+  "de_organismos": 7,
   "por_prioridad": {
-    "alta": 3,
-    "media": 44,
-    "baja": 18
+    "alta": 5,
+    "media": 48,
+    "baja": 17
   },
   "alta": [
+    {
+      "id": "84bdba36e62d",
+      "titulo": "Cobro de fundas plásticas: lo que debes saber como consumidor",
+      "medio": "Acento",
+      "enlace": "https://acento.com.do/ecologia/cobro-de-fundas-plasticas-lo-que-debes-saber-como-consumidor-9804457.html",
+      "fecha": "2026-12-10T15:28:34-04:00",
+      "precision": "dia",
+      "tema": "Regulación",
+      "tipo": "noticia",
+      "prioridad": "alta",
+      "motivo": "Menciona Ley 98-25"
+    },
+    {
+      "id": "d5a2d9490def",
+      "titulo": "CNSS destaca avances en salud, pensiones y riesgos laborales",
+      "medio": "Diario Salud",
+      "enlace": "https://diariosalud.do/cnss-avances-salud-pensiones-riesgos-laborales-2026/",
+      "fecha": "2026-12-10T14:16:15-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "alta",
+      "motivo": "Menciona «medicamentos de alto costo»"
+    },
+    {
+      "id": "6a262f938afa",
+      "titulo": "Fondo de medicamentos de alto costo cubrirá 13 fármacos para 16 enfermedades en RD",
+      "medio": "Acento",
+      "enlace": "https://acento.com.do/salud/fondo-de-medicamentos-de-alto-costo-cubrira-13-farmacos-para-16-enfermedades-en-rd-9805830.html",
+      "fecha": "2026-12-10T12:36:33-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "alta",
+      "motivo": "Menciona «medicamentos de alto costo»"
+    },
+    {
+      "id": "2fa04c02e922",
+      "titulo": "Exportaciones per cápita: República Dominicana frente a América Centra",
+      "medio": "Diario Libre",
+      "enlace": "https://www.diariolibre.com/economia/finanzas/2026/12/09/exportaciones-per-capita-republica-dominicana-frente-a-america-centra/3744872",
+      "fecha": "2026-12-09T19:00:00-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "alta",
+      "motivo": "Menciona «per cápita»"
+    },
     {
       "id": "a357bba7eecd",
       "titulo": "Pro Consumidor sanciona otros ocho negocios de capital chino: qué irregularidades encontró y dónde",
@@ -24,43 +72,20 @@
       "tipo": "noticia",
       "prioridad": "alta",
       "motivo": "Menciona «registro sanitario»"
-    },
-    {
-      "id": "2337f2214a4f",
-      "titulo": "El antes y el después de la seguridad social en RD",
-      "medio": "Diario Libre",
-      "enlace": "https://www.diariolibre.com/opinion/agora/2026/12/02/el-antes-y-el-despues-de-la-seguridad-social-en-rd/3738312",
-      "fecha": "2026-12-02T19:00:00-04:00",
-      "precision": "dia",
-      "tema": "Regulación",
-      "tipo": "noticia",
-      "prioridad": "alta",
-      "motivo": "Menciona Ley 87-01"
-    },
-    {
-      "id": "7fdfc6c4a496",
-      "titulo": "DIGEMAPS reconoce la excelencia y el compromiso de colaboradores de la Dirección de Registro Sanitario",
-      "medio": "DIGEMAPS",
-      "enlace": "https://digemaps.gob.do/general/digemaps-reconoce-la-excelencia-y-el-compromiso-de-colaboradores-de-la-direccion-de-registro-sanitario/",
-      "fecha": "2026-12-02T07:00:12-04:00",
-      "precision": "dia",
-      "tema": "Regulación",
-      "tipo": "noticia",
-      "prioridad": "alta",
-      "motivo": "Menciona «registro sanitario»"
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 33,
-    "Regulación y gobierno": 19,
-    "Laboratorios": 15,
-    "Seguros generales": 7,
-    "Farmacia": 6
+    "Seguros de salud (ARS)": 35,
+    "Regulación y gobierno": 23,
+    "Laboratorios": 16,
+    "Seguros generales": 8,
+    "Farmacia": 5
   },
   "por_tema": {
-    "Otros": 54,
-    "Regulación": 9,
-    "Precios": 1,
+    "Otros": 57,
+    "Regulación": 8,
+    "Precios": 3,
+    "Alertas sanitarias": 1,
     "Lanzamientos": 1
   },
   "empresas_mas_mencionadas": [
@@ -73,7 +98,11 @@
       7
     ],
     [
-      "DIDA",
+      "Pro Consumidor",
+      6
+    ],
+    [
+      "Ministerio de Salud Pública",
       6
     ],
     [
@@ -81,16 +110,16 @@
       6
     ],
     [
-      "Ministerio de Salud Pública",
+      "DIDA",
       5
+    ],
+    [
+      "CNSS",
+      4
     ],
     [
       "ARS Semma",
       4
-    ],
-    [
-      "Pro Consumidor",
-      3
     ],
     [
       "ARS CMD",
@@ -98,10 +127,6 @@
     ],
     [
       "ARS Universal",
-      1
-    ],
-    [
-      "SIPEN",
       1
     ]
   ],
@@ -111,43 +136,67 @@
       17
     ],
     [
-      "N Digital",
+      "Diario Salud",
       7
+    ],
+    [
+      "Revista Mercado",
+      6
+    ],
+    [
+      "Acento",
+      6
+    ],
+    [
+      "Hoy",
+      6
     ],
     [
       "elDinero",
       6
     ],
     [
-      "Diario Salud",
-      6
-    ],
-    [
       "Listín Diario",
-      5
-    ],
-    [
-      "Revista Mercado",
       4
     ],
     [
-      "Hoy",
-      3
-    ],
-    [
-      "Acento",
-      3
+      "N Digital",
+      4
     ],
     [
       "SISALRIL",
       3
     ],
     [
-      "El Día",
+      "Pro Consumidor",
       2
     ]
   ],
   "regulatorias": [
+    {
+      "id": "1f96a30d23f7",
+      "titulo": "Pro Consumidor eleva a 50 los comercios chinos sancionados por irregularidades",
+      "medio": "Pro Consumidor",
+      "enlace": "https://proconsumidor.gob.do/pro-consumidor-eleva-a-50-los-comercios-chinos-sancionados-por-irregularidades/",
+      "fecha": "2026-12-10T15:10:31-04:00",
+      "precision": "dia",
+      "tema": "Regulación",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
+    {
+      "id": "de91fd07208f",
+      "titulo": "CNSS fortalece la protección social con importantes avances en salud, pensiones y riesgos laborales",
+      "medio": "CNSS",
+      "enlace": "https://cnss.gob.do/noticias/cnss-fortalece-la-proteccion-social-con-importantes-avances-en-salud-pensiones-y-riesgos-laborales/",
+      "fecha": "2026-12-10T13:10:41-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
     {
       "id": "251232a34a73",
       "titulo": "SISALRIL apoya a niñas y niños con cáncer a través de “Tapitas X Quimio”",
@@ -195,18 +244,6 @@
       "tipo": "noticia",
       "prioridad": "media",
       "motivo": "Noticia del sector"
-    },
-    {
-      "id": "7fdfc6c4a496",
-      "titulo": "DIGEMAPS reconoce la excelencia y el compromiso de colaboradores de la Dirección de Registro Sanitario",
-      "medio": "DIGEMAPS",
-      "enlace": "https://digemaps.gob.do/general/digemaps-reconoce-la-excelencia-y-el-compromiso-de-colaboradores-de-la-direccion-de-registro-sanitario/",
-      "fecha": "2026-12-02T07:00:12-04:00",
-      "precision": "dia",
-      "tema": "Regulación",
-      "tipo": "noticia",
-      "prioridad": "alta",
-      "motivo": "Menciona «registro sanitario»"
     }
   ]
 }
