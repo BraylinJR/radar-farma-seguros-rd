@@ -1,20 +1,17 @@
 {
   "corregidas": 0,
-  "descartadas": 1422,
-  "errores": 0,
-  "fin": "2026-12-10T18:55:58-04:00",
+  "descartadas": 1385,
+  "errores": 1,
+  "fin": "2026-12-11T11:18:02-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 92,
-      "leidos": 95,
-      "nuevos": 3,
+      "descartados": 48,
+      "leidos": 48,
+      "nuevos": 0,
       "repetidos": 0
     },
     "arecoa": {
-      "descartados": 10,
-      "leidos": 10,
-      "nuevos": 0,
-      "repetidos": 0
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www.arecoa.com', port=443): Read timed out. (read timeout=30)"
     },
     "cnss_normativas": {
       "descartados": 0,
@@ -25,44 +22,44 @@
     "cnss_noticias": {
       "descartados": 0,
       "leidos": 10,
-      "nuevos": 1,
-      "repetidos": 9
+      "nuevos": 0,
+      "repetidos": 10
     },
     "deultimominuto": {
-      "descartados": 10,
+      "descartados": 9,
       "leidos": 10,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 0
     },
     "diariolibre_actualidad": {
-      "descartados": 30,
-      "leidos": 30,
-      "nuevos": 0,
-      "repetidos": 0
-    },
-    "diariolibre_economia": {
       "descartados": 29,
       "leidos": 30,
       "nuevos": 1,
       "repetidos": 0
     },
+    "diariolibre_economia": {
+      "descartados": 29,
+      "leidos": 30,
+      "nuevos": 0,
+      "repetidos": 1
+    },
     "diariolibre_portada": {
-      "descartados": 54,
-      "leidos": 54,
+      "descartados": 36,
+      "leidos": 36,
       "nuevos": 0,
       "repetidos": 0
     },
     "diariolibre_sitemap": {
-      "descartados": 519,
-      "leidos": 528,
-      "nuevos": 0,
-      "repetidos": 9
+      "descartados": 541,
+      "leidos": 547,
+      "nuevos": 1,
+      "repetidos": 5
     },
     "diariosalud": {
-      "descartados": 12,
+      "descartados": 14,
       "leidos": 16,
-      "nuevos": 1,
-      "repetidos": 3
+      "nuevos": 0,
+      "repetidos": 2
     },
     "digemaps_alertas": {
       "descartados": 0,
@@ -95,16 +92,16 @@
       "repetidos": 0
     },
     "hoy_economia": {
-      "descartados": 20,
+      "descartados": 19,
       "leidos": 20,
       "nuevos": 0,
-      "repetidos": 0
+      "repetidos": 1
     },
     "hoy_portada": {
-      "descartados": 69,
-      "leidos": 73,
-      "nuevos": 3,
-      "repetidos": 1
+      "descartados": 74,
+      "leidos": 75,
+      "nuevos": 1,
+      "repetidos": 0
     },
     "listin_economia": {
       "descartados": 99,
@@ -119,15 +116,15 @@
       "repetidos": 0
     },
     "listin_sitemap": {
-      "descartados": 261,
-      "leidos": 262,
+      "descartados": 272,
+      "leidos": 273,
       "nuevos": 0,
       "repetidos": 1
     },
     "ndigital": {
-      "descartados": 14,
+      "descartados": 12,
       "leidos": 14,
-      "nuevos": 0,
+      "nuevos": 2,
       "repetidos": 0
     },
     "noticiassin": {
@@ -137,16 +134,16 @@
       "repetidos": 0
     },
     "panorama": {
-      "descartados": 10,
+      "descartados": 9,
       "leidos": 10,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 0
     },
     "proconsumidor_noticias": {
       "descartados": 0,
       "leidos": 5,
-      "nuevos": 1,
-      "repetidos": 4
+      "nuevos": 0,
+      "repetidos": 5
     },
     "promesecal_noticias": {
       "descartados": 0,
@@ -155,10 +152,10 @@
       "repetidos": 10
     },
     "revistamercado": {
-      "descartados": 38,
+      "descartados": 39,
       "leidos": 40,
-      "nuevos": 2,
-      "repetidos": 0
+      "nuevos": 0,
+      "repetidos": 1
     },
     "sis_documentos": {
       "descartados": 0,
@@ -179,8 +176,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-12-10T18:55:40-04:00",
-  "nuevas": 12,
-  "repetidas": 107,
-  "total_historial": 503
+  "inicio": "2026-12-11T11:15:58-04:00",
+  "nuevas": 7,
+  "repetidas": 106,
+  "total_historial": 510
 }

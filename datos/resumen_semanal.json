@@ -1,16 +1,16 @@
 {
   "periodo": {
-    "inicio": "2026-12-03T00:00:00-04:00",
-    "fin": "2026-12-10T18:56:01-04:00",
-    "texto": "del 3 de diciembre de 2026 al 10 de diciembre de 2026"
+    "inicio": "2026-12-04T00:00:00-04:00",
+    "fin": "2026-12-11T11:18:05-04:00",
+    "texto": "del 4 de diciembre de 2026 al 11 de diciembre de 2026"
   },
-  "total": 70,
-  "de_medios": 63,
-  "de_organismos": 7,
+  "total": 67,
+  "de_medios": 62,
+  "de_organismos": 5,
   "por_prioridad": {
-    "alta": 5,
-    "media": 48,
-    "baja": 17
+    "alta": 4,
+    "media": 47,
+    "baja": 16
   },
   "alta": [
     {
@@ -60,38 +60,25 @@
       "tipo": "noticia",
       "prioridad": "alta",
       "motivo": "Menciona «per cápita»"
-    },
-    {
-      "id": "a357bba7eecd",
-      "titulo": "Pro Consumidor sanciona otros ocho negocios de capital chino: qué irregularidades encontró y dónde",
-      "medio": "Revista Mercado",
-      "enlace": "https://revistamercado.do/money-invest/daily-news/pro-consumidor-sanciona-otros-ocho-negocios-de-capital-chino-que-irregularidades-encontro-y-donde/?utm_source=rss&utm_medium=rss&utm_campaign=pro-consumidor-sanciona-otros-ocho-negocios-de-capital-chino-que-irregularidades-encontro-y-donde",
-      "fecha": "2026-12-03T15:45:14-04:00",
-      "precision": "dia",
-      "tema": "Regulación",
-      "tipo": "noticia",
-      "prioridad": "alta",
-      "motivo": "Menciona «registro sanitario»"
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 35,
-    "Regulación y gobierno": 23,
-    "Laboratorios": 16,
-    "Seguros generales": 8,
-    "Farmacia": 5
+    "Seguros de salud (ARS)": 34,
+    "Regulación y gobierno": 21,
+    "Laboratorios": 15,
+    "Seguros generales": 7,
+    "Farmacia": 3
   },
   "por_tema": {
-    "Otros": 57,
-    "Regulación": 8,
+    "Otros": 56,
+    "Regulación": 7,
     "Precios": 3,
-    "Alertas sanitarias": 1,
-    "Lanzamientos": 1
+    "Alertas sanitarias": 1
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      18
+      19
     ],
     [
       "Colegio Médico Dominicano",
@@ -106,15 +93,15 @@
       6
     ],
     [
-      "SISALRIL",
-      6
-    ],
-    [
       "DIDA",
       5
     ],
     [
       "CNSS",
+      4
+    ],
+    [
+      "SISALRIL",
       4
     ],
     [
@@ -133,14 +120,18 @@
   "medios_mas_activos": [
     [
       "Diario Libre",
-      17
+      15
+    ],
+    [
+      "Hoy",
+      7
     ],
     [
       "Diario Salud",
       7
     ],
     [
-      "Revista Mercado",
+      "N Digital",
       6
     ],
     [
@@ -148,27 +139,23 @@
       6
     ],
     [
-      "Hoy",
-      6
+      "Revista Mercado",
+      5
     ],
     [
       "elDinero",
-      6
-    ],
-    [
-      "Listín Diario",
       4
     ],
     [
-      "N Digital",
-      4
-    ],
-    [
-      "SISALRIL",
+      "Panorama",
       3
     ],
     [
-      "Pro Consumidor",
+      "Listín Diario",
+      3
+    ],
+    [
+      "De Último Minuto",
       2
     ]
   ],
@@ -215,30 +202,6 @@
       "medio": "CNSS",
       "enlace": "https://cnss.gob.do/noticias/cnss-comparte-experiencia-dominicana-en-proteccion-social-durante-los-v-dialogos-de-alto-nivel-de-la-ciss/",
       "fecha": "2026-12-07T11:21:46-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
-    },
-    {
-      "id": "ff43ea288cda",
-      "titulo": "SISALRIL e IETS de Colombia intercambian experiencias para fortalecer la evaluación de dispositivos médicos",
-      "medio": "SISALRIL",
-      "enlace": "https://www.sisalril.gob.do/sisalril-e-iets-de-colombia-intercambian-experiencias-para-fortalecer-la-evaluacion-de-dispositivos-medicos/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-e-iets-de-colombia-intercambian-experiencias-para-fortalecer-la-evaluacion-de-dispositivos-medicos",
-      "fecha": "2026-12-03T09:01:48-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
-    },
-    {
-      "id": "de64b8ed256e",
-      "titulo": "SISALRIL orienta a miembros del Ejército en brigada de Villa Mella",
-      "medio": "SISALRIL",
-      "enlace": "https://www.sisalril.gob.do/sisalril-orienta-a-miembros-del-ejercito-en-brigada-de-villa-mella/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-orienta-a-miembros-del-ejercito-en-brigada-de-villa-mella",
-      "fecha": "2026-12-03T08:58:17-04:00",
       "precision": "dia",
       "tema": "Otros",
       "tipo": "noticia",
