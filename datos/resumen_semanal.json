@@ -1,16 +1,16 @@
 {
   "periodo": {
-    "inicio": "2026-12-04T00:00:00-04:00",
-    "fin": "2026-12-11T11:18:05-04:00",
-    "texto": "del 4 de diciembre de 2026 al 11 de diciembre de 2026"
+    "inicio": "2026-12-05T00:00:00-04:00",
+    "fin": "2026-12-12T05:43:15-04:00",
+    "texto": "del 5 de diciembre de 2026 al 12 de diciembre de 2026"
   },
-  "total": 67,
-  "de_medios": 62,
+  "total": 60,
+  "de_medios": 55,
   "de_organismos": 5,
   "por_prioridad": {
     "alta": 4,
-    "media": 47,
-    "baja": 16
+    "media": 41,
+    "baja": 15
   },
   "alta": [
     {
@@ -63,22 +63,22 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 34,
-    "Regulación y gobierno": 21,
-    "Laboratorios": 15,
-    "Seguros generales": 7,
+    "Seguros de salud (ARS)": 29,
+    "Regulación y gobierno": 20,
+    "Laboratorios": 14,
+    "Seguros generales": 6,
     "Farmacia": 3
   },
   "por_tema": {
-    "Otros": 56,
-    "Regulación": 7,
+    "Otros": 50,
+    "Regulación": 6,
     "Precios": 3,
     "Alertas sanitarias": 1
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      19
+      17
     ],
     [
       "Colegio Médico Dominicano",
@@ -90,7 +90,7 @@
     ],
     [
       "Ministerio de Salud Pública",
-      6
+      5
     ],
     [
       "DIDA",
@@ -102,11 +102,7 @@
     ],
     [
       "SISALRIL",
-      4
-    ],
-    [
-      "ARS Semma",
-      4
+      3
     ],
     [
       "ARS CMD",
@@ -115,19 +111,19 @@
     [
       "ARS Universal",
       1
+    ],
+    [
+      "SIPEN",
+      1
     ]
   ],
   "medios_mas_activos": [
     [
       "Diario Libre",
-      15
+      14
     ],
     [
       "Hoy",
-      7
-    ],
-    [
-      "Diario Salud",
       7
     ],
     [
@@ -135,15 +131,19 @@
       6
     ],
     [
-      "Acento",
+      "Diario Salud",
       6
     ],
     [
-      "Revista Mercado",
-      5
+      "Listín Diario",
+      4
     ],
     [
-      "elDinero",
+      "Revista Mercado",
+      4
+    ],
+    [
+      "Acento",
       4
     ],
     [
@@ -151,11 +151,11 @@
       3
     ],
     [
-      "Listín Diario",
+      "elDinero",
       3
     ],
     [
-      "De Último Minuto",
+      "Pro Consumidor",
       2
     ]
   ],

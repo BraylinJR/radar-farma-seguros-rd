@@ -1,17 +1,20 @@
 {
   "corregidas": 0,
-  "descartadas": 1385,
+  "descartadas": 1256,
   "errores": 1,
-  "fin": "2026-12-11T11:18:02-04:00",
+  "fin": "2026-12-12T05:43:09-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 48,
-      "leidos": 48,
+      "descartados": 7,
+      "leidos": 7,
       "nuevos": 0,
       "repetidos": 0
     },
     "arecoa": {
-      "error": "ReadTimeout: HTTPSConnectionPool(host='www.arecoa.com', port=443): Read timed out. (read timeout=30)"
+      "descartados": 10,
+      "leidos": 10,
+      "nuevos": 0,
+      "repetidos": 0
     },
     "cnss_normativas": {
       "descartados": 0,
@@ -26,16 +29,16 @@
       "repetidos": 10
     },
     "deultimominuto": {
-      "descartados": 9,
+      "descartados": 10,
       "leidos": 10,
-      "nuevos": 1,
+      "nuevos": 0,
       "repetidos": 0
     },
     "diariolibre_actualidad": {
       "descartados": 29,
       "leidos": 30,
-      "nuevos": 1,
-      "repetidos": 0
+      "nuevos": 0,
+      "repetidos": 1
     },
     "diariolibre_economia": {
       "descartados": 29,
@@ -44,15 +47,15 @@
       "repetidos": 1
     },
     "diariolibre_portada": {
-      "descartados": 36,
-      "leidos": 36,
+      "descartados": 32,
+      "leidos": 32,
       "nuevos": 0,
       "repetidos": 0
     },
     "diariolibre_sitemap": {
-      "descartados": 541,
-      "leidos": 547,
-      "nuevos": 1,
+      "descartados": 477,
+      "leidos": 482,
+      "nuevos": 0,
       "repetidos": 5
     },
     "diariosalud": {
@@ -99,44 +102,41 @@
     },
     "hoy_portada": {
       "descartados": 74,
-      "leidos": 75,
-      "nuevos": 1,
-      "repetidos": 0
-    },
-    "listin_economia": {
-      "descartados": 99,
-      "leidos": 99,
+      "leidos": 74,
       "nuevos": 0,
       "repetidos": 0
     },
-    "listin_la_republica": {
+    "listin_economia": {
       "descartados": 100,
       "leidos": 100,
       "nuevos": 0,
       "repetidos": 0
     },
+    "listin_la_republica": {
+      "descartados": 99,
+      "leidos": 100,
+      "nuevos": 1,
+      "repetidos": 0
+    },
     "listin_sitemap": {
-      "descartados": 272,
-      "leidos": 273,
+      "descartados": 247,
+      "leidos": 248,
       "nuevos": 0,
       "repetidos": 1
     },
     "ndigital": {
-      "descartados": 12,
+      "descartados": 14,
       "leidos": 14,
-      "nuevos": 2,
-      "repetidos": 0
-    },
-    "noticiassin": {
-      "descartados": 10,
-      "leidos": 10,
       "nuevos": 0,
       "repetidos": 0
     },
+    "noticiassin": {
+      "error": "ReadTimeout: HTTPSConnectionPool(host='noticiassin.com', port=443): Read timed out. (read timeout=30)"
+    },
     "panorama": {
-      "descartados": 9,
+      "descartados": 10,
       "leidos": 10,
-      "nuevos": 1,
+      "nuevos": 0,
       "repetidos": 0
     },
     "proconsumidor_noticias": {
@@ -152,10 +152,10 @@
       "repetidos": 10
     },
     "revistamercado": {
-      "descartados": 39,
+      "descartados": 40,
       "leidos": 40,
       "nuevos": 0,
-      "repetidos": 1
+      "repetidos": 0
     },
     "sis_documentos": {
       "descartados": 0,
@@ -176,8 +176,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-12-11T11:15:58-04:00",
-  "nuevas": 7,
+  "inicio": "2026-12-12T05:41:09-04:00",
+  "nuevas": 1,
   "repetidas": 106,
-  "total_historial": 510
+  "total_historial": 511
 }
