@@ -1,12 +1,12 @@
 {
   "corregidas": 0,
-  "descartadas": 1256,
-  "errores": 1,
-  "fin": "2026-12-12T05:43:09-04:00",
+  "descartadas": 1100,
+  "errores": 0,
+  "fin": "2026-12-13T00:34:32-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 7,
-      "leidos": 7,
+      "descartados": 0,
+      "leidos": 0,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -35,10 +35,10 @@
       "repetidos": 0
     },
     "diariolibre_actualidad": {
-      "descartados": 29,
+      "descartados": 30,
       "leidos": 30,
       "nuevos": 0,
-      "repetidos": 1
+      "repetidos": 0
     },
     "diariolibre_economia": {
       "descartados": 29,
@@ -47,16 +47,16 @@
       "repetidos": 1
     },
     "diariolibre_portada": {
-      "descartados": 32,
-      "leidos": 32,
+      "descartados": 48,
+      "leidos": 48,
       "nuevos": 0,
       "repetidos": 0
     },
     "diariolibre_sitemap": {
-      "descartados": 477,
-      "leidos": 482,
+      "descartados": 364,
+      "leidos": 367,
       "nuevos": 0,
-      "repetidos": 5
+      "repetidos": 3
     },
     "diariosalud": {
       "descartados": 14,
@@ -101,8 +101,8 @@
       "repetidos": 1
     },
     "hoy_portada": {
-      "descartados": 74,
-      "leidos": 74,
+      "descartados": 71,
+      "leidos": 71,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -115,12 +115,12 @@
     "listin_la_republica": {
       "descartados": 99,
       "leidos": 100,
-      "nuevos": 1,
-      "repetidos": 0
+      "nuevos": 0,
+      "repetidos": 1
     },
     "listin_sitemap": {
-      "descartados": 247,
-      "leidos": 248,
+      "descartados": 189,
+      "leidos": 190,
       "nuevos": 0,
       "repetidos": 1
     },
@@ -131,7 +131,10 @@
       "repetidos": 0
     },
     "noticiassin": {
-      "error": "ReadTimeout: HTTPSConnectionPool(host='noticiassin.com', port=443): Read timed out. (read timeout=30)"
+      "descartados": 9,
+      "leidos": 10,
+      "nuevos": 1,
+      "repetidos": 0
     },
     "panorama": {
       "descartados": 10,
@@ -152,9 +155,9 @@
       "repetidos": 10
     },
     "revistamercado": {
-      "descartados": 40,
+      "descartados": 39,
       "leidos": 40,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 0
     },
     "sis_documentos": {
@@ -176,8 +179,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-12-12T05:41:09-04:00",
-  "nuevas": 1,
-  "repetidas": 106,
-  "total_historial": 511
+  "inicio": "2026-12-13T00:34:15-04:00",
+  "nuevas": 2,
+  "repetidas": 104,
+  "total_historial": 513
 }
