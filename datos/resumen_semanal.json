@@ -1,18 +1,30 @@
 {
   "periodo": {
     "inicio": "2026-12-06T00:00:00-04:00",
-    "fin": "2026-12-13T00:34:34-04:00",
+    "fin": "2026-12-13T17:48:26-04:00",
     "texto": "del 6 de diciembre de 2026 al 13 de diciembre de 2026"
   },
-  "total": 60,
-  "de_medios": 55,
+  "total": 61,
+  "de_medios": 56,
   "de_organismos": 5,
   "por_prioridad": {
-    "alta": 4,
+    "alta": 5,
     "media": 43,
     "baja": 13
   },
   "alta": [
+    {
+      "id": "25ccec2a6e82",
+      "titulo": "Productos sin registro y artículos para adultos expuestos a menores entre violaciones de comercios chinos",
+      "medio": "N Digital",
+      "enlace": "https://n.com.do/2026/12/13/violaciones-sanitarias-comercios-pro-consumidor-menores/",
+      "fecha": "2026-12-13T14:30:05-04:00",
+      "precision": "dia",
+      "tema": "Regulación",
+      "tipo": "noticia",
+      "prioridad": "alta",
+      "motivo": "Menciona «registro sanitario»"
+    },
     {
       "id": "84bdba36e62d",
       "titulo": "Cobro de fundas plásticas: lo que debes saber como consumidor",
@@ -64,14 +76,14 @@
   ],
   "por_sector": {
     "Seguros de salud (ARS)": 30,
-    "Regulación y gobierno": 21,
-    "Laboratorios": 13,
+    "Regulación y gobierno": 22,
+    "Laboratorios": 14,
     "Seguros generales": 5,
     "Farmacia": 3
   },
   "por_tema": {
     "Otros": 48,
-    "Regulación": 7,
+    "Regulación": 8,
     "Precios": 4,
     "Alertas sanitarias": 1
   },
@@ -82,7 +94,7 @@
     ],
     [
       "Pro Consumidor",
-      7
+      8
     ],
     [
       "Colegio Médico Dominicano",
@@ -123,12 +135,12 @@
       13
     ],
     [
-      "Hoy",
+      "N Digital",
       7
     ],
     [
-      "N Digital",
-      6
+      "Hoy",
+      7
     ],
     [
       "Diario Salud",
