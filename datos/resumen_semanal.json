@@ -1,15 +1,15 @@
 {
   "periodo": {
-    "inicio": "2026-12-06T00:00:00-04:00",
-    "fin": "2026-12-13T17:48:26-04:00",
-    "texto": "del 6 de diciembre de 2026 al 13 de diciembre de 2026"
+    "inicio": "2026-12-07T00:00:00-04:00",
+    "fin": "2026-12-14T10:19:52-04:00",
+    "texto": "del 7 de diciembre de 2026 al 14 de diciembre de 2026"
   },
-  "total": 61,
-  "de_medios": 56,
-  "de_organismos": 5,
+  "total": 60,
+  "de_medios": 54,
+  "de_organismos": 6,
   "por_prioridad": {
     "alta": 5,
-    "media": 43,
+    "media": 42,
     "baja": 13
   },
   "alta": [
@@ -76,13 +76,13 @@
   ],
   "por_sector": {
     "Seguros de salud (ARS)": 30,
-    "Regulación y gobierno": 22,
+    "Regulación y gobierno": 23,
     "Laboratorios": 14,
-    "Seguros generales": 5,
-    "Farmacia": 3
+    "Seguros generales": 4,
+    "Farmacia": 2
   },
   "por_tema": {
-    "Otros": 48,
+    "Otros": 47,
     "Regulación": 8,
     "Precios": 4,
     "Alertas sanitarias": 1
@@ -101,7 +101,7 @@
       7
     ],
     [
-      "Ministerio de Salud Pública",
+      "CNSS",
       5
     ],
     [
@@ -109,7 +109,7 @@
       5
     ],
     [
-      "CNSS",
+      "Ministerio de Salud Pública",
       4
     ],
     [
@@ -132,18 +132,18 @@
   "medios_mas_activos": [
     [
       "Diario Libre",
-      13
+      12
     ],
     [
       "N Digital",
       7
     ],
     [
-      "Hoy",
-      7
+      "Diario Salud",
+      6
     ],
     [
-      "Diario Salud",
+      "Hoy",
       6
     ],
     [
@@ -159,19 +159,31 @@
       4
     ],
     [
+      "CNSS",
+      3
+    ],
+    [
       "Panorama",
       3
     ],
     [
       "elDinero",
       3
-    ],
-    [
-      "Pro Consumidor",
-      2
     ]
   ],
   "regulatorias": [
+    {
+      "id": "81c2d39ba432",
+      "titulo": "CNSS consolida avances en salud, riesgos laborales y pensiones para fortalecer la protección social dominicana",
+      "medio": "CNSS",
+      "enlace": "https://cnss.gob.do/noticias/cnss-destaca-avances-en-proteccion-social-acceso-a-la-salud-y-fortalecimiento-de-las-pensiones-durante-2026/",
+      "fecha": "2026-12-14T10:03:50-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
     {
       "id": "1f96a30d23f7",
       "titulo": "Pro Consumidor eleva a 50 los comercios chinos sancionados por irregularidades",
