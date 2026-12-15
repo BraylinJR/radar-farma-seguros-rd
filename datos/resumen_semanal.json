@@ -1,18 +1,42 @@
 {
   "periodo": {
-    "inicio": "2026-12-07T00:00:00-04:00",
-    "fin": "2026-12-14T10:19:52-04:00",
-    "texto": "del 7 de diciembre de 2026 al 14 de diciembre de 2026"
+    "inicio": "2026-12-08T00:00:00-04:00",
+    "fin": "2026-12-15T10:01:19-04:00",
+    "texto": "del 8 de diciembre de 2026 al 15 de diciembre de 2026"
   },
-  "total": 60,
-  "de_medios": 54,
-  "de_organismos": 6,
+  "total": 62,
+  "de_medios": 55,
+  "de_organismos": 7,
   "por_prioridad": {
-    "alta": 5,
-    "media": 42,
-    "baja": 13
+    "alta": 7,
+    "media": 43,
+    "baja": 12
   },
   "alta": [
+    {
+      "id": "6e7e7b8a4853",
+      "titulo": "El ABC de las fundas plásticas: cuáles ya no son gratis en RD, cuánto cobran y quién fija el precio",
+      "medio": "Revista Mercado",
+      "enlace": "https://revistamercado.do/actualidad/el-abc-de-las-fundas-plasticas-cuales-ya-no-son-gratis-en-rd-cuanto-cobran-y-quien-fija-el-precio/",
+      "fecha": "2026-12-15T09:58:07-04:00",
+      "precision": "dia",
+      "tema": "Precios",
+      "tipo": "noticia",
+      "prioridad": "alta",
+      "motivo": "Menciona Ley 98-25"
+    },
+    {
+      "id": "54d35b39508b",
+      "titulo": "CNSS aumenta a RD$2,052.50 el per cápita por afiliado; DIDA dice que espera mejoras en el copago",
+      "medio": "Noticias SIN",
+      "enlace": "https://noticiassin.com/pais/nacional/2026/12/15/cnss-sube-a-rd2052-50-la-capita-y-dida-pide-menor-copago-2188987/",
+      "fecha": "2026-12-15T09:28:18-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "alta",
+      "motivo": "Menciona «per cápita»"
+    },
     {
       "id": "25ccec2a6e82",
       "titulo": "Productos sin registro y artículos para adultos expuestos a menores entre violaciones de comercios chinos",
@@ -75,71 +99,76 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 30,
+    "Seguros de salud (ARS)": 29,
     "Regulación y gobierno": 23,
-    "Laboratorios": 14,
-    "Seguros generales": 4,
-    "Farmacia": 2
+    "Laboratorios": 16,
+    "Seguros generales": 6,
+    "Farmacia": 3
   },
   "por_tema": {
-    "Otros": 47,
-    "Regulación": 8,
-    "Precios": 4,
+    "Otros": 48,
+    "Regulación": 7,
+    "Precios": 5,
+    "Resultados financieros": 1,
     "Alertas sanitarias": 1
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      18
-    ],
-    [
-      "Pro Consumidor",
-      8
-    ],
-    [
-      "Colegio Médico Dominicano",
-      7
+      15
     ],
     [
       "CNSS",
-      5
+      8
+    ],
+    [
+      "Pro Consumidor",
+      7
     ],
     [
       "DIDA",
-      5
+      4
     ],
     [
       "Ministerio de Salud Pública",
       4
     ],
     [
-      "SISALRIL",
-      3
+      "Colegio Médico Dominicano",
+      4
     ],
     [
-      "ARS CMD",
+      "SISALRIL",
       2
     ],
     [
-      "ARS Universal",
+      "ARS Humano",
       1
     ],
     [
-      "SIPEN",
+      "Seguros Sura",
+      1
+    ],
+    [
+      "Bayer",
       1
     ]
   ],
   "medios_mas_activos": [
     [
       "Diario Libre",
-      12
-    ],
-    [
-      "N Digital",
-      7
+      11
     ],
     [
       "Diario Salud",
+      8
+    ],
+    [
+      "Revista Mercado",
+      6
+    ],
+    [
+      "N Digital",
       6
     ],
     [
@@ -147,11 +176,11 @@
       6
     ],
     [
-      "Revista Mercado",
+      "Listín Diario",
       5
     ],
     [
-      "Listín Diario",
+      "elDinero",
       4
     ],
     [
@@ -159,19 +188,39 @@
       4
     ],
     [
+      "Noticias SIN",
+      3
+    ],
+    [
       "CNSS",
-      3
-    ],
-    [
-      "Panorama",
-      3
-    ],
-    [
-      "elDinero",
       3
     ]
   ],
   "regulatorias": [
+    {
+      "id": "af336a4c02fd",
+      "titulo": "Más de 1,300 trabajadores fueron certificados con discapacidad permanente en 2026",
+      "medio": "SISALRIL",
+      "enlace": "https://www.sisalril.gob.do/mas-de-1300-trabajadores-fueron-certificados-con-discapacidad-permanente-en-2026/?utm_source=rss&utm_medium=rss&utm_campaign=mas-de-1300-trabajadores-fueron-certificados-con-discapacidad-permanente-en-2026",
+      "fecha": "2026-12-14T14:15:28-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
+    {
+      "id": "771b54be9090",
+      "titulo": "Pro Consumidor e Indocal firman acuerdo para agilizar reclamos por combustibles",
+      "medio": "Pro Consumidor",
+      "enlace": "https://proconsumidor.gob.do/pro-consumidor-e-indocal-firman-acuerdo-para-agilizar-reclamos-por-combustibles/",
+      "fecha": "2026-12-14T12:54:51-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
     {
       "id": "81c2d39ba432",
       "titulo": "CNSS consolida avances en salud, riesgos laborales y pensiones para fortalecer la protección social dominicana",
@@ -209,11 +258,11 @@
       "motivo": "Noticia del sector"
     },
     {
-      "id": "251232a34a73",
-      "titulo": "SISALRIL apoya a niñas y niños con cáncer a través de “Tapitas X Quimio”",
-      "medio": "SISALRIL",
-      "enlace": "https://www.sisalril.gob.do/sisalril-apoya-a-ninas-y-ninos-con-cancer-a-traves-de-tapitas-x-quimio/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-apoya-a-ninas-y-ninos-con-cancer-a-traves-de-tapitas-x-quimio",
-      "fecha": "2026-12-08T10:37:41-04:00",
+      "id": "54886c5cecda",
+      "titulo": "CNSS destaca la seguridad social como derecho humano fundamental en el Día Internacional de los Derechos Humanos",
+      "medio": "CNSS",
+      "enlace": "https://cnss.gob.do/noticias/cnss-destaca-la-seguridad-social-como-derecho-humano-fundamental-en-el-dia-internacional-de-los-derechos-humanos/",
+      "fecha": "2026-12-10T13:10:14-04:00",
       "precision": "dia",
       "tema": "Otros",
       "tipo": "noticia",
@@ -221,11 +270,11 @@
       "motivo": "Noticia del sector"
     },
     {
-      "id": "60f802ee6461",
-      "titulo": "CNSS comparte experiencia dominicana en protección social durante los V Diálogos de Alto Nivel de la CISS",
-      "medio": "CNSS",
-      "enlace": "https://cnss.gob.do/noticias/cnss-comparte-experiencia-dominicana-en-proteccion-social-durante-los-v-dialogos-de-alto-nivel-de-la-ciss/",
-      "fecha": "2026-12-07T11:21:46-04:00",
+      "id": "251232a34a73",
+      "titulo": "SISALRIL apoya a niñas y niños con cáncer a través de “Tapitas X Quimio”",
+      "medio": "SISALRIL",
+      "enlace": "https://www.sisalril.gob.do/sisalril-apoya-a-ninas-y-ninos-con-cancer-a-traves-de-tapitas-x-quimio/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-apoya-a-ninas-y-ninos-con-cancer-a-traves-de-tapitas-x-quimio",
+      "fecha": "2026-12-08T10:37:41-04:00",
       "precision": "dia",
       "tema": "Otros",
       "tipo": "noticia",
