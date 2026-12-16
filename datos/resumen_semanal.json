@@ -1,18 +1,30 @@
 {
   "periodo": {
-    "inicio": "2026-12-08T00:00:00-04:00",
-    "fin": "2026-12-15T10:01:19-04:00",
-    "texto": "del 8 de diciembre de 2026 al 15 de diciembre de 2026"
+    "inicio": "2026-12-09T00:00:00-04:00",
+    "fin": "2026-12-16T04:40:49-04:00",
+    "texto": "del 9 de diciembre de 2026 al 16 de diciembre de 2026"
   },
-  "total": 62,
-  "de_medios": 55,
-  "de_organismos": 7,
+  "total": 66,
+  "de_medios": 57,
+  "de_organismos": 9,
   "por_prioridad": {
-    "alta": 7,
-    "media": 43,
-    "baja": 12
+    "alta": 8,
+    "media": 49,
+    "baja": 9
   },
   "alta": [
+    {
+      "id": "4deb430b2287",
+      "titulo": "AMA presenta anteproyecto de ley sobre mala práctica médica en encuentro con la DIDA",
+      "medio": "Diario Salud",
+      "enlace": "https://diariosalud.do/ama-anteproyecto-ley-mala-practica-medica/",
+      "fecha": "2026-12-15T15:29:13-04:00",
+      "precision": "dia",
+      "tema": "Regulación",
+      "tipo": "noticia",
+      "prioridad": "alta",
+      "motivo": "Menciona «anteproyecto de ley»"
+    },
     {
       "id": "6e7e7b8a4853",
       "titulo": "El ABC de las fundas plásticas: cuáles ya no son gratis en RD, cuánto cobran y quién fija el precio",
@@ -99,47 +111,51 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 29,
-    "Regulación y gobierno": 23,
+    "Seguros de salud (ARS)": 31,
+    "Regulación y gobierno": 27,
     "Laboratorios": 16,
     "Seguros generales": 6,
-    "Farmacia": 3
+    "Farmacia": 4
   },
   "por_tema": {
-    "Otros": 48,
-    "Regulación": 7,
-    "Precios": 5,
+    "Otros": 52,
+    "Regulación": 8,
+    "Precios": 4,
     "Resultados financieros": 1,
     "Alertas sanitarias": 1
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      15
+      17
     ],
     [
       "CNSS",
-      8
+      10
     ],
     [
       "Pro Consumidor",
       7
     ],
     [
-      "DIDA",
-      4
+      "SISALRIL",
+      5
     ],
     [
       "Ministerio de Salud Pública",
-      4
+      5
     ],
     [
-      "Colegio Médico Dominicano",
-      4
+      "DIDA",
+      3
     ],
     [
-      "SISALRIL",
-      2
+      "Servicio Nacional de Salud",
+      1
+    ],
+    [
+      "Seguros Reservas",
+      1
     ],
     [
       "ARS Humano",
@@ -148,55 +164,75 @@
     [
       "Seguros Sura",
       1
-    ],
-    [
-      "Bayer",
-      1
     ]
   ],
   "medios_mas_activos": [
     [
-      "Diario Libre",
-      11
-    ],
-    [
       "Diario Salud",
-      8
-    ],
-    [
-      "Revista Mercado",
-      6
-    ],
-    [
-      "N Digital",
-      6
-    ],
-    [
-      "Hoy",
-      6
+      9
     ],
     [
       "Listín Diario",
-      5
+      8
+    ],
+    [
+      "Diario Libre",
+      8
+    ],
+    [
+      "N Digital",
+      7
+    ],
+    [
+      "Revista Mercado",
+      7
+    ],
+    [
+      "Hoy",
+      4
+    ],
+    [
+      "CNSS",
+      4
     ],
     [
       "elDinero",
       4
     ],
     [
-      "Acento",
-      4
+      "SISALRIL",
+      3
     ],
     [
       "Noticias SIN",
       3
-    ],
-    [
-      "CNSS",
-      3
     ]
   ],
   "regulatorias": [
+    {
+      "id": "bc103870c71e",
+      "titulo": "CNSS fortalece la evaluación de la discapacidad permanente para agilizar el acceso a pensiones",
+      "medio": "CNSS",
+      "enlace": "https://cnss.gob.do/noticias/cnss-fortalece-la-evaluacion-de-la-discapacidad-permanente-para-agilizar-el-acceso-a-pensiones/",
+      "fecha": "2026-12-15T14:22:19-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
+    {
+      "id": "86f86b157653",
+      "titulo": "SISALRIL presenta propuestas para ampliar beneficios a pensionados y modernizar la conciliación en la seguridad social",
+      "medio": "SISALRIL",
+      "enlace": "https://www.sisalril.gob.do/sisalril-presenta-propuestas-para-ampliar-beneficios-a-pensionados-y-modernizar-la-conciliacion-en-la-seguridad-social/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-presenta-propuestas-para-ampliar-beneficios-a-pensionados-y-modernizar-la-conciliacion-en-la-seguridad-social",
+      "fecha": "2026-12-15T13:02:18-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
     {
       "id": "af336a4c02fd",
       "titulo": "Más de 1,300 trabajadores fueron certificados con discapacidad permanente en 2026",
@@ -263,18 +299,6 @@
       "medio": "CNSS",
       "enlace": "https://cnss.gob.do/noticias/cnss-destaca-la-seguridad-social-como-derecho-humano-fundamental-en-el-dia-internacional-de-los-derechos-humanos/",
       "fecha": "2026-12-10T13:10:14-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
-    },
-    {
-      "id": "251232a34a73",
-      "titulo": "SISALRIL apoya a niñas y niños con cáncer a través de “Tapitas X Quimio”",
-      "medio": "SISALRIL",
-      "enlace": "https://www.sisalril.gob.do/sisalril-apoya-a-ninas-y-ninos-con-cancer-a-traves-de-tapitas-x-quimio/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-apoya-a-ninas-y-ninos-con-cancer-a-traves-de-tapitas-x-quimio",
-      "fecha": "2026-12-08T10:37:41-04:00",
       "precision": "dia",
       "tema": "Otros",
       "tipo": "noticia",
