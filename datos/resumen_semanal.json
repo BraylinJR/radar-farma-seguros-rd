@@ -1,18 +1,42 @@
 {
   "periodo": {
     "inicio": "2026-12-09T00:00:00-04:00",
-    "fin": "2026-12-16T04:40:49-04:00",
+    "fin": "2026-12-16T17:10:42-04:00",
     "texto": "del 9 de diciembre de 2026 al 16 de diciembre de 2026"
   },
-  "total": 66,
-  "de_medios": 57,
+  "total": 74,
+  "de_medios": 65,
   "de_organismos": 9,
   "por_prioridad": {
-    "alta": 8,
-    "media": 49,
+    "alta": 10,
+    "media": 55,
     "baja": 9
   },
   "alta": [
+    {
+      "id": "06e3cb87aa54",
+      "titulo": "Regalar fundas plásticas puede costarle a un comercio hasta RD$990,000: desde qué día multan",
+      "medio": "Revista Mercado",
+      "enlace": "https://revistamercado.do/money-invest/daily-news/multa-regalar-fundas-plasticas-rd-cuanto-es-desde-cuando/",
+      "fecha": "2026-12-16T12:58:02-04:00",
+      "precision": "dia",
+      "tema": "Regulación",
+      "tipo": "noticia",
+      "prioridad": "alta",
+      "motivo": "Menciona Ley 98-25"
+    },
+    {
+      "id": "f80304bed58b",
+      "titulo": "¿Te pueden obligar a comprar una funda en RD? Lo que dice la resolución y dónde puedes reclamar",
+      "medio": "Revista Mercado",
+      "enlace": "https://revistamercado.do/actualidad/te-pueden-obligar-a-comprar-una-funda-en-rd-lo-que-dice-la-resolucion-y-donde-puedes-reclamar/",
+      "fecha": "2026-12-16T11:12:09-04:00",
+      "precision": "dia",
+      "tema": "Regulación",
+      "tipo": "noticia",
+      "prioridad": "alta",
+      "motivo": "Menciona Ley 98-25"
+    },
     {
       "id": "4deb430b2287",
       "titulo": "AMA presenta anteproyecto de ley sobre mala práctica médica en encuentro con la DIDA",
@@ -111,15 +135,15 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 31,
-    "Regulación y gobierno": 27,
-    "Laboratorios": 16,
+    "Seguros de salud (ARS)": 34,
+    "Regulación y gobierno": 32,
+    "Laboratorios": 17,
     "Seguros generales": 6,
     "Farmacia": 4
   },
   "por_tema": {
-    "Otros": 52,
-    "Regulación": 8,
+    "Otros": 57,
+    "Regulación": 11,
     "Precios": 4,
     "Resultados financieros": 1,
     "Alertas sanitarias": 1
@@ -127,15 +151,15 @@
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      17
+      19
+    ],
+    [
+      "Pro Consumidor",
+      10
     ],
     [
       "CNSS",
       10
-    ],
-    [
-      "Pro Consumidor",
-      7
     ],
     [
       "SISALRIL",
@@ -144,6 +168,10 @@
     [
       "Ministerio de Salud Pública",
       5
+    ],
+    [
+      "TSS",
+      3
     ],
     [
       "DIDA",
@@ -160,19 +188,23 @@
     [
       "ARS Humano",
       1
-    ],
-    [
-      "Seguros Sura",
-      1
     ]
   ],
   "medios_mas_activos": [
+    [
+      "Revista Mercado",
+      10
+    ],
+    [
+      "Listín Diario",
+      9
+    ],
     [
       "Diario Salud",
       9
     ],
     [
-      "Listín Diario",
+      "N Digital",
       8
     ],
     [
@@ -180,12 +212,12 @@
       8
     ],
     [
-      "N Digital",
-      7
+      "elDinero",
+      5
     ],
     [
-      "Revista Mercado",
-      7
+      "Acento",
+      4
     ],
     [
       "Hoy",
@@ -196,15 +228,7 @@
       4
     ],
     [
-      "elDinero",
-      4
-    ],
-    [
       "SISALRIL",
-      3
-    ],
-    [
-      "Noticias SIN",
       3
     ]
   ],

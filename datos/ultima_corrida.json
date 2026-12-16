@@ -1,13 +1,13 @@
 {
   "corregidas": 0,
-  "descartadas": 1243,
+  "descartadas": 1332,
   "errores": 1,
-  "fin": "2026-12-16T04:40:45-04:00",
+  "fin": "2026-12-16T17:10:39-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 7,
-      "leidos": 7,
-      "nuevos": 0,
+      "descartados": 77,
+      "leidos": 78,
+      "nuevos": 1,
       "repetidos": 0
     },
     "arecoa": {
@@ -25,8 +25,8 @@
     "cnss_noticias": {
       "descartados": 0,
       "leidos": 10,
-      "nuevos": 1,
-      "repetidos": 9
+      "nuevos": 0,
+      "repetidos": 10
     },
     "deultimominuto": {
       "descartados": 10,
@@ -35,10 +35,10 @@
       "repetidos": 0
     },
     "diariolibre_actualidad": {
-      "descartados": 29,
+      "descartados": 30,
       "leidos": 30,
       "nuevos": 0,
-      "repetidos": 1
+      "repetidos": 0
     },
     "diariolibre_economia": {
       "descartados": 30,
@@ -47,22 +47,22 @@
       "repetidos": 0
     },
     "diariolibre_portada": {
-      "descartados": 54,
-      "leidos": 55,
-      "nuevos": 1,
+      "descartados": 41,
+      "leidos": 41,
+      "nuevos": 0,
       "repetidos": 0
     },
     "diariolibre_sitemap": {
-      "descartados": 402,
-      "leidos": 406,
+      "descartados": 461,
+      "leidos": 465,
       "nuevos": 0,
       "repetidos": 4
     },
     "diariosalud": {
       "descartados": 12,
       "leidos": 16,
-      "nuevos": 3,
-      "repetidos": 1
+      "nuevos": 0,
+      "repetidos": 4
     },
     "digemaps_alertas": {
       "descartados": 0,
@@ -77,34 +77,34 @@
       "repetidos": 10
     },
     "eldia": {
-      "descartados": 15,
+      "descartados": 14,
       "leidos": 15,
-      "nuevos": 0,
-      "repetidos": 0
-    },
-    "eldinero": {
-      "descartados": 20,
-      "leidos": 20,
-      "nuevos": 0,
-      "repetidos": 0
-    },
-    "elnuevodiario": {
-      "descartados": 9,
-      "leidos": 10,
       "nuevos": 1,
       "repetidos": 0
     },
-    "hoy_economia": {
+    "eldinero": {
       "descartados": 19,
       "leidos": 20,
       "nuevos": 1,
       "repetidos": 0
     },
-    "hoy_portada": {
-      "descartados": 75,
-      "leidos": 75,
+    "elnuevodiario": {
+      "descartados": 10,
+      "leidos": 10,
       "nuevos": 0,
       "repetidos": 0
+    },
+    "hoy_economia": {
+      "descartados": 19,
+      "leidos": 20,
+      "nuevos": 0,
+      "repetidos": 1
+    },
+    "hoy_portada": {
+      "descartados": 73,
+      "leidos": 75,
+      "nuevos": 1,
+      "repetidos": 1
     },
     "listin_economia": {
       "descartados": 100,
@@ -113,21 +113,21 @@
       "repetidos": 0
     },
     "listin_la_republica": {
-      "descartados": 94,
+      "descartados": 93,
       "leidos": 100,
-      "nuevos": 3,
-      "repetidos": 3
-    },
-    "listin_sitemap": {
-      "descartados": 288,
-      "leidos": 294,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 6
     },
+    "listin_sitemap": {
+      "descartados": 263,
+      "leidos": 270,
+      "nuevos": 0,
+      "repetidos": 7
+    },
     "ndigital": {
-      "descartados": 12,
+      "descartados": 13,
       "leidos": 14,
-      "nuevos": 2,
+      "nuevos": 1,
       "repetidos": 0
     },
     "noticiassin": {
@@ -137,9 +137,9 @@
       "repetidos": 0
     },
     "panorama": {
-      "descartados": 9,
+      "descartados": 10,
       "leidos": 10,
-      "nuevos": 1,
+      "nuevos": 0,
       "repetidos": 0
     },
     "proconsumidor_noticias": {
@@ -149,12 +149,15 @@
       "repetidos": 5
     },
     "promesecal_noticias": {
-      "error": "ReadTimeout: HTTPSConnectionPool(host='www.promesecal.gob.do', port=443): Read timed out. (read timeout=30)"
+      "descartados": 0,
+      "leidos": 10,
+      "nuevos": 0,
+      "repetidos": 10
     },
     "revistamercado": {
-      "descartados": 38,
+      "descartados": 37,
       "leidos": 40,
-      "nuevos": 2,
+      "nuevos": 3,
       "repetidos": 0
     },
     "sis_documentos": {
@@ -170,14 +173,11 @@
       "repetidos": 10
     },
     "sisalril_noticias": {
-      "descartados": 0,
-      "leidos": 10,
-      "nuevos": 2,
-      "repetidos": 8
+      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.sisalril.gob.do/feed/"
     }
   },
-  "inicio": "2026-12-16T04:38:48-04:00",
-  "nuevas": 17,
-  "repetidas": 97,
-  "total_historial": 549
+  "inicio": "2026-12-16T17:09:03-04:00",
+  "nuevas": 9,
+  "repetidas": 108,
+  "total_historial": 558
 }
