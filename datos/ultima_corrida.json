@@ -1,12 +1,12 @@
 {
   "corregidas": 0,
-  "descartadas": 1311,
+  "descartadas": 1293,
   "errores": 1,
-  "fin": "2026-12-17T01:59:46-04:00",
+  "fin": "2026-12-17T09:17:40-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 1,
-      "leidos": 1,
+      "descartados": 20,
+      "leidos": 20,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -47,22 +47,22 @@
       "repetidos": 1
     },
     "diariolibre_portada": {
-      "descartados": 68,
-      "leidos": 69,
-      "nuevos": 1,
-      "repetidos": 0
+      "descartados": 42,
+      "leidos": 43,
+      "nuevos": 0,
+      "repetidos": 1
     },
     "diariolibre_sitemap": {
-      "descartados": 485,
-      "leidos": 489,
+      "descartados": 481,
+      "leidos": 485,
       "nuevos": 0,
       "repetidos": 4
     },
     "diariosalud": {
-      "descartados": 12,
+      "descartados": 13,
       "leidos": 16,
       "nuevos": 0,
-      "repetidos": 4
+      "repetidos": 3
     },
     "digemaps_alertas": {
       "descartados": 0,
@@ -85,8 +85,8 @@
     "eldinero": {
       "descartados": 19,
       "leidos": 20,
-      "nuevos": 1,
-      "repetidos": 0
+      "nuevos": 0,
+      "repetidos": 1
     },
     "elnuevodiario": {
       "descartados": 10,
@@ -101,8 +101,8 @@
       "repetidos": 1
     },
     "hoy_portada": {
-      "descartados": 75,
-      "leidos": 75,
+      "descartados": 79,
+      "leidos": 79,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -115,12 +115,12 @@
     "listin_la_republica": {
       "descartados": 91,
       "leidos": 100,
-      "nuevos": 2,
-      "repetidos": 7
+      "nuevos": 0,
+      "repetidos": 9
     },
     "listin_sitemap": {
-      "descartados": 265,
-      "leidos": 272,
+      "descartados": 253,
+      "leidos": 260,
       "nuevos": 0,
       "repetidos": 7
     },
@@ -176,8 +176,8 @@
       "error": "SSLError: HTTPSConnectionPool(host='www.sisalril.gob.do', port=443): Max retries exceeded with url: /feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)')))"
     }
   },
-  "inicio": "2026-12-17T01:59:17-04:00",
-  "nuevas": 4,
-  "repetidas": 111,
+  "inicio": "2026-12-17T09:17:11-04:00",
+  "nuevas": 0,
+  "repetidas": 114,
   "total_historial": 562
 }
