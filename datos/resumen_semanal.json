@@ -1,18 +1,30 @@
 {
   "periodo": {
-    "inicio": "2026-12-09T00:00:00-04:00",
-    "fin": "2026-12-16T17:10:42-04:00",
-    "texto": "del 9 de diciembre de 2026 al 16 de diciembre de 2026"
+    "inicio": "2026-12-10T00:00:00-04:00",
+    "fin": "2026-12-17T01:59:49-04:00",
+    "texto": "del 10 de diciembre de 2026 al 17 de diciembre de 2026"
   },
-  "total": 74,
-  "de_medios": 65,
+  "total": 68,
+  "de_medios": 59,
   "de_organismos": 9,
   "por_prioridad": {
     "alta": 10,
-    "media": 55,
-    "baja": 9
+    "media": 47,
+    "baja": 11
   },
   "alta": [
+    {
+      "id": "a124a044c403",
+      "titulo": "Las remesas en República Dominicana y Centroamérica",
+      "medio": "Diario Libre",
+      "enlace": "https://www.diariolibre.com/economia/finanzas/2026/12/17/las-remesas-en-republica-dominicana-y-centroamerica/3751694",
+      "fecha": "2026-12-16T20:01:00-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "alta",
+      "motivo": "Menciona «per cápita»"
+    },
     {
       "id": "06e3cb87aa54",
       "titulo": "Regalar fundas plásticas puede costarle a un comercio hasta RD$990,000: desde qué día multan",
@@ -120,30 +132,18 @@
       "tipo": "noticia",
       "prioridad": "alta",
       "motivo": "Menciona «medicamentos de alto costo»"
-    },
-    {
-      "id": "2fa04c02e922",
-      "titulo": "Exportaciones per cápita: República Dominicana frente a América Centra",
-      "medio": "Diario Libre",
-      "enlace": "https://www.diariolibre.com/economia/finanzas/2026/12/09/exportaciones-per-capita-republica-dominicana-frente-a-america-centra/3744872",
-      "fecha": "2026-12-09T19:00:00-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "alta",
-      "motivo": "Menciona «per cápita»"
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 34,
-    "Regulación y gobierno": 32,
-    "Laboratorios": 17,
+    "Seguros de salud (ARS)": 30,
+    "Regulación y gobierno": 28,
+    "Laboratorios": 18,
     "Seguros generales": 6,
-    "Farmacia": 4
+    "Farmacia": 5
   },
   "por_tema": {
-    "Otros": 57,
-    "Regulación": 11,
+    "Otros": 52,
+    "Regulación": 10,
     "Precios": 4,
     "Resultados financieros": 1,
     "Alertas sanitarias": 1
@@ -151,7 +151,7 @@
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      19
+      16
     ],
     [
       "Pro Consumidor",
@@ -171,11 +171,11 @@
     ],
     [
       "TSS",
-      3
+      2
     ],
     [
       "DIDA",
-      3
+      2
     ],
     [
       "Servicio Nacional de Salud",
@@ -192,28 +192,24 @@
   ],
   "medios_mas_activos": [
     [
+      "Listín Diario",
+      10
+    ],
+    [
       "Revista Mercado",
       10
     ],
     [
-      "Listín Diario",
-      9
+      "Diario Libre",
+      7
     ],
     [
       "Diario Salud",
-      9
+      7
     ],
     [
       "N Digital",
-      8
-    ],
-    [
-      "Diario Libre",
-      8
-    ],
-    [
-      "elDinero",
-      5
+      6
     ],
     [
       "Acento",
@@ -226,6 +222,10 @@
     [
       "CNSS",
       4
+    ],
+    [
+      "elDinero",
+      3
     ],
     [
       "SISALRIL",
