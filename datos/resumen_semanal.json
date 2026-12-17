@@ -1,16 +1,16 @@
 {
   "periodo": {
     "inicio": "2026-12-10T00:00:00-04:00",
-    "fin": "2026-12-17T09:17:42-04:00",
+    "fin": "2026-12-17T18:11:28-04:00",
     "texto": "del 10 de diciembre de 2026 al 17 de diciembre de 2026"
   },
-  "total": 68,
-  "de_medios": 59,
+  "total": 76,
+  "de_medios": 67,
   "de_organismos": 9,
   "por_prioridad": {
     "alta": 10,
-    "media": 47,
-    "baja": 11
+    "media": 52,
+    "baja": 14
   },
   "alta": [
     {
@@ -135,27 +135,27 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 30,
-    "Regulación y gobierno": 28,
-    "Laboratorios": 18,
-    "Seguros generales": 6,
+    "Seguros de salud (ARS)": 34,
+    "Regulación y gobierno": 29,
+    "Laboratorios": 21,
+    "Seguros generales": 7,
     "Farmacia": 5
   },
   "por_tema": {
-    "Otros": 52,
+    "Otros": 59,
     "Regulación": 10,
-    "Precios": 4,
+    "Precios": 5,
     "Resultados financieros": 1,
     "Alertas sanitarias": 1
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      16
+      19
     ],
     [
       "Pro Consumidor",
-      10
+      11
     ],
     [
       "CNSS",
@@ -168,6 +168,10 @@
     [
       "Ministerio de Salud Pública",
       5
+    ],
+    [
+      "ARS Humano",
+      2
     ],
     [
       "TSS",
@@ -184,24 +188,20 @@
     [
       "Seguros Reservas",
       1
-    ],
-    [
-      "ARS Humano",
-      1
     ]
   ],
   "medios_mas_activos": [
     [
       "Listín Diario",
-      10
+      12
     ],
     [
       "Revista Mercado",
-      10
+      11
     ],
     [
       "Diario Libre",
-      7
+      9
     ],
     [
       "Diario Salud",
@@ -213,7 +213,7 @@
     ],
     [
       "Acento",
-      4
+      5
     ],
     [
       "Hoy",
@@ -224,11 +224,11 @@
       4
     ],
     [
-      "elDinero",
+      "Panorama",
       3
     ],
     [
-      "SISALRIL",
+      "elDinero",
       3
     ]
   ],
