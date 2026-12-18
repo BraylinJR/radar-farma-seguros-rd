@@ -1,18 +1,30 @@
 {
   "periodo": {
-    "inicio": "2026-12-10T00:00:00-04:00",
-    "fin": "2026-12-17T18:11:28-04:00",
-    "texto": "del 10 de diciembre de 2026 al 17 de diciembre de 2026"
+    "inicio": "2026-12-11T00:00:00-04:00",
+    "fin": "2026-12-18T01:30:40-04:00",
+    "texto": "del 11 de diciembre de 2026 al 18 de diciembre de 2026"
   },
-  "total": 76,
-  "de_medios": 67,
-  "de_organismos": 9,
+  "total": 65,
+  "de_medios": 59,
+  "de_organismos": 6,
   "por_prioridad": {
-    "alta": 10,
-    "media": 52,
-    "baja": 14
+    "alta": 8,
+    "media": 44,
+    "baja": 13
   },
   "alta": [
+    {
+      "id": "0ba265fcc8aa",
+      "titulo": "Luces y sombras de la Ley 87-01 a 25 años de su promulgación",
+      "medio": "Listín Diario",
+      "enlace": "https://listindiario.com/economia/20261218/luces-sombras-ley-87-01-25-anos-promulgacion_934194.html",
+      "fecha": "2026-12-18T00:00:00-04:00",
+      "precision": "dia",
+      "tema": "Regulación",
+      "tipo": "noticia",
+      "prioridad": "alta",
+      "motivo": "Menciona Ley 87-01"
+    },
     {
       "id": "a124a044c403",
       "titulo": "Las remesas en República Dominicana y Centroamérica",
@@ -96,70 +108,33 @@
       "tipo": "noticia",
       "prioridad": "alta",
       "motivo": "Menciona «registro sanitario»"
-    },
-    {
-      "id": "84bdba36e62d",
-      "titulo": "Cobro de fundas plásticas: lo que debes saber como consumidor",
-      "medio": "Acento",
-      "enlace": "https://acento.com.do/ecologia/cobro-de-fundas-plasticas-lo-que-debes-saber-como-consumidor-9804457.html",
-      "fecha": "2026-12-10T15:28:34-04:00",
-      "precision": "dia",
-      "tema": "Regulación",
-      "tipo": "noticia",
-      "prioridad": "alta",
-      "motivo": "Menciona Ley 98-25"
-    },
-    {
-      "id": "d5a2d9490def",
-      "titulo": "CNSS destaca avances en salud, pensiones y riesgos laborales",
-      "medio": "Diario Salud",
-      "enlace": "https://diariosalud.do/cnss-avances-salud-pensiones-riesgos-laborales-2026/",
-      "fecha": "2026-12-10T14:16:15-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "alta",
-      "motivo": "Menciona «medicamentos de alto costo»"
-    },
-    {
-      "id": "6a262f938afa",
-      "titulo": "Fondo de medicamentos de alto costo cubrirá 13 fármacos para 16 enfermedades en RD",
-      "medio": "Acento",
-      "enlace": "https://acento.com.do/salud/fondo-de-medicamentos-de-alto-costo-cubrira-13-farmacos-para-16-enfermedades-en-rd-9805830.html",
-      "fecha": "2026-12-10T12:36:33-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "alta",
-      "motivo": "Menciona «medicamentos de alto costo»"
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 34,
-    "Regulación y gobierno": 29,
-    "Laboratorios": 21,
-    "Seguros generales": 7,
-    "Farmacia": 5
+    "Seguros de salud (ARS)": 31,
+    "Regulación y gobierno": 21,
+    "Laboratorios": 18,
+    "Seguros generales": 5,
+    "Farmacia": 4
   },
   "por_tema": {
-    "Otros": 59,
-    "Regulación": 10,
-    "Precios": 5,
-    "Resultados financieros": 1,
-    "Alertas sanitarias": 1
+    "Otros": 52,
+    "Regulación": 9,
+    "Precios": 3,
+    "Resultados financieros": 1
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      19
+      18
     ],
     [
       "Pro Consumidor",
-      11
+      7
     ],
     [
       "CNSS",
-      10
+      6
     ],
     [
       "SISALRIL",
@@ -167,7 +142,7 @@
     ],
     [
       "Ministerio de Salud Pública",
-      5
+      4
     ],
     [
       "ARS Humano",
@@ -193,35 +168,23 @@
   "medios_mas_activos": [
     [
       "Listín Diario",
-      12
+      13
     ],
     [
       "Revista Mercado",
-      11
-    ],
-    [
-      "Diario Libre",
       9
     ],
     [
-      "Diario Salud",
-      7
+      "Diario Libre",
+      8
     ],
     [
       "N Digital",
       6
     ],
     [
-      "Acento",
-      5
-    ],
-    [
-      "Hoy",
-      4
-    ],
-    [
-      "CNSS",
-      4
+      "Diario Salud",
+      6
     ],
     [
       "Panorama",
@@ -230,6 +193,18 @@
     [
       "elDinero",
       3
+    ],
+    [
+      "SISALRIL",
+      3
+    ],
+    [
+      "Noticias SIN",
+      3
+    ],
+    [
+      "Hoy",
+      2
     ]
   ],
   "regulatorias": [
@@ -287,42 +262,6 @@
       "medio": "CNSS",
       "enlace": "https://cnss.gob.do/noticias/cnss-destaca-avances-en-proteccion-social-acceso-a-la-salud-y-fortalecimiento-de-las-pensiones-durante-2026/",
       "fecha": "2026-12-14T10:03:50-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
-    },
-    {
-      "id": "1f96a30d23f7",
-      "titulo": "Pro Consumidor eleva a 50 los comercios chinos sancionados por irregularidades",
-      "medio": "Pro Consumidor",
-      "enlace": "https://proconsumidor.gob.do/pro-consumidor-eleva-a-50-los-comercios-chinos-sancionados-por-irregularidades/",
-      "fecha": "2026-12-10T15:10:31-04:00",
-      "precision": "dia",
-      "tema": "Regulación",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
-    },
-    {
-      "id": "de91fd07208f",
-      "titulo": "CNSS fortalece la protección social con importantes avances en salud, pensiones y riesgos laborales",
-      "medio": "CNSS",
-      "enlace": "https://cnss.gob.do/noticias/cnss-fortalece-la-proteccion-social-con-importantes-avances-en-salud-pensiones-y-riesgos-laborales/",
-      "fecha": "2026-12-10T13:10:41-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
-    },
-    {
-      "id": "54886c5cecda",
-      "titulo": "CNSS destaca la seguridad social como derecho humano fundamental en el Día Internacional de los Derechos Humanos",
-      "medio": "CNSS",
-      "enlace": "https://cnss.gob.do/noticias/cnss-destaca-la-seguridad-social-como-derecho-humano-fundamental-en-el-dia-internacional-de-los-derechos-humanos/",
-      "fecha": "2026-12-10T13:10:14-04:00",
       "precision": "dia",
       "tema": "Otros",
       "tipo": "noticia",
