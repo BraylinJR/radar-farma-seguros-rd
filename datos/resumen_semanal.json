@@ -1,16 +1,16 @@
 {
   "periodo": {
     "inicio": "2026-12-11T00:00:00-04:00",
-    "fin": "2026-12-18T08:54:39-04:00",
+    "fin": "2026-12-18T18:05:59-04:00",
     "texto": "del 11 de diciembre de 2026 al 18 de diciembre de 2026"
   },
-  "total": 67,
-  "de_medios": 61,
-  "de_organismos": 6,
+  "total": 77,
+  "de_medios": 68,
+  "de_organismos": 9,
   "por_prioridad": {
     "alta": 8,
-    "media": 45,
-    "baja": 14
+    "media": 53,
+    "baja": 16
   },
   "alta": [
     {
@@ -111,34 +111,34 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 33,
-    "Regulación y gobierno": 22,
-    "Laboratorios": 18,
-    "Seguros generales": 5,
-    "Farmacia": 4
+    "Seguros de salud (ARS)": 38,
+    "Regulación y gobierno": 28,
+    "Laboratorios": 19,
+    "Seguros generales": 7,
+    "Farmacia": 5
   },
   "por_tema": {
-    "Otros": 54,
+    "Otros": 63,
     "Regulación": 9,
     "Precios": 3,
-    "Resultados financieros": 1
+    "Resultados financieros": 2
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      19
+      20
+    ],
+    [
+      "SISALRIL",
+      8
     ],
     [
       "Pro Consumidor",
-      7
+      8
     ],
     [
       "CNSS",
       6
-    ],
-    [
-      "SISALRIL",
-      5
     ],
     [
       "Ministerio de Salud Pública",
@@ -146,22 +146,22 @@
     ],
     [
       "ARS Humano",
-      2
+      3
     ],
     [
       "TSS",
-      2
+      3
     ],
     [
       "DIDA",
       2
     ],
     [
-      "Servicio Nacional de Salud",
+      "Superintendencia de Seguros",
       1
     ],
     [
-      "Seguros Reservas",
+      "Merck",
       1
     ]
   ],
@@ -172,42 +172,78 @@
     ],
     [
       "Revista Mercado",
-      9
+      11
+    ],
+    [
+      "Diario Libre",
+      10
     ],
     [
       "Diario Salud",
       8
     ],
     [
-      "Diario Libre",
-      8
+      "SISALRIL",
+      6
     ],
     [
       "N Digital",
       6
     ],
     [
-      "Panorama",
-      3
-    ],
-    [
       "elDinero",
-      3
+      4
     ],
     [
-      "SISALRIL",
-      3
-    ],
-    [
-      "Noticias SIN",
+      "Acento",
       3
     ],
     [
       "Hoy",
-      2
+      3
+    ],
+    [
+      "Panorama",
+      3
     ]
   ],
   "regulatorias": [
+    {
+      "id": "6025fdda61a1",
+      "titulo": "SISALRIL presenta herramienta para consultar expedientes médicos desde una sola interfaz",
+      "medio": "SISALRIL",
+      "enlace": "https://www.sisalril.gob.do/sisalril-presenta-herramienta-para-consultar-expedientes-medicos-desde-una-sola-interfaz/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-presenta-herramienta-para-consultar-expedientes-medicos-desde-una-sola-interfaz",
+      "fecha": "2026-12-18T15:31:29-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
+    {
+      "id": "7ffe5979ee70",
+      "titulo": "SISALRIL y OGTIC orientan a líderes comunitarios en Punto GOB Occidental en SDO",
+      "medio": "SISALRIL",
+      "enlace": "https://www.sisalril.gob.do/sisalril-y-ogtic-orientan-a-lideres-comunitarios-en-punto-gob-occidental-en-sdo/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-y-ogtic-orientan-a-lideres-comunitarios-en-punto-gob-occidental-en-sdo",
+      "fecha": "2026-12-18T12:00:58-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
+    {
+      "id": "4dfd08a1fcbb",
+      "titulo": "SISALRIL apuesta por la interoperabilidad para supervisar la salud en tiempo real",
+      "medio": "SISALRIL",
+      "enlace": "https://www.sisalril.gob.do/sisalril-apuesta-por-la-interoperabilidad-para-supervisar-la-salud-en-tiempo-real/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-apuesta-por-la-interoperabilidad-para-supervisar-la-salud-en-tiempo-real",
+      "fecha": "2026-12-18T09:49:15-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
     {
       "id": "bc103870c71e",
       "titulo": "CNSS fortalece la evaluación de la discapacidad permanente para agilizar el acceso a pensiones",
