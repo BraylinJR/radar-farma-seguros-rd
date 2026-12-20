@@ -1,12 +1,12 @@
 {
   "corregidas": 0,
-  "descartadas": 1057,
+  "descartadas": 1045,
   "errores": 0,
-  "fin": "2026-12-20T08:28:30-04:00",
+  "fin": "2026-12-20T17:42:09-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 23,
-      "leidos": 23,
+      "descartados": 46,
+      "leidos": 46,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -53,10 +53,10 @@
       "repetidos": 0
     },
     "diariolibre_sitemap": {
-      "descartados": 338,
-      "leidos": 343,
+      "descartados": 304,
+      "leidos": 307,
       "nuevos": 0,
-      "repetidos": 5
+      "repetidos": 3
     },
     "diariosalud": {
       "descartados": 14,
@@ -101,8 +101,8 @@
       "repetidos": 0
     },
     "hoy_portada": {
-      "descartados": 73,
-      "leidos": 73,
+      "descartados": 74,
+      "leidos": 74,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -113,16 +113,16 @@
       "repetidos": 1
     },
     "listin_la_republica": {
-      "descartados": 92,
+      "descartados": 93,
       "leidos": 100,
       "nuevos": 0,
-      "repetidos": 8
+      "repetidos": 7
     },
     "listin_sitemap": {
-      "descartados": 172,
-      "leidos": 176,
+      "descartados": 168,
+      "leidos": 171,
       "nuevos": 0,
-      "repetidos": 4
+      "repetidos": 3
     },
     "ndigital": {
       "descartados": 14,
@@ -155,10 +155,10 @@
       "repetidos": 10
     },
     "revistamercado": {
-      "descartados": 39,
+      "descartados": 40,
       "leidos": 40,
       "nuevos": 0,
-      "repetidos": 1
+      "repetidos": 0
     },
     "sis_documentos": {
       "descartados": 0,
@@ -179,8 +179,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-12-20T08:28:08-04:00",
+  "inicio": "2026-12-20T17:41:49-04:00",
   "nuevas": 0,
-  "repetidas": 118,
+  "repetidas": 113,
   "total_historial": 590
 }
