@@ -1,13 +1,13 @@
 {
   "corregidas": 0,
-  "descartadas": 992,
+  "descartadas": 1049,
   "errores": 0,
-  "fin": "2026-12-21T01:48:42-04:00",
+  "fin": "2026-12-21T11:36:59-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 3,
-      "leidos": 3,
-      "nuevos": 0,
+      "descartados": 47,
+      "leidos": 48,
+      "nuevos": 1,
       "repetidos": 0
     },
     "arecoa": {
@@ -41,20 +41,20 @@
       "repetidos": 0
     },
     "diariolibre_economia": {
-      "descartados": 30,
+      "descartados": 29,
       "leidos": 30,
       "nuevos": 0,
-      "repetidos": 0
+      "repetidos": 1
     },
     "diariolibre_portada": {
-      "descartados": 34,
-      "leidos": 34,
-      "nuevos": 0,
+      "descartados": 35,
+      "leidos": 36,
+      "nuevos": 1,
       "repetidos": 0
     },
     "diariolibre_sitemap": {
-      "descartados": 283,
-      "leidos": 286,
+      "descartados": 290,
+      "leidos": 293,
       "nuevos": 0,
       "repetidos": 3
     },
@@ -95,15 +95,15 @@
       "repetidos": 0
     },
     "hoy_economia": {
-      "descartados": 20,
+      "descartados": 19,
       "leidos": 20,
       "nuevos": 0,
-      "repetidos": 0
+      "repetidos": 1
     },
     "hoy_portada": {
-      "descartados": 73,
+      "descartados": 71,
       "leidos": 73,
-      "nuevos": 0,
+      "nuevos": 2,
       "repetidos": 0
     },
     "listin_economia": {
@@ -119,10 +119,10 @@
       "repetidos": 4
     },
     "listin_sitemap": {
-      "descartados": 172,
-      "leidos": 176,
-      "nuevos": 1,
-      "repetidos": 3
+      "descartados": 182,
+      "leidos": 186,
+      "nuevos": 0,
+      "repetidos": 4
     },
     "ndigital": {
       "descartados": 14,
@@ -137,16 +137,16 @@
       "repetidos": 0
     },
     "panorama": {
-      "descartados": 10,
+      "descartados": 9,
       "leidos": 10,
       "nuevos": 0,
-      "repetidos": 0
+      "repetidos": 1
     },
     "proconsumidor_noticias": {
       "descartados": 0,
       "leidos": 5,
-      "nuevos": 0,
-      "repetidos": 5
+      "nuevos": 1,
+      "repetidos": 4
     },
     "promesecal_noticias": {
       "descartados": 0,
@@ -179,8 +179,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-12-21T01:48:18-04:00",
-  "nuevas": 1,
-  "repetidas": 109,
-  "total_historial": 591
+  "inicio": "2026-12-21T11:36:40-04:00",
+  "nuevas": 5,
+  "repetidas": 112,
+  "total_historial": 596
 }

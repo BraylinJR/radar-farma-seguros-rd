@@ -1,16 +1,16 @@
 {
   "periodo": {
     "inicio": "2026-12-14T00:00:00-04:00",
-    "fin": "2026-12-21T01:48:46-04:00",
+    "fin": "2026-12-21T11:37:03-04:00",
     "texto": "del 14 de diciembre de 2026 al 21 de diciembre de 2026"
   },
-  "total": 73,
-  "de_medios": 64,
-  "de_organismos": 9,
+  "total": 78,
+  "de_medios": 68,
+  "de_organismos": 10,
   "por_prioridad": {
     "alta": 7,
-    "media": 48,
-    "baja": 18
+    "media": 52,
+    "baja": 19
   },
   "alta": [
     {
@@ -99,30 +99,30 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 32,
-    "Regulación y gobierno": 26,
+    "Seguros de salud (ARS)": 33,
+    "Regulación y gobierno": 29,
     "Laboratorios": 19,
-    "Seguros generales": 10,
+    "Seguros generales": 11,
     "Farmacia": 7
   },
   "por_tema": {
-    "Otros": 62,
-    "Regulación": 7,
+    "Otros": 65,
+    "Regulación": 9,
     "Resultados financieros": 2,
     "Precios": 2
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      14
+      15
+    ],
+    [
+      "Pro Consumidor",
+      9
     ],
     [
       "SISALRIL",
       8
-    ],
-    [
-      "Pro Consumidor",
-      6
     ],
     [
       "CNSS",
@@ -159,12 +159,12 @@
       16
     ],
     [
-      "Revista Mercado",
+      "Diario Libre",
       10
     ],
     [
-      "Diario Libre",
-      9
+      "Revista Mercado",
+      10
     ],
     [
       "Diario Salud",
@@ -175,27 +175,39 @@
       6
     ],
     [
+      "Hoy",
+      5
+    ],
+    [
       "Acento",
-      4
+      5
     ],
     [
       "elDinero",
       4
     ],
     [
-      "Hoy",
-      3
-    ],
-    [
       "N Digital",
       3
     ],
     [
-      "El Día",
+      "Pro Consumidor",
       2
     ]
   ],
   "regulatorias": [
+    {
+      "id": "784405e68976",
+      "titulo": "Pro Consumidor reforzará la vigilancia en lechoneras y carnicerías durante la Navidad",
+      "medio": "Pro Consumidor",
+      "enlace": "https://proconsumidor.gob.do/pro-consumidor-reforzara-la-vigilancia-en-lechoneras-y-carnicerias-durante-la-navidad/",
+      "fecha": "2026-12-21T10:08:55-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
     {
       "id": "6025fdda61a1",
       "titulo": "SISALRIL presenta herramienta para consultar expedientes médicos desde una sola interfaz",
