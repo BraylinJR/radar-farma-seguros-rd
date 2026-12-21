@@ -1,16 +1,16 @@
 {
   "periodo": {
-    "inicio": "2026-12-13T00:00:00-04:00",
-    "fin": "2026-12-20T17:42:13-04:00",
-    "texto": "del 13 de diciembre de 2026 al 20 de diciembre de 2026"
+    "inicio": "2026-12-14T00:00:00-04:00",
+    "fin": "2026-12-21T01:48:46-04:00",
+    "texto": "del 14 de diciembre de 2026 al 21 de diciembre de 2026"
   },
-  "total": 75,
-  "de_medios": 66,
+  "total": 73,
+  "de_medios": 64,
   "de_organismos": 9,
   "por_prioridad": {
-    "alta": 8,
+    "alta": 7,
     "media": 48,
-    "baja": 19
+    "baja": 18
   },
   "alta": [
     {
@@ -96,37 +96,25 @@
       "tipo": "noticia",
       "prioridad": "alta",
       "motivo": "Menciona «per cápita»"
-    },
-    {
-      "id": "25ccec2a6e82",
-      "titulo": "Productos sin registro y artículos para adultos expuestos a menores entre violaciones de comercios chinos",
-      "medio": "N Digital",
-      "enlace": "https://n.com.do/2026/12/13/violaciones-sanitarias-comercios-pro-consumidor-menores/",
-      "fecha": "2026-12-13T14:30:05-04:00",
-      "precision": "dia",
-      "tema": "Regulación",
-      "tipo": "noticia",
-      "prioridad": "alta",
-      "motivo": "Menciona «registro sanitario»"
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 33,
-    "Regulación y gobierno": 27,
-    "Laboratorios": 21,
-    "Seguros generales": 9,
+    "Seguros de salud (ARS)": 32,
+    "Regulación y gobierno": 26,
+    "Laboratorios": 19,
+    "Seguros generales": 10,
     "Farmacia": 7
   },
   "por_tema": {
-    "Otros": 63,
-    "Regulación": 8,
+    "Otros": 62,
+    "Regulación": 7,
     "Resultados financieros": 2,
     "Precios": 2
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      15
+      14
     ],
     [
       "SISALRIL",
@@ -134,7 +122,7 @@
     ],
     [
       "Pro Consumidor",
-      7
+      6
     ],
     [
       "CNSS",
@@ -161,26 +149,26 @@
       2
     ],
     [
-      "Superintendencia de Seguros",
+      "Seguros Worldwide",
       1
     ]
   ],
   "medios_mas_activos": [
     [
       "Listín Diario",
-      15
-    ],
-    [
-      "Diario Libre",
-      10
+      16
     ],
     [
       "Revista Mercado",
       10
     ],
     [
+      "Diario Libre",
+      9
+    ],
+    [
       "Diario Salud",
-      8
+      7
     ],
     [
       "SISALRIL",
@@ -195,11 +183,11 @@
       4
     ],
     [
-      "N Digital",
-      4
+      "Hoy",
+      3
     ],
     [
-      "Hoy",
+      "N Digital",
       3
     ],
     [
