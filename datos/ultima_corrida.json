@@ -1,14 +1,14 @@
 {
   "corregidas": 0,
-  "descartadas": 1107,
-  "errores": 0,
-  "fin": "2026-12-22T10:12:57-04:00",
+  "descartadas": 1182,
+  "errores": 1,
+  "fin": "2026-12-22T19:14:17-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 23,
-      "leidos": 23,
-      "nuevos": 0,
-      "repetidos": 0
+      "descartados": 57,
+      "leidos": 60,
+      "nuevos": 2,
+      "repetidos": 1
     },
     "arecoa": {
       "descartados": 10,
@@ -35,10 +35,10 @@
       "repetidos": 0
     },
     "diariolibre_actualidad": {
-      "descartados": 30,
+      "descartados": 29,
       "leidos": 30,
       "nuevos": 0,
-      "repetidos": 0
+      "repetidos": 1
     },
     "diariolibre_economia": {
       "descartados": 29,
@@ -47,21 +47,21 @@
       "repetidos": 1
     },
     "diariolibre_portada": {
-      "descartados": 35,
-      "leidos": 35,
-      "nuevos": 0,
+      "descartados": 36,
+      "leidos": 38,
+      "nuevos": 2,
       "repetidos": 0
     },
     "diariolibre_sitemap": {
-      "descartados": 316,
-      "leidos": 317,
-      "nuevos": 0,
-      "repetidos": 1
+      "descartados": 366,
+      "leidos": 370,
+      "nuevos": 1,
+      "repetidos": 3
     },
     "diariosalud": {
-      "descartados": 16,
+      "descartados": 15,
       "leidos": 16,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 0
     },
     "digemaps_alertas": {
@@ -77,15 +77,15 @@
       "repetidos": 10
     },
     "eldia": {
-      "descartados": 15,
+      "descartados": 14,
       "leidos": 15,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 0
     },
     "eldinero": {
-      "descartados": 20,
+      "descartados": 19,
       "leidos": 20,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 0
     },
     "elnuevodiario": {
@@ -101,10 +101,10 @@
       "repetidos": 1
     },
     "hoy_portada": {
-      "descartados": 72,
-      "leidos": 73,
-      "nuevos": 0,
-      "repetidos": 1
+      "descartados": 68,
+      "leidos": 71,
+      "nuevos": 1,
+      "repetidos": 2
     },
     "listin_economia": {
       "descartados": 99,
@@ -113,21 +113,21 @@
       "repetidos": 1
     },
     "listin_la_republica": {
-      "descartados": 99,
+      "descartados": 97,
       "leidos": 100,
-      "nuevos": 0,
+      "nuevos": 2,
       "repetidos": 1
     },
     "listin_sitemap": {
-      "descartados": 230,
-      "leidos": 232,
-      "nuevos": 0,
-      "repetidos": 2
+      "descartados": 232,
+      "leidos": 237,
+      "nuevos": 1,
+      "repetidos": 4
     },
     "ndigital": {
-      "descartados": 14,
+      "descartados": 13,
       "leidos": 14,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 0
     },
     "noticiassin": {
@@ -149,15 +149,12 @@
       "repetidos": 5
     },
     "promesecal_noticias": {
-      "descartados": 0,
-      "leidos": 10,
-      "nuevos": 0,
-      "repetidos": 10
+      "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://www.promesecal.gob.do/feed/"
     },
     "revistamercado": {
-      "descartados": 40,
+      "descartados": 39,
       "leidos": 40,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 0
     },
     "sis_documentos": {
@@ -175,12 +172,12 @@
     "sisalril_noticias": {
       "descartados": 0,
       "leidos": 10,
-      "nuevos": 0,
-      "repetidos": 10
+      "nuevos": 1,
+      "repetidos": 9
     }
   },
-  "inicio": "2026-12-22T10:12:37-04:00",
-  "nuevas": 0,
-  "repetidas": 103,
-  "total_historial": 598
+  "inicio": "2026-12-22T19:13:09-04:00",
+  "nuevas": 15,
+  "repetidas": 99,
+  "total_historial": 613
 }

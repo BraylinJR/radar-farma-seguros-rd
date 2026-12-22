@@ -1,16 +1,16 @@
 {
   "periodo": {
     "inicio": "2026-12-15T00:00:00-04:00",
-    "fin": "2026-12-22T10:13:01-04:00",
+    "fin": "2026-12-22T19:14:20-04:00",
     "texto": "del 15 de diciembre de 2026 al 22 de diciembre de 2026"
   },
-  "total": 70,
-  "de_medios": 63,
-  "de_organismos": 7,
+  "total": 85,
+  "de_medios": 77,
+  "de_organismos": 8,
   "por_prioridad": {
     "alta": 7,
-    "media": 45,
-    "baja": 18
+    "media": 59,
+    "baja": 19
   },
   "alta": [
     {
@@ -99,34 +99,36 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 31,
-    "Regulación y gobierno": 24,
-    "Laboratorios": 14,
-    "Seguros generales": 10,
-    "Farmacia": 8
+    "Seguros de salud (ARS)": 42,
+    "Regulación y gobierno": 28,
+    "Laboratorios": 15,
+    "Seguros generales": 12,
+    "Farmacia": 9
   },
   "por_tema": {
-    "Otros": 58,
-    "Regulación": 8,
+    "Otros": 69,
+    "Regulación": 10,
     "Resultados financieros": 2,
-    "Precios": 2
+    "Precios": 2,
+    "Alertas sanitarias": 1,
+    "Lanzamientos": 1
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      16
-    ],
-    [
-      "Pro Consumidor",
-      8
+      24
     ],
     [
       "SISALRIL",
-      7
+      9
+    ],
+    [
+      "Pro Consumidor",
+      9
     ],
     [
       "ARS Humano",
-      3
+      4
     ],
     [
       "TSS",
@@ -135,6 +137,10 @@
     [
       "CNSS",
       3
+    ],
+    [
+      "Ministerio de Salud Pública",
+      2
     ],
     [
       "DIDA",
@@ -147,55 +153,63 @@
     [
       "Seguros Worldwide",
       1
-    ],
-    [
-      "Bayer",
-      1
     ]
   ],
   "medios_mas_activos": [
     [
       "Listín Diario",
-      15
+      18
     ],
     [
       "Diario Libre",
-      9
+      12
     ],
     [
       "Revista Mercado",
-      9
-    ],
-    [
-      "Hoy",
-      5
+      10
     ],
     [
       "Acento",
-      5
+      7
     ],
     [
-      "SISALRIL",
-      5
+      "Hoy",
+      6
     ],
     [
       "Diario Salud",
-      5
+      6
+    ],
+    [
+      "SISALRIL",
+      6
     ],
     [
       "elDinero",
-      4
+      5
     ],
     [
       "El Día",
-      3
+      4
     ],
     [
       "N Digital",
-      3
+      4
     ]
   ],
   "regulatorias": [
+    {
+      "id": "b8cb13f35b4a",
+      "titulo": "SISALRIL automatiza el intercambio de datos del Seguro de Riesgos Laborales con el IDOPPRIL",
+      "medio": "SISALRIL",
+      "enlace": "https://www.sisalril.gob.do/sisalril-automatiza-el-intercambio-de-datos-del-seguro-de-riesgos-laborales-con-el-idoppril/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-automatiza-el-intercambio-de-datos-del-seguro-de-riesgos-laborales-con-el-idoppril",
+      "fecha": "2026-12-22T11:30:04-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
     {
       "id": "784405e68976",
       "titulo": "Pro Consumidor reforzará la vigilancia en lechoneras y carnicerías durante la Navidad",
