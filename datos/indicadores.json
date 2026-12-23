@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T09:56:55-04:00",
+  "actualizado": "2026-12-23T19:07:44-04:00",
   "fuente": "Banco Central de la República Dominicana",
   "pagina_fuente": "https://www.bancentral.gov.do/a/d/2533-sector-real",
   "tarjetas": [
@@ -216,17 +216,13 @@
     {
       "id": "imae",
       "nombre": "Actividad económica (IMAE)",
-      "valor": 5.4,
+      "valor": 5.1,
       "decimales": 1,
-      "texto_valor": "5.4 %",
-      "periodo": "octubre 2026 · preliminar",
-      "comparacion": "Ene–oct: 4.7 % · septiembre: 5.7 %",
+      "texto_valor": "5.1 %",
+      "periodo": "noviembre 2026",
+      "comparacion": "Ene–nov: 4.8 % · octubre: 5.4 %",
       "direccion": "baja",
       "serie": [
-        {
-          "etiqueta": "oct 2025",
-          "valor": -0.1
-        },
         {
           "etiqueta": "nov 2025",
           "valor": 3.7
@@ -274,6 +270,10 @@
         {
           "etiqueta": "oct 2026",
           "valor": 5.4
+        },
+        {
+          "etiqueta": "nov 2026",
+          "valor": 5.1
         }
       ],
       "fuente": {

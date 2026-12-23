@@ -1,16 +1,16 @@
 {
   "periodo": {
     "inicio": "2026-12-16T00:00:00-04:00",
-    "fin": "2026-12-23T09:56:58-04:00",
+    "fin": "2026-12-23T19:07:47-04:00",
     "texto": "del 16 de diciembre de 2026 al 23 de diciembre de 2026"
   },
-  "total": 72,
-  "de_medios": 67,
+  "total": 79,
+  "de_medios": 74,
   "de_organismos": 5,
   "por_prioridad": {
     "alta": 4,
-    "media": 51,
-    "baja": 17
+    "media": 56,
+    "baja": 19
   },
   "alta": [
     {
@@ -63,14 +63,14 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 36,
+    "Seguros de salud (ARS)": 41,
     "Regulación y gobierno": 21,
-    "Seguros generales": 12,
-    "Laboratorios": 12,
-    "Farmacia": 8
+    "Laboratorios": 13,
+    "Seguros generales": 13,
+    "Farmacia": 9
   },
   "por_tema": {
-    "Otros": 59,
+    "Otros": 66,
     "Regulación": 9,
     "Alertas sanitarias": 1,
     "Lanzamientos": 1,
@@ -80,7 +80,7 @@
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      22
+      27
     ],
     [
       "Pro Consumidor",
@@ -99,6 +99,10 @@
       3
     ],
     [
+      "Colegio Médico Dominicano",
+      2
+    ],
+    [
       "Ministerio de Salud Pública",
       1
     ],
@@ -113,40 +117,36 @@
     [
       "Bayer",
       1
-    ],
-    [
-      "Superintendencia de Seguros",
-      1
     ]
   ],
   "medios_mas_activos": [
     [
       "Listín Diario",
-      17
+      19
     ],
     [
       "Diario Libre",
-      10
+      12
+    ],
+    [
+      "Hoy",
+      8
     ],
     [
       "Revista Mercado",
       8
     ],
     [
-      "Hoy",
-      7
-    ],
-    [
       "Acento",
       7
     ],
     [
-      "El Día",
+      "Diario Salud",
       5
     ],
     [
-      "Diario Salud",
-      4
+      "El Día",
+      5
     ],
     [
       "elDinero",
