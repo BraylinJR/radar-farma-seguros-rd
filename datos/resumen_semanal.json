@@ -1,16 +1,16 @@
 {
   "periodo": {
-    "inicio": "2026-12-15T00:00:00-04:00",
-    "fin": "2026-12-22T19:14:20-04:00",
-    "texto": "del 15 de diciembre de 2026 al 22 de diciembre de 2026"
+    "inicio": "2026-12-16T00:00:00-04:00",
+    "fin": "2026-12-23T02:09:30-04:00",
+    "texto": "del 16 de diciembre de 2026 al 23 de diciembre de 2026"
   },
-  "total": 85,
-  "de_medios": 77,
-  "de_organismos": 8,
+  "total": 71,
+  "de_medios": 66,
+  "de_organismos": 5,
   "por_prioridad": {
-    "alta": 7,
-    "media": 59,
-    "baja": 19
+    "alta": 4,
+    "media": 50,
+    "baja": 17
   },
   "alta": [
     {
@@ -60,71 +60,35 @@
       "tipo": "noticia",
       "prioridad": "alta",
       "motivo": "Menciona Ley 98-25"
-    },
-    {
-      "id": "4deb430b2287",
-      "titulo": "AMA presenta anteproyecto de ley sobre mala práctica médica en encuentro con la DIDA",
-      "medio": "Diario Salud",
-      "enlace": "https://diariosalud.do/ama-anteproyecto-ley-mala-practica-medica/",
-      "fecha": "2026-12-15T15:29:13-04:00",
-      "precision": "dia",
-      "tema": "Regulación",
-      "tipo": "noticia",
-      "prioridad": "alta",
-      "motivo": "Menciona «anteproyecto de ley»"
-    },
-    {
-      "id": "6e7e7b8a4853",
-      "titulo": "El ABC de las fundas plásticas: cuáles ya no son gratis en RD, cuánto cobran y quién fija el precio",
-      "medio": "Revista Mercado",
-      "enlace": "https://revistamercado.do/actualidad/el-abc-de-las-fundas-plasticas-cuales-ya-no-son-gratis-en-rd-cuanto-cobran-y-quien-fija-el-precio/",
-      "fecha": "2026-12-15T09:58:07-04:00",
-      "precision": "dia",
-      "tema": "Precios",
-      "tipo": "noticia",
-      "prioridad": "alta",
-      "motivo": "Menciona Ley 98-25"
-    },
-    {
-      "id": "54d35b39508b",
-      "titulo": "CNSS aumenta a RD$2,052.50 el per cápita por afiliado; DIDA dice que espera mejoras en el copago",
-      "medio": "Noticias SIN",
-      "enlace": "https://noticiassin.com/pais/nacional/2026/12/15/cnss-sube-a-rd2052-50-la-capita-y-dida-pide-menor-copago-2188987/",
-      "fecha": "2026-12-15T09:28:18-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "alta",
-      "motivo": "Menciona «per cápita»"
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 42,
-    "Regulación y gobierno": 28,
-    "Laboratorios": 15,
+    "Seguros de salud (ARS)": 35,
+    "Regulación y gobierno": 21,
     "Seguros generales": 12,
-    "Farmacia": 9
+    "Laboratorios": 12,
+    "Farmacia": 8
   },
   "por_tema": {
-    "Otros": 69,
-    "Regulación": 10,
-    "Resultados financieros": 2,
-    "Precios": 2,
+    "Otros": 58,
+    "Regulación": 9,
     "Alertas sanitarias": 1,
-    "Lanzamientos": 1
+    "Lanzamientos": 1,
+    "Resultados financieros": 1,
+    "Precios": 1
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      24
-    ],
-    [
-      "SISALRIL",
-      9
+      21
     ],
     [
       "Pro Consumidor",
       9
+    ],
+    [
+      "SISALRIL",
+      6
     ],
     [
       "ARS Humano",
@@ -135,16 +99,8 @@
       3
     ],
     [
-      "CNSS",
-      3
-    ],
-    [
       "Ministerio de Salud Pública",
-      2
-    ],
-    [
-      "DIDA",
-      2
+      1
     ],
     [
       "Farmacia Carol",
@@ -153,48 +109,56 @@
     [
       "Seguros Worldwide",
       1
+    ],
+    [
+      "Bayer",
+      1
+    ],
+    [
+      "Superintendencia de Seguros",
+      1
     ]
   ],
   "medios_mas_activos": [
     [
       "Listín Diario",
-      18
+      17
     ],
     [
       "Diario Libre",
-      12
+      10
     ],
     [
       "Revista Mercado",
-      10
+      8
+    ],
+    [
+      "Hoy",
+      7
     ],
     [
       "Acento",
       7
     ],
     [
-      "Hoy",
-      6
-    ],
-    [
-      "Diario Salud",
-      6
-    ],
-    [
-      "SISALRIL",
-      6
-    ],
-    [
-      "elDinero",
+      "El Día",
       5
     ],
     [
-      "El Día",
+      "Diario Salud",
+      4
+    ],
+    [
+      "elDinero",
+      4
+    ],
+    [
+      "SISALRIL",
       4
     ],
     [
       "N Digital",
-      4
+      2
     ]
   ],
   "regulatorias": [
@@ -252,30 +216,6 @@
       "medio": "SISALRIL",
       "enlace": "https://www.sisalril.gob.do/sisalril-apuesta-por-la-interoperabilidad-para-supervisar-la-salud-en-tiempo-real/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-apuesta-por-la-interoperabilidad-para-supervisar-la-salud-en-tiempo-real",
       "fecha": "2026-12-18T09:49:15-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
-    },
-    {
-      "id": "bc103870c71e",
-      "titulo": "CNSS fortalece la evaluación de la discapacidad permanente para agilizar el acceso a pensiones",
-      "medio": "CNSS",
-      "enlace": "https://cnss.gob.do/noticias/cnss-fortalece-la-evaluacion-de-la-discapacidad-permanente-para-agilizar-el-acceso-a-pensiones/",
-      "fecha": "2026-12-15T14:22:19-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
-    },
-    {
-      "id": "86f86b157653",
-      "titulo": "SISALRIL presenta propuestas para ampliar beneficios a pensionados y modernizar la conciliación en la seguridad social",
-      "medio": "SISALRIL",
-      "enlace": "https://www.sisalril.gob.do/sisalril-presenta-propuestas-para-ampliar-beneficios-a-pensionados-y-modernizar-la-conciliacion-en-la-seguridad-social/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-presenta-propuestas-para-ampliar-beneficios-a-pensionados-y-modernizar-la-conciliacion-en-la-seguridad-social",
-      "fecha": "2026-12-15T13:02:18-04:00",
       "precision": "dia",
       "tema": "Otros",
       "tipo": "noticia",
