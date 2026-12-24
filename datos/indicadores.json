@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T10:06:12-04:00",
+  "actualizado": "2026-12-24T19:00:34-04:00",
   "fuente": "Banco Central de la República Dominicana",
   "pagina_fuente": "https://www.bancentral.gov.do/a/d/2533-sector-real",
   "tarjetas": [
@@ -219,8 +219,8 @@
       "valor": 5.1,
       "decimales": 1,
       "texto_valor": "5.1 %",
-      "periodo": "noviembre 2026 · preliminar",
-      "comparacion": "Octubre: 5.4 % · ene–oct: 4.7 %",
+      "periodo": "noviembre 2026",
+      "comparacion": "Ene–nov: 4.8 % · octubre: 5.4 %",
       "direccion": "baja",
       "serie": [
         {
@@ -279,11 +279,9 @@
       "fuente": {
         "nombre": "BCRD · Indicador Mensual de Actividad Económica (IMAE, base 2018)",
         "archivo": "https://cdn.bancentral.gov.do/documents/estadisticas/sector-real/documents/imae_2018.xlsx",
-        "pagina": "https://www.bancentral.gov.do/a/d/2533-sector-real",
-        "nota": "https://www.bancentral.gov.do/a/d/6747"
+        "pagina": "https://www.bancentral.gov.do/a/d/2533-sector-real"
       },
-      "desactualizado": false,
-      "aclaracion": "Dato de la nota de prensa del BCRD del 2026-12-23; el archivo de datos aún no incluye noviembre."
+      "desactualizado": false
     },
     {
       "id": "salud_actividad",

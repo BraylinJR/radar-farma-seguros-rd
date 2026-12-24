@@ -1,12 +1,12 @@
 {
   "corregidas": 0,
-  "descartadas": 1274,
-  "errores": 2,
-  "fin": "2026-12-24T10:06:12-04:00",
+  "descartadas": 1333,
+  "errores": 0,
+  "fin": "2026-12-24T19:00:33-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 27,
-      "leidos": 27,
+      "descartados": 73,
+      "leidos": 73,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -17,10 +17,16 @@
       "repetidos": 0
     },
     "cnss_normativas": {
-      "error": "HTTPError: 520 Server Error: <none> for url: https://cnss.gob.do/documentos/legal/normativas/"
+      "descartados": 0,
+      "leidos": 16,
+      "nuevos": 0,
+      "repetidos": 16
     },
     "cnss_noticias": {
-      "error": "HTTPError: 520 Server Error: <none> for url: https://www.cnss.gob.do/feed/"
+      "descartados": 0,
+      "leidos": 10,
+      "nuevos": 0,
+      "repetidos": 10
     },
     "deultimominuto": {
       "descartados": 10,
@@ -35,22 +41,22 @@
       "repetidos": 1
     },
     "diariolibre_economia": {
-      "descartados": 29,
+      "descartados": 28,
       "leidos": 30,
       "nuevos": 0,
-      "repetidos": 1
+      "repetidos": 2
     },
     "diariolibre_portada": {
-      "descartados": 37,
-      "leidos": 37,
-      "nuevos": 0,
+      "descartados": 33,
+      "leidos": 35,
+      "nuevos": 2,
       "repetidos": 0
     },
     "diariolibre_sitemap": {
-      "descartados": 441,
-      "leidos": 447,
+      "descartados": 460,
+      "leidos": 467,
       "nuevos": 0,
-      "repetidos": 6
+      "repetidos": 7
     },
     "diariosalud": {
       "descartados": 14,
@@ -71,16 +77,16 @@
       "repetidos": 10
     },
     "eldia": {
-      "descartados": 15,
+      "descartados": 14,
       "leidos": 15,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 0
     },
     "eldinero": {
-      "descartados": 19,
+      "descartados": 20,
       "leidos": 20,
       "nuevos": 0,
-      "repetidos": 1
+      "repetidos": 0
     },
     "elnuevodiario": {
       "descartados": 10,
@@ -95,9 +101,9 @@
       "repetidos": 0
     },
     "hoy_portada": {
-      "descartados": 75,
-      "leidos": 75,
-      "nuevos": 0,
+      "descartados": 71,
+      "leidos": 72,
+      "nuevos": 1,
       "repetidos": 0
     },
     "listin_economia": {
@@ -108,13 +114,13 @@
     },
     "listin_la_republica": {
       "descartados": 95,
-      "leidos": 99,
-      "nuevos": 0,
+      "leidos": 100,
+      "nuevos": 1,
       "repetidos": 4
     },
     "listin_sitemap": {
-      "descartados": 271,
-      "leidos": 276,
+      "descartados": 276,
+      "leidos": 281,
       "nuevos": 0,
       "repetidos": 5
     },
@@ -125,15 +131,15 @@
       "repetidos": 0
     },
     "noticiassin": {
-      "descartados": 10,
+      "descartados": 9,
       "leidos": 10,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 0
     },
     "panorama": {
-      "descartados": 10,
+      "descartados": 9,
       "leidos": 10,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 0
     },
     "proconsumidor_noticias": {
@@ -173,8 +179,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-12-24T10:05:29-04:00",
-  "nuevas": 0,
-  "repetidas": 91,
-  "total_historial": 628
+  "inicio": "2026-12-24T19:00:14-04:00",
+  "nuevas": 7,
+  "repetidas": 118,
+  "total_historial": 635
 }
