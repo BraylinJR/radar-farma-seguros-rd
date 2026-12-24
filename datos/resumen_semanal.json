@@ -1,16 +1,16 @@
 {
   "periodo": {
-    "inicio": "2026-12-16T00:00:00-04:00",
-    "fin": "2026-12-23T19:07:47-04:00",
-    "texto": "del 16 de diciembre de 2026 al 23 de diciembre de 2026"
+    "inicio": "2026-12-17T00:00:00-04:00",
+    "fin": "2026-12-24T02:16:13-04:00",
+    "texto": "del 17 de diciembre de 2026 al 24 de diciembre de 2026"
   },
-  "total": 79,
-  "de_medios": 74,
+  "total": 68,
+  "de_medios": 63,
   "de_organismos": 5,
   "por_prioridad": {
-    "alta": 4,
-    "media": 56,
-    "baja": 19
+    "alta": 1,
+    "media": 46,
+    "baja": 21
   },
   "alta": [
     {
@@ -24,54 +24,18 @@
       "tipo": "noticia",
       "prioridad": "alta",
       "motivo": "Menciona Ley 87-01"
-    },
-    {
-      "id": "a124a044c403",
-      "titulo": "Las remesas en República Dominicana y Centroamérica",
-      "medio": "Diario Libre",
-      "enlace": "https://www.diariolibre.com/economia/finanzas/2026/12/17/las-remesas-en-republica-dominicana-y-centroamerica/3751694",
-      "fecha": "2026-12-16T20:01:00-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "alta",
-      "motivo": "Menciona «per cápita»"
-    },
-    {
-      "id": "06e3cb87aa54",
-      "titulo": "Regalar fundas plásticas puede costarle a un comercio hasta RD$990,000: desde qué día multan",
-      "medio": "Revista Mercado",
-      "enlace": "https://revistamercado.do/money-invest/daily-news/multa-regalar-fundas-plasticas-rd-cuanto-es-desde-cuando/",
-      "fecha": "2026-12-16T12:58:02-04:00",
-      "precision": "dia",
-      "tema": "Regulación",
-      "tipo": "noticia",
-      "prioridad": "alta",
-      "motivo": "Menciona Ley 98-25"
-    },
-    {
-      "id": "f80304bed58b",
-      "titulo": "¿Te pueden obligar a comprar una funda en RD? Lo que dice la resolución y dónde puedes reclamar",
-      "medio": "Revista Mercado",
-      "enlace": "https://revistamercado.do/actualidad/te-pueden-obligar-a-comprar-una-funda-en-rd-lo-que-dice-la-resolucion-y-donde-puedes-reclamar/",
-      "fecha": "2026-12-16T11:12:09-04:00",
-      "precision": "dia",
-      "tema": "Regulación",
-      "tipo": "noticia",
-      "prioridad": "alta",
-      "motivo": "Menciona Ley 98-25"
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 41,
-    "Regulación y gobierno": 21,
-    "Laboratorios": 13,
+    "Seguros de salud (ARS)": 36,
+    "Regulación y gobierno": 15,
     "Seguros generales": 13,
-    "Farmacia": 9
+    "Laboratorios": 13,
+    "Farmacia": 7
   },
   "por_tema": {
-    "Otros": 66,
-    "Regulación": 9,
+    "Otros": 59,
+    "Regulación": 5,
     "Alertas sanitarias": 1,
     "Lanzamientos": 1,
     "Resultados financieros": 1,
@@ -80,23 +44,19 @@
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      27
+      25
     ],
     [
       "Pro Consumidor",
-      9
+      6
     ],
     [
       "SISALRIL",
-      6
+      5
     ],
     [
       "ARS Humano",
       4
-    ],
-    [
-      "TSS",
-      3
     ],
     [
       "Colegio Médico Dominicano",
@@ -117,39 +77,43 @@
     [
       "Bayer",
       1
+    ],
+    [
+      "Superintendencia de Seguros",
+      1
     ]
   ],
   "medios_mas_activos": [
     [
       "Listín Diario",
-      19
+      15
     ],
     [
       "Diario Libre",
-      12
+      11
     ],
     [
       "Hoy",
-      8
-    ],
-    [
-      "Revista Mercado",
-      8
-    ],
-    [
-      "Acento",
       7
     ],
     [
-      "Diario Salud",
-      5
+      "Acento",
+      6
     ],
     [
-      "El Día",
+      "Revista Mercado",
       5
     ],
     [
       "elDinero",
+      4
+    ],
+    [
+      "Diario Salud",
+      4
+    ],
+    [
+      "El Día",
       4
     ],
     [
@@ -158,7 +122,7 @@
     ],
     [
       "Panorama",
-      2
+      3
     ]
   ],
   "regulatorias": [
