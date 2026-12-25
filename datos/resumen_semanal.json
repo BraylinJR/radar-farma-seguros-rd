@@ -1,16 +1,16 @@
 {
   "periodo": {
     "inicio": "2026-12-18T00:00:00-04:00",
-    "fin": "2026-12-25T02:15:05-04:00",
+    "fin": "2026-12-25T10:01:55-04:00",
     "texto": "del 18 de diciembre de 2026 al 25 de diciembre de 2026"
   },
-  "total": 65,
-  "de_medios": 60,
+  "total": 67,
+  "de_medios": 62,
   "de_organismos": 5,
   "por_prioridad": {
     "alta": 1,
-    "media": 45,
-    "baja": 19
+    "media": 46,
+    "baja": 20
   },
   "alta": [
     {
@@ -27,14 +27,14 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 35,
+    "Seguros de salud (ARS)": 36,
     "Regulación y gobierno": 15,
+    "Laboratorios": 12,
     "Seguros generales": 12,
-    "Laboratorios": 11,
     "Farmacia": 6
   },
   "por_tema": {
-    "Otros": 57,
+    "Otros": 59,
     "Regulación": 5,
     "Alertas sanitarias": 1,
     "Lanzamientos": 1,
@@ -43,7 +43,7 @@
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      25
+      26
     ],
     [
       "Pro Consumidor",
@@ -96,11 +96,11 @@
       8
     ],
     [
-      "El Día",
-      5
+      "Acento",
+      7
     ],
     [
-      "Acento",
+      "El Día",
       5
     ],
     [

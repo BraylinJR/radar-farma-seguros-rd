@@ -1,13 +1,13 @@
 {
   "corregidas": 0,
-  "descartadas": 1166,
+  "descartadas": 1174,
   "errores": 0,
-  "fin": "2026-12-25T02:15:02-04:00",
+  "fin": "2026-12-25T10:01:53-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 1,
-      "leidos": 1,
-      "nuevos": 0,
+      "descartados": 19,
+      "leidos": 21,
+      "nuevos": 2,
       "repetidos": 0
     },
     "arecoa": {
@@ -47,14 +47,14 @@
       "repetidos": 2
     },
     "diariolibre_portada": {
-      "descartados": 31,
-      "leidos": 32,
+      "descartados": 33,
+      "leidos": 34,
       "nuevos": 0,
       "repetidos": 1
     },
     "diariolibre_sitemap": {
-      "descartados": 411,
-      "leidos": 418,
+      "descartados": 410,
+      "leidos": 417,
       "nuevos": 0,
       "repetidos": 7
     },
@@ -77,10 +77,10 @@
       "repetidos": 10
     },
     "eldia": {
-      "descartados": 14,
+      "descartados": 15,
       "leidos": 15,
       "nuevos": 0,
-      "repetidos": 1
+      "repetidos": 0
     },
     "eldinero": {
       "descartados": 20,
@@ -101,8 +101,8 @@
       "repetidos": 0
     },
     "hoy_portada": {
-      "descartados": 71,
-      "leidos": 71,
+      "descartados": 76,
+      "leidos": 76,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -119,10 +119,10 @@
       "repetidos": 5
     },
     "listin_sitemap": {
-      "descartados": 232,
-      "leidos": 236,
+      "descartados": 214,
+      "leidos": 217,
       "nuevos": 0,
-      "repetidos": 4
+      "repetidos": 3
     },
     "ndigital": {
       "descartados": 14,
@@ -131,10 +131,10 @@
       "repetidos": 0
     },
     "noticiassin": {
-      "descartados": 9,
+      "descartados": 10,
       "leidos": 10,
       "nuevos": 0,
-      "repetidos": 1
+      "repetidos": 0
     },
     "panorama": {
       "descartados": 10,
@@ -179,8 +179,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-12-25T02:14:43-04:00",
-  "nuevas": 0,
-  "repetidas": 122,
-  "total_historial": 635
+  "inicio": "2026-12-25T10:01:37-04:00",
+  "nuevas": 2,
+  "repetidas": 119,
+  "total_historial": 637
 }
