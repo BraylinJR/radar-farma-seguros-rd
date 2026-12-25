@@ -1,16 +1,16 @@
 {
   "periodo": {
-    "inicio": "2026-12-17T00:00:00-04:00",
-    "fin": "2026-12-24T19:00:37-04:00",
-    "texto": "del 17 de diciembre de 2026 al 24 de diciembre de 2026"
+    "inicio": "2026-12-18T00:00:00-04:00",
+    "fin": "2026-12-25T02:15:05-04:00",
+    "texto": "del 18 de diciembre de 2026 al 25 de diciembre de 2026"
   },
-  "total": 75,
-  "de_medios": 70,
+  "total": 65,
+  "de_medios": 60,
   "de_organismos": 5,
   "por_prioridad": {
     "alta": 1,
-    "media": 50,
-    "baja": 24
+    "media": 45,
+    "baja": 19
   },
   "alta": [
     {
@@ -27,39 +27,38 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 39,
-    "Regulación y gobierno": 16,
-    "Laboratorios": 15,
-    "Seguros generales": 14,
-    "Farmacia": 7
+    "Seguros de salud (ARS)": 35,
+    "Regulación y gobierno": 15,
+    "Seguros generales": 12,
+    "Laboratorios": 11,
+    "Farmacia": 6
   },
   "por_tema": {
-    "Otros": 66,
+    "Otros": 57,
     "Regulación": 5,
     "Alertas sanitarias": 1,
     "Lanzamientos": 1,
-    "Resultados financieros": 1,
-    "Precios": 1
+    "Resultados financieros": 1
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      28
+      25
     ],
     [
       "Pro Consumidor",
-      7
+      6
     ],
     [
       "SISALRIL",
       5
     ],
     [
-      "ARS Humano",
-      4
+      "Colegio Médico Dominicano",
+      3
     ],
     [
-      "Colegio Médico Dominicano",
+      "ARS Humano",
       3
     ],
     [
@@ -86,43 +85,43 @@
   "medios_mas_activos": [
     [
       "Listín Diario",
-      16
+      13
     ],
     [
       "Diario Libre",
-      13
+      11
     ],
     [
       "Hoy",
       8
     ],
     [
-      "Acento",
-      6
-    ],
-    [
       "El Día",
       5
     ],
     [
-      "Revista Mercado",
+      "Acento",
       5
-    ],
-    [
-      "Panorama",
-      4
-    ],
-    [
-      "elDinero",
-      4
     ],
     [
       "Diario Salud",
       4
     ],
     [
+      "Revista Mercado",
+      4
+    ],
+    [
       "SISALRIL",
       4
+    ],
+    [
+      "Noticias SIN",
+      3
+    ],
+    [
+      "Panorama",
+      3
     ]
   ],
   "regulatorias": [

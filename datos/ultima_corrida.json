@@ -1,12 +1,12 @@
 {
   "corregidas": 0,
-  "descartadas": 1333,
+  "descartadas": 1166,
   "errores": 0,
-  "fin": "2026-12-24T19:00:33-04:00",
+  "fin": "2026-12-25T02:15:02-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 73,
-      "leidos": 73,
+      "descartados": 1,
+      "leidos": 1,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -35,10 +35,10 @@
       "repetidos": 0
     },
     "diariolibre_actualidad": {
-      "descartados": 29,
+      "descartados": 28,
       "leidos": 30,
       "nuevos": 0,
-      "repetidos": 1
+      "repetidos": 2
     },
     "diariolibre_economia": {
       "descartados": 28,
@@ -47,14 +47,14 @@
       "repetidos": 2
     },
     "diariolibre_portada": {
-      "descartados": 33,
-      "leidos": 35,
-      "nuevos": 2,
-      "repetidos": 0
+      "descartados": 31,
+      "leidos": 32,
+      "nuevos": 0,
+      "repetidos": 1
     },
     "diariolibre_sitemap": {
-      "descartados": 460,
-      "leidos": 467,
+      "descartados": 411,
+      "leidos": 418,
       "nuevos": 0,
       "repetidos": 7
     },
@@ -79,8 +79,8 @@
     "eldia": {
       "descartados": 14,
       "leidos": 15,
-      "nuevos": 1,
-      "repetidos": 0
+      "nuevos": 0,
+      "repetidos": 1
     },
     "eldinero": {
       "descartados": 20,
@@ -102,8 +102,8 @@
     },
     "hoy_portada": {
       "descartados": 71,
-      "leidos": 72,
-      "nuevos": 1,
+      "leidos": 71,
+      "nuevos": 0,
       "repetidos": 0
     },
     "listin_economia": {
@@ -115,14 +115,14 @@
     "listin_la_republica": {
       "descartados": 95,
       "leidos": 100,
-      "nuevos": 1,
-      "repetidos": 4
-    },
-    "listin_sitemap": {
-      "descartados": 276,
-      "leidos": 281,
       "nuevos": 0,
       "repetidos": 5
+    },
+    "listin_sitemap": {
+      "descartados": 232,
+      "leidos": 236,
+      "nuevos": 0,
+      "repetidos": 4
     },
     "ndigital": {
       "descartados": 14,
@@ -133,13 +133,13 @@
     "noticiassin": {
       "descartados": 9,
       "leidos": 10,
-      "nuevos": 1,
-      "repetidos": 0
+      "nuevos": 0,
+      "repetidos": 1
     },
     "panorama": {
-      "descartados": 9,
+      "descartados": 10,
       "leidos": 10,
-      "nuevos": 1,
+      "nuevos": 0,
       "repetidos": 0
     },
     "proconsumidor_noticias": {
@@ -179,8 +179,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-12-24T19:00:14-04:00",
-  "nuevas": 7,
-  "repetidas": 118,
+  "inicio": "2026-12-25T02:14:43-04:00",
+  "nuevas": 0,
+  "repetidas": 122,
   "total_historial": 635
 }
