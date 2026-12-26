@@ -1,56 +1,51 @@
 {
   "periodo": {
-    "inicio": "2026-12-18T00:00:00-04:00",
-    "fin": "2026-12-25T19:00:29-04:00",
-    "texto": "del 18 de diciembre de 2026 al 25 de diciembre de 2026"
+    "inicio": "2026-12-19T00:00:00-04:00",
+    "fin": "2026-12-26T02:03:09-04:00",
+    "texto": "del 19 de diciembre de 2026 al 26 de diciembre de 2026"
   },
-  "total": 69,
-  "de_medios": 64,
-  "de_organismos": 5,
+  "total": 55,
+  "de_medios": 53,
+  "de_organismos": 2,
   "por_prioridad": {
     "alta": 1,
-    "media": 48,
-    "baja": 20
+    "media": 38,
+    "baja": 16
   },
   "alta": [
     {
-      "id": "0ba265fcc8aa",
-      "titulo": "Luces y sombras de la Ley 87-01 a 25 años de su promulgación",
+      "id": "15048d0fe2f8",
+      "titulo": "Medicamento cubano NeuralCIM obtiene registro sanitario para tratar el Alzheimer",
       "medio": "Listín Diario",
-      "enlace": "https://listindiario.com/economia/20261218/luces-sombras-ley-87-01-25-anos-promulgacion_934194.html",
-      "fecha": "2026-12-18T00:00:00-04:00",
+      "enlace": "https://listindiario.com/la-vida/salud/20261225/medicamento-cubano-neuralcim-obtiene-registro-sanitario-tratar-alzheimer_935050.html",
+      "fecha": "2026-12-25T22:56:53-04:00",
       "precision": "dia",
       "tema": "Regulación",
       "tipo": "noticia",
       "prioridad": "alta",
-      "motivo": "Menciona Ley 87-01"
+      "motivo": "Menciona «registro sanitario»"
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 37,
-    "Regulación y gobierno": 15,
+    "Seguros de salud (ARS)": 28,
     "Laboratorios": 13,
-    "Seguros generales": 12,
-    "Farmacia": 6
+    "Regulación y gobierno": 9,
+    "Seguros generales": 9,
+    "Farmacia": 5
   },
   "por_tema": {
-    "Otros": 61,
+    "Otros": 48,
     "Regulación": 5,
     "Alertas sanitarias": 1,
-    "Lanzamientos": 1,
-    "Resultados financieros": 1
+    "Lanzamientos": 1
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      27
+      24
     ],
     [
       "Pro Consumidor",
-      6
-    ],
-    [
-      "SISALRIL",
       5
     ],
     [
@@ -58,11 +53,15 @@
       3
     ],
     [
-      "ARS Humano",
-      3
+      "Ministerio de Salud Pública",
+      2
     ],
     [
-      "Ministerio de Salud Pública",
+      "ARS Humano",
+      2
+    ],
+    [
+      "SISALRIL",
       2
     ],
     [
@@ -76,10 +75,6 @@
     [
       "Bayer",
       1
-    ],
-    [
-      "Superintendencia de Seguros",
-      1
     ]
   ],
   "medios_mas_activos": [
@@ -89,31 +84,19 @@
     ],
     [
       "Diario Libre",
-      12
-    ],
-    [
-      "Hoy",
-      8
+      9
     ],
     [
       "Acento",
-      7
+      6
+    ],
+    [
+      "Hoy",
+      6
     ],
     [
       "El Día",
       5
-    ],
-    [
-      "Diario Salud",
-      4
-    ],
-    [
-      "Revista Mercado",
-      4
-    ],
-    [
-      "SISALRIL",
-      4
     ],
     [
       "Noticias SIN",
@@ -122,6 +105,18 @@
     [
       "Panorama",
       3
+    ],
+    [
+      "elDinero",
+      2
+    ],
+    [
+      "Diario Salud",
+      2
+    ],
+    [
+      "Revista Mercado",
+      2
     ]
   ],
   "regulatorias": [
@@ -143,42 +138,6 @@
       "medio": "Pro Consumidor",
       "enlace": "https://proconsumidor.gob.do/pro-consumidor-reforzara-la-vigilancia-en-lechoneras-y-carnicerias-durante-la-navidad/",
       "fecha": "2026-12-21T10:08:55-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
-    },
-    {
-      "id": "6025fdda61a1",
-      "titulo": "SISALRIL presenta herramienta para consultar expedientes médicos desde una sola interfaz",
-      "medio": "SISALRIL",
-      "enlace": "https://www.sisalril.gob.do/sisalril-presenta-herramienta-para-consultar-expedientes-medicos-desde-una-sola-interfaz/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-presenta-herramienta-para-consultar-expedientes-medicos-desde-una-sola-interfaz",
-      "fecha": "2026-12-18T15:31:29-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
-    },
-    {
-      "id": "7ffe5979ee70",
-      "titulo": "SISALRIL y OGTIC orientan a líderes comunitarios en Punto GOB Occidental en SDO",
-      "medio": "SISALRIL",
-      "enlace": "https://www.sisalril.gob.do/sisalril-y-ogtic-orientan-a-lideres-comunitarios-en-punto-gob-occidental-en-sdo/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-y-ogtic-orientan-a-lideres-comunitarios-en-punto-gob-occidental-en-sdo",
-      "fecha": "2026-12-18T12:00:58-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
-    },
-    {
-      "id": "4dfd08a1fcbb",
-      "titulo": "SISALRIL apuesta por la interoperabilidad para supervisar la salud en tiempo real",
-      "medio": "SISALRIL",
-      "enlace": "https://www.sisalril.gob.do/sisalril-apuesta-por-la-interoperabilidad-para-supervisar-la-salud-en-tiempo-real/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-apuesta-por-la-interoperabilidad-para-supervisar-la-salud-en-tiempo-real",
-      "fecha": "2026-12-18T09:49:15-04:00",
       "precision": "dia",
       "tema": "Otros",
       "tipo": "noticia",
