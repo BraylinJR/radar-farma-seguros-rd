@@ -1,12 +1,12 @@
 {
   "corregidas": 0,
-  "descartadas": 1049,
+  "descartadas": 1033,
   "errores": 0,
-  "fin": "2026-12-26T02:03:06-04:00",
+  "fin": "2026-12-26T09:17:17-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 1,
-      "leidos": 1,
+      "descartados": 11,
+      "leidos": 11,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -29,10 +29,10 @@
       "repetidos": 10
     },
     "deultimominuto": {
-      "descartados": 9,
+      "descartados": 10,
       "leidos": 10,
       "nuevos": 0,
-      "repetidos": 1
+      "repetidos": 0
     },
     "diariolibre_actualidad": {
       "descartados": 28,
@@ -47,14 +47,14 @@
       "repetidos": 1
     },
     "diariolibre_portada": {
-      "descartados": 32,
-      "leidos": 33,
+      "descartados": 33,
+      "leidos": 34,
       "nuevos": 0,
       "repetidos": 1
     },
     "diariolibre_sitemap": {
-      "descartados": 358,
-      "leidos": 363,
+      "descartados": 340,
+      "leidos": 345,
       "nuevos": 0,
       "repetidos": 5
     },
@@ -101,8 +101,8 @@
       "repetidos": 0
     },
     "hoy_portada": {
-      "descartados": 72,
-      "leidos": 72,
+      "descartados": 71,
+      "leidos": 71,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -119,10 +119,10 @@
       "repetidos": 6
     },
     "listin_sitemap": {
-      "descartados": 165,
-      "leidos": 168,
-      "nuevos": 1,
-      "repetidos": 2
+      "descartados": 157,
+      "leidos": 160,
+      "nuevos": 0,
+      "repetidos": 3
     },
     "ndigital": {
       "descartados": 14,
@@ -155,9 +155,9 @@
       "repetidos": 10
     },
     "revistamercado": {
-      "descartados": 40,
+      "descartados": 39,
       "leidos": 40,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 0
     },
     "sis_documentos": {
@@ -179,8 +179,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-12-26T02:02:47-04:00",
+  "inicio": "2026-12-26T09:16:55-04:00",
   "nuevas": 1,
   "repetidas": 117,
-  "total_historial": 640
+  "total_historial": 641
 }

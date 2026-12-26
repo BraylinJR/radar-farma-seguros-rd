@@ -1,18 +1,30 @@
 {
   "periodo": {
     "inicio": "2026-12-19T00:00:00-04:00",
-    "fin": "2026-12-26T02:03:09-04:00",
+    "fin": "2026-12-26T09:17:19-04:00",
     "texto": "del 19 de diciembre de 2026 al 26 de diciembre de 2026"
   },
-  "total": 55,
-  "de_medios": 53,
+  "total": 56,
+  "de_medios": 54,
   "de_organismos": 2,
   "por_prioridad": {
-    "alta": 1,
+    "alta": 2,
     "media": 38,
     "baja": 16
   },
   "alta": [
+    {
+      "id": "964cfc2e07f1",
+      "titulo": "Cómo devolver un regalo de Navidad en RD: qué plazo da cada tienda y qué dice la ley si no sirve",
+      "medio": "Revista Mercado",
+      "enlace": "https://revistamercado.do/market-brief/finanzas/como-devolver-un-regalo-de-navidad-rd-plazo-por-tienda/",
+      "fecha": "2026-12-26T09:00:00-04:00",
+      "precision": "dia",
+      "tema": "Regulación",
+      "tipo": "noticia",
+      "prioridad": "alta",
+      "motivo": "Menciona Ley 358-05"
+    },
     {
       "id": "15048d0fe2f8",
       "titulo": "Medicamento cubano NeuralCIM obtiene registro sanitario para tratar el Alzheimer",
@@ -29,13 +41,13 @@
   "por_sector": {
     "Seguros de salud (ARS)": 28,
     "Laboratorios": 13,
-    "Regulación y gobierno": 9,
+    "Regulación y gobierno": 10,
     "Seguros generales": 9,
     "Farmacia": 5
   },
   "por_tema": {
     "Otros": 48,
-    "Regulación": 5,
+    "Regulación": 6,
     "Alertas sanitarias": 1,
     "Lanzamientos": 1
   },
@@ -46,7 +58,7 @@
     ],
     [
       "Pro Consumidor",
-      5
+      6
     ],
     [
       "Colegio Médico Dominicano",
@@ -99,6 +111,10 @@
       5
     ],
     [
+      "Revista Mercado",
+      3
+    ],
+    [
       "Noticias SIN",
       3
     ],
@@ -112,10 +128,6 @@
     ],
     [
       "Diario Salud",
-      2
-    ],
-    [
-      "Revista Mercado",
       2
     ]
   ],
