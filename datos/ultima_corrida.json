@@ -1,13 +1,13 @@
 {
   "corregidas": 0,
-  "descartadas": 1033,
+  "descartadas": 1026,
   "errores": 0,
-  "fin": "2026-12-26T09:17:17-04:00",
+  "fin": "2026-12-26T17:57:19-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 11,
-      "leidos": 11,
-      "nuevos": 0,
+      "descartados": 34,
+      "leidos": 35,
+      "nuevos": 1,
       "repetidos": 0
     },
     "arecoa": {
@@ -35,10 +35,10 @@
       "repetidos": 0
     },
     "diariolibre_actualidad": {
-      "descartados": 28,
+      "descartados": 29,
       "leidos": 30,
       "nuevos": 0,
-      "repetidos": 2
+      "repetidos": 1
     },
     "diariolibre_economia": {
       "descartados": 29,
@@ -47,16 +47,16 @@
       "repetidos": 1
     },
     "diariolibre_portada": {
-      "descartados": 33,
-      "leidos": 34,
+      "descartados": 41,
+      "leidos": 42,
       "nuevos": 0,
       "repetidos": 1
     },
     "diariolibre_sitemap": {
-      "descartados": 340,
-      "leidos": 345,
+      "descartados": 316,
+      "leidos": 320,
       "nuevos": 0,
-      "repetidos": 5
+      "repetidos": 4
     },
     "diariosalud": {
       "descartados": 14,
@@ -113,14 +113,14 @@
       "repetidos": 2
     },
     "listin_la_republica": {
-      "descartados": 94,
+      "descartados": 93,
       "leidos": 100,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 6
     },
     "listin_sitemap": {
-      "descartados": 157,
-      "leidos": 160,
+      "descartados": 144,
+      "leidos": 147,
       "nuevos": 0,
       "repetidos": 3
     },
@@ -155,10 +155,10 @@
       "repetidos": 10
     },
     "revistamercado": {
-      "descartados": 39,
+      "descartados": 38,
       "leidos": 40,
       "nuevos": 1,
-      "repetidos": 0
+      "repetidos": 1
     },
     "sis_documentos": {
       "descartados": 0,
@@ -179,8 +179,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-12-26T09:16:55-04:00",
-  "nuevas": 1,
-  "repetidas": 117,
-  "total_historial": 641
+  "inicio": "2026-12-26T17:56:56-04:00",
+  "nuevas": 3,
+  "repetidas": 116,
+  "total_historial": 644
 }
