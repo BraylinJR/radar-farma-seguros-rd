@@ -1,13 +1,13 @@
 {
   "corregidas": 0,
-  "descartadas": 1026,
+  "descartadas": 964,
   "errores": 0,
-  "fin": "2026-12-26T17:57:19-04:00",
+  "fin": "2026-12-27T01:53:41-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 34,
-      "leidos": 35,
-      "nuevos": 1,
+      "descartados": 1,
+      "leidos": 1,
+      "nuevos": 0,
       "repetidos": 0
     },
     "arecoa": {
@@ -35,9 +35,9 @@
       "repetidos": 0
     },
     "diariolibre_actualidad": {
-      "descartados": 29,
+      "descartados": 28,
       "leidos": 30,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 1
     },
     "diariolibre_economia": {
@@ -47,22 +47,22 @@
       "repetidos": 1
     },
     "diariolibre_portada": {
-      "descartados": 41,
-      "leidos": 42,
-      "nuevos": 0,
-      "repetidos": 1
+      "descartados": 39,
+      "leidos": 40,
+      "nuevos": 1,
+      "repetidos": 0
     },
     "diariolibre_sitemap": {
-      "descartados": 316,
-      "leidos": 320,
+      "descartados": 275,
+      "leidos": 281,
       "nuevos": 0,
-      "repetidos": 4
+      "repetidos": 6
     },
     "diariosalud": {
-      "descartados": 14,
+      "descartados": 15,
       "leidos": 16,
       "nuevos": 0,
-      "repetidos": 2
+      "repetidos": 1
     },
     "digemaps_alertas": {
       "descartados": 0,
@@ -101,8 +101,8 @@
       "repetidos": 0
     },
     "hoy_portada": {
-      "descartados": 71,
-      "leidos": 71,
+      "descartados": 72,
+      "leidos": 72,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -113,21 +113,21 @@
       "repetidos": 2
     },
     "listin_la_republica": {
-      "descartados": 93,
+      "descartados": 95,
       "leidos": 100,
-      "nuevos": 1,
-      "repetidos": 6
+      "nuevos": 0,
+      "repetidos": 5
     },
     "listin_sitemap": {
-      "descartados": 144,
-      "leidos": 147,
-      "nuevos": 0,
+      "descartados": 156,
+      "leidos": 160,
+      "nuevos": 1,
       "repetidos": 3
     },
     "ndigital": {
-      "descartados": 14,
+      "descartados": 13,
       "leidos": 14,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 0
     },
     "noticiassin": {
@@ -157,8 +157,8 @@
     "revistamercado": {
       "descartados": 38,
       "leidos": 40,
-      "nuevos": 1,
-      "repetidos": 1
+      "nuevos": 0,
+      "repetidos": 2
     },
     "sis_documentos": {
       "descartados": 0,
@@ -179,8 +179,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-12-26T17:56:56-04:00",
-  "nuevas": 3,
+  "inicio": "2026-12-27T01:53:23-04:00",
+  "nuevas": 4,
   "repetidas": 116,
-  "total_historial": 644
+  "total_historial": 648
 }
