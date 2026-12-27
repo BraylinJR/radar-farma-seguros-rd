@@ -1,12 +1,12 @@
 {
   "corregidas": 0,
-  "descartadas": 964,
+  "descartadas": 962,
   "errores": 0,
-  "fin": "2026-12-27T01:53:41-04:00",
+  "fin": "2026-12-27T09:28:41-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 1,
-      "leidos": 1,
+      "descartados": 9,
+      "leidos": 9,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -37,8 +37,8 @@
     "diariolibre_actualidad": {
       "descartados": 28,
       "leidos": 30,
-      "nuevos": 1,
-      "repetidos": 1
+      "nuevos": 0,
+      "repetidos": 2
     },
     "diariolibre_economia": {
       "descartados": 29,
@@ -47,14 +47,14 @@
       "repetidos": 1
     },
     "diariolibre_portada": {
-      "descartados": 39,
-      "leidos": 40,
-      "nuevos": 1,
-      "repetidos": 0
+      "descartados": 42,
+      "leidos": 43,
+      "nuevos": 0,
+      "repetidos": 1
     },
     "diariolibre_sitemap": {
-      "descartados": 275,
-      "leidos": 281,
+      "descartados": 272,
+      "leidos": 278,
       "nuevos": 0,
       "repetidos": 6
     },
@@ -101,8 +101,8 @@
       "repetidos": 0
     },
     "hoy_portada": {
-      "descartados": 72,
-      "leidos": 72,
+      "descartados": 71,
+      "leidos": 71,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -113,21 +113,21 @@
       "repetidos": 2
     },
     "listin_la_republica": {
-      "descartados": 95,
+      "descartados": 94,
       "leidos": 100,
       "nuevos": 0,
-      "repetidos": 5
+      "repetidos": 6
     },
     "listin_sitemap": {
-      "descartados": 156,
-      "leidos": 160,
-      "nuevos": 1,
-      "repetidos": 3
+      "descartados": 147,
+      "leidos": 151,
+      "nuevos": 0,
+      "repetidos": 4
     },
     "ndigital": {
-      "descartados": 13,
+      "descartados": 14,
       "leidos": 14,
-      "nuevos": 1,
+      "nuevos": 0,
       "repetidos": 0
     },
     "noticiassin": {
@@ -179,8 +179,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-12-27T01:53:23-04:00",
-  "nuevas": 4,
-  "repetidas": 116,
+  "inicio": "2026-12-27T09:28:17-04:00",
+  "nuevas": 0,
+  "repetidas": 120,
   "total_historial": 648
 }
