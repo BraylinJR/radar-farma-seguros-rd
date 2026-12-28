@@ -1,16 +1,16 @@
 {
   "periodo": {
     "inicio": "2026-12-21T00:00:00-04:00",
-    "fin": "2026-12-28T02:49:49-04:00",
+    "fin": "2026-12-28T18:35:21-04:00",
     "texto": "del 21 de diciembre de 2026 al 28 de diciembre de 2026"
   },
-  "total": 62,
-  "de_medios": 60,
-  "de_organismos": 2,
+  "total": 65,
+  "de_medios": 62,
+  "de_organismos": 3,
   "por_prioridad": {
     "alta": 2,
-    "media": 44,
-    "baja": 16
+    "media": 45,
+    "baja": 18
   },
   "alta": [
     {
@@ -39,14 +39,14 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 33,
-    "Laboratorios": 12,
-    "Regulación y gobierno": 11,
+    "Seguros de salud (ARS)": 34,
+    "Laboratorios": 14,
+    "Regulación y gobierno": 12,
     "Seguros generales": 9,
     "Farmacia": 4
   },
   "por_tema": {
-    "Otros": 54,
+    "Otros": 57,
     "Regulación": 6,
     "Alertas sanitarias": 1,
     "Lanzamientos": 1
@@ -61,6 +61,10 @@
       7
     ],
     [
+      "SISALRIL",
+      3
+    ],
+    [
       "Ministerio de Salud Pública",
       3
     ],
@@ -70,10 +74,6 @@
     ],
     [
       "ARS Humano",
-      2
-    ],
-    [
-      "SISALRIL",
       2
     ],
     [
@@ -119,19 +119,31 @@
       4
     ],
     [
+      "Diario Salud",
+      3
+    ],
+    [
       "Noticias SIN",
       3
     ],
     [
-      "N Digital",
-      2
-    ],
-    [
-      "elDinero",
+      "SISALRIL",
       2
     ]
   ],
   "regulatorias": [
+    {
+      "id": "222e99997659",
+      "titulo": "SISALRIL entrega alimentos y otros insumos al Hogar de Niños Casa de Luz",
+      "medio": "SISALRIL",
+      "enlace": "https://www.sisalril.gob.do/sisalril-entrega-alimentos-y-otros-insumos-al-hogar-de-ninos-casa-de-luz/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-entrega-alimentos-y-otros-insumos-al-hogar-de-ninos-casa-de-luz",
+      "fecha": "2026-12-28T15:47:34-04:00",
+      "precision": "dia",
+      "tema": "Otros",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
     {
       "id": "b8cb13f35b4a",
       "titulo": "SISALRIL automatiza el intercambio de datos del Seguro de Riesgos Laborales con el IDOPPRIL",

@@ -1,12 +1,12 @@
 {
   "corregidas": 0,
-  "descartadas": 967,
-  "errores": 1,
-  "fin": "2026-12-28T02:49:46-04:00",
+  "descartadas": 1142,
+  "errores": 0,
+  "fin": "2026-12-28T18:35:18-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 2,
-      "leidos": 2,
+      "descartados": 97,
+      "leidos": 97,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -29,16 +29,16 @@
       "repetidos": 10
     },
     "deultimominuto": {
-      "descartados": 10,
+      "descartados": 9,
       "leidos": 10,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 0
     },
     "diariolibre_actualidad": {
-      "descartados": 28,
+      "descartados": 30,
       "leidos": 30,
       "nuevos": 0,
-      "repetidos": 2
+      "repetidos": 0
     },
     "diariolibre_economia": {
       "descartados": 29,
@@ -47,22 +47,22 @@
       "repetidos": 1
     },
     "diariolibre_portada": {
-      "descartados": 32,
-      "leidos": 33,
+      "descartados": 46,
+      "leidos": 47,
       "nuevos": 0,
       "repetidos": 1
     },
     "diariolibre_sitemap": {
-      "descartados": 257,
-      "leidos": 261,
+      "descartados": 283,
+      "leidos": 286,
       "nuevos": 0,
-      "repetidos": 4
+      "repetidos": 3
     },
     "diariosalud": {
       "descartados": 15,
       "leidos": 16,
-      "nuevos": 0,
-      "repetidos": 1
+      "nuevos": 1,
+      "repetidos": 0
     },
     "digemaps_alertas": {
       "descartados": 0,
@@ -113,16 +113,16 @@
       "repetidos": 2
     },
     "listin_la_republica": {
-      "descartados": 95,
+      "descartados": 96,
       "leidos": 100,
       "nuevos": 0,
-      "repetidos": 5
+      "repetidos": 4
     },
     "listin_sitemap": {
-      "descartados": 183,
-      "leidos": 185,
+      "descartados": 219,
+      "leidos": 220,
       "nuevos": 0,
-      "repetidos": 2
+      "repetidos": 1
     },
     "ndigital": {
       "descartados": 14,
@@ -143,7 +143,10 @@
       "repetidos": 0
     },
     "proconsumidor_noticias": {
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='proconsumidor.gob.do', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='proconsumidor.gob.do', port=443) at 0x7fc4b828ed50>, 'Connection to proconsumidor.gob.do timed out. (connect timeout=30)'))"
+      "descartados": 0,
+      "leidos": 5,
+      "nuevos": 0,
+      "repetidos": 5
     },
     "promesecal_noticias": {
       "descartados": 0,
@@ -152,10 +155,10 @@
       "repetidos": 10
     },
     "revistamercado": {
-      "descartados": 38,
+      "descartados": 40,
       "leidos": 40,
       "nuevos": 0,
-      "repetidos": 2
+      "repetidos": 0
     },
     "sis_documentos": {
       "descartados": 0,
@@ -172,12 +175,12 @@
     "sisalril_noticias": {
       "descartados": 0,
       "leidos": 10,
-      "nuevos": 0,
-      "repetidos": 10
+      "nuevos": 1,
+      "repetidos": 9
     }
   },
-  "inicio": "2026-12-28T02:47:48-04:00",
-  "nuevas": 0,
-  "repetidas": 110,
-  "total_historial": 652
+  "inicio": "2026-12-28T18:34:57-04:00",
+  "nuevas": 3,
+  "repetidas": 106,
+  "total_historial": 655
 }
