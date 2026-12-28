@@ -1,16 +1,16 @@
 {
   "periodo": {
-    "inicio": "2026-12-20T00:00:00-04:00",
-    "fin": "2026-12-27T18:23:06-04:00",
-    "texto": "del 20 de diciembre de 2026 al 27 de diciembre de 2026"
+    "inicio": "2026-12-21T00:00:00-04:00",
+    "fin": "2026-12-28T02:49:49-04:00",
+    "texto": "del 21 de diciembre de 2026 al 28 de diciembre de 2026"
   },
-  "total": 64,
-  "de_medios": 62,
+  "total": 62,
+  "de_medios": 60,
   "de_organismos": 2,
   "por_prioridad": {
     "alta": 2,
     "media": 44,
-    "baja": 18
+    "baja": 16
   },
   "alta": [
     {
@@ -40,13 +40,13 @@
   ],
   "por_sector": {
     "Seguros de salud (ARS)": 33,
-    "Laboratorios": 14,
+    "Laboratorios": 12,
     "Regulación y gobierno": 11,
     "Seguros generales": 9,
-    "Farmacia": 6
+    "Farmacia": 4
   },
   "por_tema": {
-    "Otros": 56,
+    "Otros": 54,
     "Regulación": 6,
     "Alertas sanitarias": 1,
     "Lanzamientos": 1
@@ -92,7 +92,7 @@
   "medios_mas_activos": [
     [
       "Listín Diario",
-      15
+      13
     ],
     [
       "Diario Libre",
