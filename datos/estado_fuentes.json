@@ -3,8 +3,8 @@
     "activa": true,
     "categoria": "medio",
     "conteo_ultima_lectura": {
-      "descartados": 97,
-      "leidos": 97,
+      "descartados": 2,
+      "leidos": 2,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -13,8 +13,8 @@
     "mensaje_error": null,
     "nombre": "Acento",
     "tipo": "sitemap_noticias",
-    "ultima_lectura": "2026-12-28T18:35:12-04:00",
-    "ultimo_exito": "2026-12-28T18:35:12-04:00",
+    "ultima_lectura": "2026-12-29T03:16:53-04:00",
+    "ultimo_exito": "2026-12-29T03:16:53-04:00",
     "url": "https://acento.com.do/sitemaps/sitemaps-googlenews.xml"
   },
   "arecoa": {
@@ -31,9 +31,9 @@
     "mensaje_error": null,
     "nombre": "Arecoa",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:13-04:00",
+    "ultima_lectura": "2026-12-29T03:16:54-04:00",
     "ultimo_error": "2026-12-11T11:16:16-04:00",
-    "ultimo_exito": "2026-12-28T18:35:13-04:00",
+    "ultimo_exito": "2026-12-29T03:16:54-04:00",
     "url": "https://www.arecoa.com/feed/"
   },
   "bcrd_imae": {
@@ -50,8 +50,8 @@
     "mensaje_error": null,
     "nombre": "BCRD · Indicador Mensual de Actividad Económica (IMAE, base 2018)",
     "tipo": "datos_bcrd",
-    "ultima_lectura": "2026-12-28T18:35:18-04:00",
-    "ultimo_exito": "2026-12-28T18:35:18-04:00",
+    "ultima_lectura": "2026-12-29T03:16:59-04:00",
+    "ultimo_exito": "2026-12-29T03:16:59-04:00",
     "url": "https://cdn.bancentral.gov.do/documents/estadisticas/sector-real/documents/imae_2018.xlsx"
   },
   "bcrd_ipc": {
@@ -68,8 +68,8 @@
     "mensaje_error": null,
     "nombre": "BCRD · IPC general (base 2019-2020)",
     "tipo": "datos_bcrd",
-    "ultima_lectura": "2026-12-28T18:35:18-04:00",
-    "ultimo_exito": "2026-12-28T18:35:18-04:00",
+    "ultima_lectura": "2026-12-29T03:16:59-04:00",
+    "ultimo_exito": "2026-12-29T03:16:59-04:00",
     "url": "https://cdn.bancentral.gov.do/documents/estadisticas/precios/documents/ipc_base_2019-2020.xls"
   },
   "bcrd_ipc_grupos": {
@@ -86,8 +86,8 @@
     "mensaje_error": null,
     "nombre": "BCRD · IPC por grupos de bienes y servicios",
     "tipo": "datos_bcrd",
-    "ultima_lectura": "2026-12-28T18:35:18-04:00",
-    "ultimo_exito": "2026-12-28T18:35:18-04:00",
+    "ultima_lectura": "2026-12-29T03:16:59-04:00",
+    "ultimo_exito": "2026-12-29T03:16:59-04:00",
     "url": "https://cdn.bancentral.gov.do/documents/estadisticas/precios/documents/ipc_grupos_base_2019-2020.xls"
   },
   "bcrd_pib_sectores": {
@@ -104,8 +104,8 @@
     "mensaje_error": null,
     "nombre": "BCRD · PIB por sectores de origen (base 2018, trimestral)",
     "tipo": "datos_bcrd",
-    "ultima_lectura": "2026-12-28T18:35:18-04:00",
-    "ultimo_exito": "2026-12-28T18:35:18-04:00",
+    "ultima_lectura": "2026-12-29T03:16:59-04:00",
+    "ultimo_exito": "2026-12-29T03:16:59-04:00",
     "url": "https://cdn.bancentral.gov.do/documents/estadisticas/sector-real/documents/pib_origen_2018.xlsx"
   },
   "bcrd_tpm": {
@@ -122,8 +122,8 @@
     "mensaje_error": null,
     "nombre": "BCRD · Serie de la Tasa de Política Monetaria",
     "tipo": "datos_bcrd",
-    "ultima_lectura": "2026-12-28T18:35:18-04:00",
-    "ultimo_exito": "2026-12-28T18:35:18-04:00",
+    "ultima_lectura": "2026-12-29T03:16:59-04:00",
+    "ultimo_exito": "2026-12-29T03:16:59-04:00",
     "url": "https://cdn.bancentral.gov.do/documents/estadisticas/sector-monetario-y-financiero/documents/Serie_TPM.xlsx"
   },
   "cnss_normativas": {
@@ -140,9 +140,9 @@
     "mensaje_error": null,
     "nombre": "CNSS",
     "tipo": "html_documentos",
-    "ultima_lectura": "2026-12-28T18:35:04-04:00",
+    "ultima_lectura": "2026-12-29T03:16:46-04:00",
     "ultimo_error": "2026-12-24T10:05:44-04:00",
-    "ultimo_exito": "2026-12-28T18:35:04-04:00",
+    "ultimo_exito": "2026-12-29T03:16:46-04:00",
     "url": "https://cnss.gob.do/documentos/legal/normativas/"
   },
   "cnss_noticias": {
@@ -159,18 +159,18 @@
     "mensaje_error": null,
     "nombre": "CNSS",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:03-04:00",
+    "ultima_lectura": "2026-12-29T03:16:46-04:00",
     "ultimo_error": "2026-12-24T10:05:34-04:00",
-    "ultimo_exito": "2026-12-28T18:35:03-04:00",
+    "ultimo_exito": "2026-12-29T03:16:46-04:00",
     "url": "https://www.cnss.gob.do/feed/"
   },
   "deultimominuto": {
     "activa": true,
     "categoria": "medio",
     "conteo_ultima_lectura": {
-      "descartados": 9,
+      "descartados": 10,
       "leidos": 10,
-      "nuevos": 1,
+      "nuevos": 0,
       "repetidos": 0
     },
     "estado": "ok",
@@ -178,8 +178,8 @@
     "mensaje_error": null,
     "nombre": "De Último Minuto",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:16-04:00",
-    "ultimo_exito": "2026-12-28T18:35:16-04:00",
+    "ultima_lectura": "2026-12-29T03:16:56-04:00",
+    "ultimo_exito": "2026-12-29T03:16:56-04:00",
     "url": "https://www.deultimominuto.net/feed/"
   },
   "diariolibre_actualidad": {
@@ -196,8 +196,8 @@
     "mensaje_error": null,
     "nombre": "Diario Libre",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:09-04:00",
-    "ultimo_exito": "2026-12-28T18:35:09-04:00",
+    "ultima_lectura": "2026-12-29T03:16:51-04:00",
+    "ultimo_exito": "2026-12-29T03:16:51-04:00",
     "url": "https://www.diariolibre.com/rss/actualidad.xml"
   },
   "diariolibre_economia": {
@@ -214,35 +214,35 @@
     "mensaje_error": null,
     "nombre": "Diario Libre",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:09-04:00",
-    "ultimo_exito": "2026-12-28T18:35:09-04:00",
+    "ultima_lectura": "2026-12-29T03:16:51-04:00",
+    "ultimo_exito": "2026-12-29T03:16:51-04:00",
     "url": "https://www.diariolibre.com/rss/economia.xml"
   },
   "diariolibre_portada": {
     "activa": true,
     "categoria": "medio",
     "conteo_ultima_lectura": {
-      "descartados": 46,
-      "leidos": 47,
+      "descartados": 50,
+      "leidos": 50,
       "nuevos": 0,
-      "repetidos": 1
+      "repetidos": 0
     },
     "estado": "ok",
     "fallos_consecutivos": 0,
     "mensaje_error": null,
     "nombre": "Diario Libre",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:08-04:00",
+    "ultima_lectura": "2026-12-29T03:16:50-04:00",
     "ultimo_error": "2026-12-17T18:10:54-04:00",
-    "ultimo_exito": "2026-12-28T18:35:08-04:00",
+    "ultimo_exito": "2026-12-29T03:16:50-04:00",
     "url": "https://www.diariolibre.com/rss/portada.xml"
   },
   "diariolibre_sitemap": {
     "activa": true,
     "categoria": "medio",
     "conteo_ultima_lectura": {
-      "descartados": 283,
-      "leidos": 286,
+      "descartados": 329,
+      "leidos": 332,
       "nuevos": 0,
       "repetidos": 3
     },
@@ -251,8 +251,8 @@
     "mensaje_error": null,
     "nombre": "Diario Libre",
     "tipo": "sitemap_noticias",
-    "ultima_lectura": "2026-12-28T18:35:09-04:00",
-    "ultimo_exito": "2026-12-28T18:35:09-04:00",
+    "ultima_lectura": "2026-12-29T03:16:51-04:00",
+    "ultimo_exito": "2026-12-29T03:16:51-04:00",
     "url": "https://www.diariolibre.com/sitemapnews"
   },
   "diariosalud": {
@@ -261,16 +261,16 @@
     "conteo_ultima_lectura": {
       "descartados": 15,
       "leidos": 16,
-      "nuevos": 1,
-      "repetidos": 0
+      "nuevos": 0,
+      "repetidos": 1
     },
     "estado": "ok",
     "fallos_consecutivos": 0,
     "mensaje_error": null,
     "nombre": "Diario Salud",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:16-04:00",
-    "ultimo_exito": "2026-12-28T18:35:16-04:00",
+    "ultima_lectura": "2026-12-29T03:16:58-04:00",
+    "ultimo_exito": "2026-12-29T03:16:58-04:00",
     "url": "https://diariosalud.do/feed/"
   },
   "digemaps_alertas": {
@@ -287,8 +287,8 @@
     "mensaje_error": null,
     "nombre": "DIGEMAPS",
     "tipo": "html_documentos",
-    "ultima_lectura": "2026-12-28T18:35:01-04:00",
-    "ultimo_exito": "2026-12-28T18:35:01-04:00",
+    "ultima_lectura": "2026-12-29T03:16:44-04:00",
+    "ultimo_exito": "2026-12-29T03:16:44-04:00",
     "url": "https://digemaps.gob.do/alerta-sanitaria-de-seguridad/"
   },
   "digemaps_noticias": {
@@ -305,8 +305,8 @@
     "mensaje_error": null,
     "nombre": "DIGEMAPS",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:34:58-04:00",
-    "ultimo_exito": "2026-12-28T18:34:58-04:00",
+    "ultima_lectura": "2026-12-29T03:16:41-04:00",
+    "ultimo_exito": "2026-12-29T03:16:41-04:00",
     "url": "https://digemaps.gob.do/feed/"
   },
   "eldia": {
@@ -323,9 +323,9 @@
     "mensaje_error": null,
     "nombre": "El Día",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:11-04:00",
+    "ultima_lectura": "2026-12-29T03:16:52-04:00",
     "ultimo_error": "2026-11-30T04:34:40-04:00",
-    "ultimo_exito": "2026-12-28T18:35:11-04:00",
+    "ultimo_exito": "2026-12-29T03:16:52-04:00",
     "url": "https://eldia.com.do/feed/"
   },
   "eldinero": {
@@ -342,9 +342,9 @@
     "mensaje_error": null,
     "nombre": "elDinero",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:11-04:00",
+    "ultima_lectura": "2026-12-29T03:16:52-04:00",
     "ultimo_error": "2026-10-26T09:11:52-04:00",
-    "ultimo_exito": "2026-12-28T18:35:11-04:00",
+    "ultimo_exito": "2026-12-29T03:16:52-04:00",
     "url": "https://eldinero.com.do/feed/"
   },
   "elnuevodiario": {
@@ -361,9 +361,9 @@
     "mensaje_error": null,
     "nombre": "El Nuevo Diario",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:13-04:00",
+    "ultima_lectura": "2026-12-29T03:16:54-04:00",
     "ultimo_error": "2026-10-28T09:03:38-04:00",
-    "ultimo_exito": "2026-12-28T18:35:13-04:00",
+    "ultimo_exito": "2026-12-29T03:16:54-04:00",
     "url": "https://elnuevodiario.com.do/feed/"
   },
   "hoy_economia": {
@@ -380,16 +380,16 @@
     "mensaje_error": null,
     "nombre": "Hoy",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:12-04:00",
-    "ultimo_exito": "2026-12-28T18:35:12-04:00",
+    "ultima_lectura": "2026-12-29T03:16:53-04:00",
+    "ultimo_exito": "2026-12-29T03:16:53-04:00",
     "url": "https://hoy.com.do/rss/economia.xml"
   },
   "hoy_portada": {
     "activa": true,
     "categoria": "medio",
     "conteo_ultima_lectura": {
-      "descartados": 71,
-      "leidos": 71,
+      "descartados": 72,
+      "leidos": 72,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -398,8 +398,8 @@
     "mensaje_error": null,
     "nombre": "Hoy",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:12-04:00",
-    "ultimo_exito": "2026-12-28T18:35:12-04:00",
+    "ultima_lectura": "2026-12-29T03:16:53-04:00",
+    "ultimo_exito": "2026-12-29T03:16:53-04:00",
     "url": "https://hoy.com.do/rss/home.xml"
   },
   "listin_economia": {
@@ -416,8 +416,8 @@
     "mensaje_error": null,
     "nombre": "Listín Diario",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:10-04:00",
-    "ultimo_exito": "2026-12-28T18:35:10-04:00",
+    "ultima_lectura": "2026-12-29T03:16:52-04:00",
+    "ultimo_exito": "2026-12-29T03:16:52-04:00",
     "url": "https://listindiario.com/rss/economia.xml"
   },
   "listin_la_republica": {
@@ -434,26 +434,26 @@
     "mensaje_error": null,
     "nombre": "Listín Diario",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:10-04:00",
-    "ultimo_exito": "2026-12-28T18:35:10-04:00",
+    "ultima_lectura": "2026-12-29T03:16:52-04:00",
+    "ultimo_exito": "2026-12-29T03:16:52-04:00",
     "url": "https://listindiario.com/rss/la-republica.xml"
   },
   "listin_sitemap": {
     "activa": true,
     "categoria": "medio",
     "conteo_ultima_lectura": {
-      "descartados": 219,
-      "leidos": 220,
+      "descartados": 236,
+      "leidos": 236,
       "nuevos": 0,
-      "repetidos": 1
+      "repetidos": 0
     },
     "estado": "ok",
     "fallos_consecutivos": 0,
     "mensaje_error": null,
     "nombre": "Listín Diario",
     "tipo": "sitemap_noticias",
-    "ultima_lectura": "2026-12-28T18:35:10-04:00",
-    "ultimo_exito": "2026-12-28T18:35:10-04:00",
+    "ultima_lectura": "2026-12-29T03:16:52-04:00",
+    "ultimo_exito": "2026-12-29T03:16:52-04:00",
     "url": "https://listindiario.com/sitemap-google-news.xml"
   },
   "ndigital": {
@@ -470,9 +470,9 @@
     "mensaje_error": null,
     "nombre": "N Digital",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:12-04:00",
+    "ultima_lectura": "2026-12-29T03:16:53-04:00",
     "ultimo_error": "2026-11-13T02:52:02-04:00",
-    "ultimo_exito": "2026-12-28T18:35:12-04:00",
+    "ultimo_exito": "2026-12-29T03:16:53-04:00",
     "url": "https://n.com.do/feed/"
   },
   "noticiassin": {
@@ -489,9 +489,9 @@
     "mensaje_error": null,
     "nombre": "Noticias SIN",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:13-04:00",
+    "ultima_lectura": "2026-12-29T03:16:54-04:00",
     "ultimo_error": "2026-12-12T05:41:25-04:00",
-    "ultimo_exito": "2026-12-28T18:35:13-04:00",
+    "ultimo_exito": "2026-12-29T03:16:54-04:00",
     "url": "https://noticiassin.com/feed/"
   },
   "panorama": {
@@ -508,9 +508,9 @@
     "mensaje_error": null,
     "nombre": "Panorama",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:16-04:00",
+    "ultima_lectura": "2026-12-29T03:16:58-04:00",
     "ultimo_error": "2026-11-28T03:56:37-04:00",
-    "ultimo_exito": "2026-12-28T18:35:16-04:00",
+    "ultimo_exito": "2026-12-29T03:16:58-04:00",
     "url": "https://panorama.com.do/feed/"
   },
   "proconsumidor_noticias": {
@@ -527,9 +527,9 @@
     "mensaje_error": null,
     "nombre": "Pro Consumidor",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:04-04:00",
+    "ultima_lectura": "2026-12-29T03:16:47-04:00",
     "ultimo_error": "2026-12-28T02:47:53-04:00",
-    "ultimo_exito": "2026-12-28T18:35:04-04:00",
+    "ultimo_exito": "2026-12-29T03:16:47-04:00",
     "url": "https://proconsumidor.gob.do/feed/"
   },
   "promesecal_noticias": {
@@ -546,9 +546,9 @@
     "mensaje_error": null,
     "nombre": "Promese/Cal",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:06-04:00",
+    "ultima_lectura": "2026-12-29T03:16:48-04:00",
     "ultimo_error": "2026-12-22T19:13:51-04:00",
-    "ultimo_exito": "2026-12-28T18:35:06-04:00",
+    "ultimo_exito": "2026-12-29T03:16:48-04:00",
     "url": "https://www.promesecal.gob.do/feed/"
   },
   "revistamercado": {
@@ -565,8 +565,8 @@
     "mensaje_error": null,
     "nombre": "Revista Mercado",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:14-04:00",
-    "ultimo_exito": "2026-12-28T18:35:14-04:00",
+    "ultima_lectura": "2026-12-29T03:16:55-04:00",
+    "ultimo_exito": "2026-12-29T03:16:55-04:00",
     "url": "https://www.revistamercado.do/feed/"
   },
   "sis_documentos": {
@@ -583,8 +583,8 @@
     "mensaje_error": null,
     "nombre": "Superintendencia de Seguros",
     "tipo": "html_documentos",
-    "ultima_lectura": "2026-12-28T18:35:02-04:00",
-    "ultimo_exito": "2026-12-28T18:35:02-04:00",
+    "ultima_lectura": "2026-12-29T03:16:45-04:00",
+    "ultimo_exito": "2026-12-29T03:16:45-04:00",
     "url": "https://sis.gob.do/"
   },
   "sis_noticias": {
@@ -601,8 +601,8 @@
     "mensaje_error": null,
     "nombre": "Superintendencia de Seguros",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:35:02-04:00",
-    "ultimo_exito": "2026-12-28T18:35:02-04:00",
+    "ultima_lectura": "2026-12-29T03:16:45-04:00",
+    "ultimo_exito": "2026-12-29T03:16:45-04:00",
     "url": "https://sis.gob.do/feed/"
   },
   "sisalril_noticias": {
@@ -619,9 +619,9 @@
     "mensaje_error": null,
     "nombre": "SISALRIL",
     "tipo": "rss",
-    "ultima_lectura": "2026-12-28T18:34:57-04:00",
+    "ultima_lectura": "2026-12-29T03:16:40-04:00",
     "ultimo_error": "2026-12-17T09:17:11-04:00",
-    "ultimo_exito": "2026-12-28T18:34:57-04:00",
+    "ultimo_exito": "2026-12-29T03:16:40-04:00",
     "url": "https://www.sisalril.gob.do/feed/"
   }
 }
