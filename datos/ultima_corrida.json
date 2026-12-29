@@ -1,13 +1,13 @@
 {
   "corregidas": 0,
-  "descartadas": 1116,
+  "descartadas": 1252,
   "errores": 0,
-  "fin": "2026-12-29T03:16:59-04:00",
+  "fin": "2026-12-29T16:03:23-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 2,
-      "leidos": 2,
-      "nuevos": 0,
+      "descartados": 78,
+      "leidos": 79,
+      "nuevos": 1,
       "repetidos": 0
     },
     "arecoa": {
@@ -47,22 +47,22 @@
       "repetidos": 1
     },
     "diariolibre_portada": {
-      "descartados": 50,
-      "leidos": 50,
+      "descartados": 56,
+      "leidos": 56,
       "nuevos": 0,
       "repetidos": 0
     },
     "diariolibre_sitemap": {
-      "descartados": 329,
-      "leidos": 332,
+      "descartados": 383,
+      "leidos": 386,
       "nuevos": 0,
       "repetidos": 3
     },
     "diariosalud": {
       "descartados": 15,
       "leidos": 16,
-      "nuevos": 0,
-      "repetidos": 1
+      "nuevos": 1,
+      "repetidos": 0
     },
     "digemaps_alertas": {
       "descartados": 0,
@@ -102,8 +102,8 @@
     },
     "hoy_portada": {
       "descartados": 72,
-      "leidos": 72,
-      "nuevos": 0,
+      "leidos": 73,
+      "nuevos": 1,
       "repetidos": 0
     },
     "listin_economia": {
@@ -113,14 +113,14 @@
       "repetidos": 2
     },
     "listin_la_republica": {
-      "descartados": 96,
+      "descartados": 97,
       "leidos": 100,
       "nuevos": 0,
-      "repetidos": 4
+      "repetidos": 3
     },
     "listin_sitemap": {
-      "descartados": 236,
-      "leidos": 236,
+      "descartados": 237,
+      "leidos": 237,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -155,9 +155,9 @@
       "repetidos": 10
     },
     "revistamercado": {
-      "descartados": 40,
+      "descartados": 38,
       "leidos": 40,
-      "nuevos": 0,
+      "nuevos": 2,
       "repetidos": 0
     },
     "sis_documentos": {
@@ -175,12 +175,12 @@
     "sisalril_noticias": {
       "descartados": 0,
       "leidos": 10,
-      "nuevos": 1,
-      "repetidos": 9
+      "nuevos": 0,
+      "repetidos": 10
     }
   },
-  "inicio": "2026-12-29T03:16:40-04:00",
-  "nuevas": 1,
-  "repetidas": 105,
-  "total_historial": 656
+  "inicio": "2026-12-29T16:03:01-04:00",
+  "nuevas": 5,
+  "repetidas": 104,
+  "total_historial": 661
 }

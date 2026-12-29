@@ -1,18 +1,30 @@
 {
   "periodo": {
     "inicio": "2026-12-22T00:00:00-04:00",
-    "fin": "2026-12-29T03:17:01-04:00",
+    "fin": "2026-12-29T16:03:26-04:00",
     "texto": "del 22 de diciembre de 2026 al 29 de diciembre de 2026"
   },
-  "total": 57,
-  "de_medios": 55,
+  "total": 62,
+  "de_medios": 60,
   "de_organismos": 2,
   "por_prioridad": {
-    "alta": 2,
-    "media": 38,
-    "baja": 17
+    "alta": 3,
+    "media": 39,
+    "baja": 20
   },
   "alta": [
+    {
+      "id": "b387abb62f08",
+      "titulo": "Sin empleo después de los 57 años: cómo funciona la pensión por cesantía de la AFP y qué te exigen",
+      "medio": "Revista Mercado",
+      "enlace": "https://revistamercado.do/market-brief/finanzas/sin-empleo-despues-de-los-57-anos-como-funciona-la-pension-por-cesantia-de-la-afp-y-que-te-exigen/",
+      "fecha": "2026-12-29T10:38:36-04:00",
+      "precision": "dia",
+      "tema": "Regulación",
+      "tipo": "noticia",
+      "prioridad": "alta",
+      "motivo": "Menciona Ley 87-01"
+    },
     {
       "id": "964cfc2e07f1",
       "titulo": "Cómo devolver un regalo de Navidad en RD: qué plazo da cada tienda y qué dice la ley si no sirve",
@@ -39,22 +51,22 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 32,
-    "Laboratorios": 14,
-    "Regulación y gobierno": 9,
+    "Seguros de salud (ARS)": 33,
+    "Laboratorios": 17,
+    "Regulación y gobierno": 10,
     "Seguros generales": 7,
     "Farmacia": 3
   },
   "por_tema": {
-    "Otros": 51,
-    "Regulación": 4,
+    "Otros": 55,
+    "Regulación": 5,
     "Alertas sanitarias": 1,
     "Lanzamientos": 1
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      27
+      28
     ],
     [
       "Pro Consumidor",
@@ -77,6 +89,10 @@
       2
     ],
     [
+      "SIPEN",
+      1
+    ],
+    [
       "Servicio Nacional de Salud",
       1
     ]
@@ -92,23 +108,23 @@
     ],
     [
       "Acento",
+      7
+    ],
+    [
+      "Revista Mercado",
       6
     ],
     [
       "Hoy",
-      5
+      6
+    ],
+    [
+      "Diario Salud",
+      4
     ],
     [
       "Panorama",
       4
-    ],
-    [
-      "Revista Mercado",
-      4
-    ],
-    [
-      "Diario Salud",
-      3
     ],
     [
       "El Día",
