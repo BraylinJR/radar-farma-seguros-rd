@@ -1,16 +1,16 @@
 {
   "periodo": {
-    "inicio": "2026-12-22T00:00:00-04:00",
-    "fin": "2026-12-29T16:03:26-04:00",
-    "texto": "del 22 de diciembre de 2026 al 29 de diciembre de 2026"
+    "inicio": "2026-12-23T00:00:00-04:00",
+    "fin": "2026-12-30T02:42:18-04:00",
+    "texto": "del 23 de diciembre de 2026 al 30 de diciembre de 2026"
   },
-  "total": 62,
-  "de_medios": 60,
-  "de_organismos": 2,
+  "total": 55,
+  "de_medios": 54,
+  "de_organismos": 1,
   "por_prioridad": {
     "alta": 3,
-    "media": 39,
-    "baja": 20
+    "media": 30,
+    "baja": 22
   },
   "alta": [
     {
@@ -51,33 +51,23 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 33,
+    "Seguros de salud (ARS)": 28,
     "Laboratorios": 17,
-    "Regulación y gobierno": 10,
-    "Seguros generales": 7,
-    "Farmacia": 3
+    "Seguros generales": 6,
+    "Regulación y gobierno": 6,
+    "Farmacia": 2
   },
   "por_tema": {
-    "Otros": 55,
-    "Regulación": 5,
-    "Alertas sanitarias": 1,
-    "Lanzamientos": 1
+    "Otros": 52,
+    "Regulación": 3
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      28
+      25
     ],
     [
       "Pro Consumidor",
-      4
-    ],
-    [
-      "SISALRIL",
-      3
-    ],
-    [
-      "Ministerio de Salud Pública",
       3
     ],
     [
@@ -85,7 +75,7 @@
       3
     ],
     [
-      "ARS Humano",
+      "Ministerio de Salud Pública",
       2
     ],
     [
@@ -93,33 +83,41 @@
       1
     ],
     [
+      "SISALRIL",
+      1
+    ],
+    [
       "Servicio Nacional de Salud",
+      1
+    ],
+    [
+      "ARS Humano",
       1
     ]
   ],
   "medios_mas_activos": [
     [
-      "Diario Libre",
-      11
-    ],
-    [
       "Listín Diario",
       11
     ],
     [
-      "Acento",
-      7
+      "Diario Libre",
+      11
     ],
     [
-      "Revista Mercado",
-      6
+      "Acento",
+      5
     ],
     [
       "Hoy",
-      6
+      5
     ],
     [
-      "Diario Salud",
+      "Noticias SIN",
+      4
+    ],
+    [
+      "Revista Mercado",
       4
     ],
     [
@@ -127,15 +125,15 @@
       4
     ],
     [
-      "El Día",
+      "Diario Salud",
       3
     ],
     [
-      "Noticias SIN",
-      3
+      "N Digital",
+      2
     ],
     [
-      "SISALRIL",
+      "elDinero",
       2
     ]
   ],
@@ -146,18 +144,6 @@
       "medio": "SISALRIL",
       "enlace": "https://www.sisalril.gob.do/sisalril-entrega-alimentos-y-otros-insumos-al-hogar-de-ninos-casa-de-luz/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-entrega-alimentos-y-otros-insumos-al-hogar-de-ninos-casa-de-luz",
       "fecha": "2026-12-28T15:47:34-04:00",
-      "precision": "dia",
-      "tema": "Otros",
-      "tipo": "noticia",
-      "prioridad": "media",
-      "motivo": "Noticia del sector"
-    },
-    {
-      "id": "b8cb13f35b4a",
-      "titulo": "SISALRIL automatiza el intercambio de datos del Seguro de Riesgos Laborales con el IDOPPRIL",
-      "medio": "SISALRIL",
-      "enlace": "https://www.sisalril.gob.do/sisalril-automatiza-el-intercambio-de-datos-del-seguro-de-riesgos-laborales-con-el-idoppril/?utm_source=rss&utm_medium=rss&utm_campaign=sisalril-automatiza-el-intercambio-de-datos-del-seguro-de-riesgos-laborales-con-el-idoppril",
-      "fecha": "2026-12-22T11:30:04-04:00",
       "precision": "dia",
       "tema": "Otros",
       "tipo": "noticia",
