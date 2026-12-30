@@ -1,16 +1,16 @@
 {
   "periodo": {
     "inicio": "2026-12-23T00:00:00-04:00",
-    "fin": "2026-12-30T02:42:18-04:00",
+    "fin": "2026-12-30T15:38:56-04:00",
     "texto": "del 23 de diciembre de 2026 al 30 de diciembre de 2026"
   },
-  "total": 55,
-  "de_medios": 54,
-  "de_organismos": 1,
+  "total": 65,
+  "de_medios": 63,
+  "de_organismos": 2,
   "por_prioridad": {
     "alta": 3,
-    "media": 30,
-    "baja": 22
+    "media": 36,
+    "baja": 26
   },
   "alta": [
     {
@@ -51,36 +51,36 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 28,
-    "Laboratorios": 17,
+    "Seguros de salud (ARS)": 32,
+    "Laboratorios": 21,
+    "Regulación y gobierno": 8,
     "Seguros generales": 6,
-    "Regulación y gobierno": 6,
     "Farmacia": 2
   },
   "por_tema": {
-    "Otros": 52,
-    "Regulación": 3
+    "Otros": 61,
+    "Regulación": 4
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      25
+      29
     ],
     [
       "Pro Consumidor",
-      3
+      4
     ],
     [
       "Colegio Médico Dominicano",
       3
     ],
     [
-      "Ministerio de Salud Pública",
+      "SIPEN",
       2
     ],
     [
-      "SIPEN",
-      1
+      "Ministerio de Salud Pública",
+      2
     ],
     [
       "SISALRIL",
@@ -97,28 +97,28 @@
   ],
   "medios_mas_activos": [
     [
+      "Diario Libre",
+      14
+    ],
+    [
       "Listín Diario",
       11
     ],
     [
-      "Diario Libre",
-      11
+      "Acento",
+      7
     ],
     [
-      "Acento",
+      "Noticias SIN",
+      6
+    ],
+    [
+      "Revista Mercado",
       5
     ],
     [
       "Hoy",
       5
-    ],
-    [
-      "Noticias SIN",
-      4
-    ],
-    [
-      "Revista Mercado",
-      4
     ],
     [
       "Panorama",
@@ -129,15 +129,27 @@
       3
     ],
     [
-      "N Digital",
+      "De Último Minuto",
       2
     ],
     [
-      "elDinero",
+      "N Digital",
       2
     ]
   ],
   "regulatorias": [
+    {
+      "id": "906a26f00721",
+      "titulo": "Pro Consumidor amplía operativos para evitar ofertas engañosas y garantizar ventas seguras por el Día de Reyes",
+      "medio": "Pro Consumidor",
+      "enlace": "https://proconsumidor.gob.do/pro-consumidor-amplia-operativos-para-evitar-ofertas-enganosas-y-garantizar-ventas-seguras-por-el-dia-de-reyes/",
+      "fecha": "2026-12-30T10:05:21-04:00",
+      "precision": "dia",
+      "tema": "Regulación",
+      "tipo": "noticia",
+      "prioridad": "media",
+      "motivo": "Noticia del sector"
+    },
     {
       "id": "222e99997659",
       "titulo": "SISALRIL entrega alimentos y otros insumos al Hogar de Niños Casa de Luz",

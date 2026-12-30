@@ -1,13 +1,13 @@
 {
   "corregidas": 0,
-  "descartadas": 1233,
-  "errores": 1,
-  "fin": "2026-12-30T02:42:15-04:00",
+  "descartadas": 1342,
+  "errores": 0,
+  "fin": "2026-12-30T15:38:51-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 6,
-      "leidos": 6,
-      "nuevos": 0,
+      "descartados": 96,
+      "leidos": 98,
+      "nuevos": 2,
       "repetidos": 0
     },
     "arecoa": {
@@ -29,31 +29,34 @@
       "repetidos": 10
     },
     "deultimominuto": {
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.deultimominuto.net', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.deultimominuto.net', port=443) at 0x7fcb7d7074d0>, 'Connection to www.deultimominuto.net timed out. (connect timeout=30)'))"
-    },
-    "diariolibre_actualidad": {
-      "descartados": 27,
-      "leidos": 30,
-      "nuevos": 0,
-      "repetidos": 3
-    },
-    "diariolibre_economia": {
-      "descartados": 29,
-      "leidos": 30,
-      "nuevos": 0,
-      "repetidos": 1
-    },
-    "diariolibre_portada": {
-      "descartados": 41,
-      "leidos": 44,
-      "nuevos": 3,
+      "descartados": 9,
+      "leidos": 10,
+      "nuevos": 1,
       "repetidos": 0
     },
-    "diariolibre_sitemap": {
-      "descartados": 449,
-      "leidos": 453,
+    "diariolibre_actualidad": {
+      "descartados": 25,
+      "leidos": 30,
       "nuevos": 0,
-      "repetidos": 4
+      "repetidos": 5
+    },
+    "diariolibre_economia": {
+      "descartados": 30,
+      "leidos": 30,
+      "nuevos": 0,
+      "repetidos": 0
+    },
+    "diariolibre_portada": {
+      "descartados": 30,
+      "leidos": 34,
+      "nuevos": 3,
+      "repetidos": 1
+    },
+    "diariolibre_sitemap": {
+      "descartados": 469,
+      "leidos": 476,
+      "nuevos": 0,
+      "repetidos": 7
     },
     "diariosalud": {
       "descartados": 15,
@@ -82,8 +85,8 @@
     "eldinero": {
       "descartados": 19,
       "leidos": 20,
-      "nuevos": 1,
-      "repetidos": 0
+      "nuevos": 0,
+      "repetidos": 1
     },
     "elnuevodiario": {
       "descartados": 10,
@@ -98,8 +101,8 @@
       "repetidos": 0
     },
     "hoy_portada": {
-      "descartados": 73,
-      "leidos": 73,
+      "descartados": 77,
+      "leidos": 77,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -110,27 +113,27 @@
       "repetidos": 2
     },
     "listin_la_republica": {
-      "descartados": 93,
+      "descartados": 94,
       "leidos": 100,
-      "nuevos": 4,
-      "repetidos": 3
+      "nuevos": 0,
+      "repetidos": 6
     },
     "listin_sitemap": {
-      "descartados": 258,
-      "leidos": 262,
+      "descartados": 254,
+      "leidos": 258,
       "nuevos": 0,
       "repetidos": 4
     },
     "ndigital": {
-      "descartados": 12,
+      "descartados": 14,
       "leidos": 14,
-      "nuevos": 1,
-      "repetidos": 1
+      "nuevos": 0,
+      "repetidos": 0
     },
     "noticiassin": {
-      "descartados": 9,
+      "descartados": 8,
       "leidos": 10,
-      "nuevos": 1,
+      "nuevos": 2,
       "repetidos": 0
     },
     "panorama": {
@@ -142,8 +145,8 @@
     "proconsumidor_noticias": {
       "descartados": 0,
       "leidos": 5,
-      "nuevos": 0,
-      "repetidos": 5
+      "nuevos": 1,
+      "repetidos": 4
     },
     "promesecal_noticias": {
       "descartados": 0,
@@ -154,8 +157,8 @@
     "revistamercado": {
       "descartados": 39,
       "leidos": 40,
-      "nuevos": 0,
-      "repetidos": 1
+      "nuevos": 1,
+      "repetidos": 0
     },
     "sis_documentos": {
       "descartados": 0,
@@ -176,8 +179,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-12-30T02:40:16-04:00",
+  "inicio": "2026-12-30T15:38:29-04:00",
   "nuevas": 10,
-  "repetidas": 115,
-  "total_historial": 671
+  "repetidas": 121,
+  "total_historial": 681
 }

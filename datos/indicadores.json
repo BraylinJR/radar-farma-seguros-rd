@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T02:42:15-04:00",
+  "actualizado": "2026-12-30T15:38:52-04:00",
   "fuente": "Banco Central de la República Dominicana",
   "pagina_fuente": "https://www.bancentral.gov.do/a/d/2533-sector-real",
   "tarjetas": [
@@ -286,17 +286,13 @@
     {
       "id": "salud_actividad",
       "nombre": "Actividad salud (PIB real)",
-      "valor": 2.2,
+      "valor": 2.0,
       "decimales": 1,
-      "texto_valor": "2.2 %",
-      "periodo": "abr–jun 2026 · preliminar",
-      "comparacion": "Ene–mar 2026: 2.0 %",
-      "direccion": "sube",
+      "texto_valor": "2.0 %",
+      "periodo": "jul–sep 2026 · preliminar",
+      "comparacion": "Abr–jun 2026: 2.2 %",
+      "direccion": "baja",
       "serie": [
-        {
-          "etiqueta": "T3 2024",
-          "valor": 5.0
-        },
         {
           "etiqueta": "T4 2024",
           "valor": 2.7
@@ -324,6 +320,10 @@
         {
           "etiqueta": "T2 2026",
           "valor": 2.2
+        },
+        {
+          "etiqueta": "T3 2026",
+          "valor": 2.0
         }
       ],
       "fuente": {
