@@ -1,12 +1,12 @@
 {
   "corregidas": 0,
-  "descartadas": 1312,
-  "errores": 1,
-  "fin": "2026-12-31T15:56:15-04:00",
+  "descartadas": 1184,
+  "errores": 0,
+  "fin": "2027-01-01T03:04:35-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 94,
-      "leidos": 94,
+      "descartados": 4,
+      "leidos": 4,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -35,10 +35,10 @@
       "repetidos": 0
     },
     "diariolibre_actualidad": {
-      "descartados": 29,
+      "descartados": 30,
       "leidos": 30,
       "nuevos": 0,
-      "repetidos": 1
+      "repetidos": 0
     },
     "diariolibre_economia": {
       "descartados": 30,
@@ -47,22 +47,22 @@
       "repetidos": 0
     },
     "diariolibre_portada": {
-      "descartados": 34,
-      "leidos": 34,
+      "descartados": 38,
+      "leidos": 38,
       "nuevos": 0,
       "repetidos": 0
     },
     "diariolibre_sitemap": {
-      "descartados": 455,
-      "leidos": 462,
+      "descartados": 416,
+      "leidos": 423,
       "nuevos": 0,
       "repetidos": 7
     },
     "diariosalud": {
       "descartados": 15,
       "leidos": 16,
-      "nuevos": 1,
-      "repetidos": 0
+      "nuevos": 0,
+      "repetidos": 1
     },
     "digemaps_alertas": {
       "descartados": 0,
@@ -77,7 +77,10 @@
       "repetidos": 10
     },
     "eldia": {
-      "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://eldia.com.do/feed/"
+      "descartados": 15,
+      "leidos": 15,
+      "nuevos": 0,
+      "repetidos": 0
     },
     "eldinero": {
       "descartados": 20,
@@ -116,10 +119,10 @@
       "repetidos": 4
     },
     "listin_sitemap": {
-      "descartados": 245,
-      "leidos": 249,
+      "descartados": 225,
+      "leidos": 225,
       "nuevos": 0,
-      "repetidos": 4
+      "repetidos": 0
     },
     "ndigital": {
       "descartados": 14,
@@ -128,15 +131,15 @@
       "repetidos": 0
     },
     "noticiassin": {
-      "descartados": 10,
+      "descartados": 9,
       "leidos": 10,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 0
     },
     "panorama": {
-      "descartados": 8,
+      "descartados": 10,
       "leidos": 10,
-      "nuevos": 2,
+      "nuevos": 0,
       "repetidos": 0
     },
     "proconsumidor_noticias": {
@@ -176,8 +179,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2026-12-31T15:55:43-04:00",
-  "nuevas": 3,
-  "repetidas": 113,
-  "total_historial": 685
+  "inicio": "2027-01-01T03:04:14-04:00",
+  "nuevas": 1,
+  "repetidas": 109,
+  "total_historial": 686
 }
