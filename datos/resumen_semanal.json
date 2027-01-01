@@ -1,15 +1,15 @@
 {
   "periodo": {
     "inicio": "2026-12-25T00:00:00-04:00",
-    "fin": "2027-01-01T03:04:38-04:00",
+    "fin": "2027-01-01T15:56:56-04:00",
     "texto": "del 25 de diciembre de 2026 al 1 de enero de 2027"
   },
-  "total": 50,
-  "de_medios": 48,
+  "total": 52,
+  "de_medios": 50,
   "de_organismos": 2,
   "por_prioridad": {
     "alta": 3,
-    "media": 29,
+    "media": 31,
     "baja": 18
   },
   "alta": [
@@ -51,20 +51,20 @@
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 23,
+    "Seguros de salud (ARS)": 25,
     "Laboratorios": 17,
     "Regulación y gobierno": 9,
     "Seguros generales": 2,
     "Farmacia": 1
   },
   "por_tema": {
-    "Otros": 46,
+    "Otros": 48,
     "Regulación": 4
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      21
+      23
     ],
     [
       "Pro Consumidor",
@@ -105,16 +105,20 @@
       7
     ],
     [
+      "Noticias SIN",
+      5
+    ],
+    [
       "Revista Mercado",
       5
     ],
     [
-      "Noticias SIN",
+      "Panorama",
       4
     ],
     [
-      "Panorama",
-      4
+      "N Digital",
+      3
     ],
     [
       "Diario Salud",
@@ -122,10 +126,6 @@
     ],
     [
       "De Último Minuto",
-      2
-    ],
-    [
-      "N Digital",
       2
     ],
     [

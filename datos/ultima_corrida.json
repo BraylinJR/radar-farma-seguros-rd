@@ -1,12 +1,12 @@
 {
   "corregidas": 0,
-  "descartadas": 1184,
+  "descartadas": 1198,
   "errores": 0,
-  "fin": "2027-01-01T03:04:35-04:00",
+  "fin": "2027-01-01T15:56:53-04:00",
   "fuentes": {
     "acento_sitemap": {
-      "descartados": 4,
-      "leidos": 4,
+      "descartados": 86,
+      "leidos": 86,
       "nuevos": 0,
       "repetidos": 0
     },
@@ -47,14 +47,14 @@
       "repetidos": 0
     },
     "diariolibre_portada": {
-      "descartados": 38,
-      "leidos": 38,
+      "descartados": 27,
+      "leidos": 27,
       "nuevos": 0,
       "repetidos": 0
     },
     "diariolibre_sitemap": {
-      "descartados": 416,
-      "leidos": 423,
+      "descartados": 368,
+      "leidos": 375,
       "nuevos": 0,
       "repetidos": 7
     },
@@ -119,15 +119,15 @@
       "repetidos": 4
     },
     "listin_sitemap": {
-      "descartados": 225,
-      "leidos": 225,
+      "descartados": 217,
+      "leidos": 217,
       "nuevos": 0,
       "repetidos": 0
     },
     "ndigital": {
-      "descartados": 14,
+      "descartados": 13,
       "leidos": 14,
-      "nuevos": 0,
+      "nuevos": 1,
       "repetidos": 0
     },
     "noticiassin": {
@@ -179,8 +179,8 @@
       "repetidos": 10
     }
   },
-  "inicio": "2027-01-01T03:04:14-04:00",
-  "nuevas": 1,
+  "inicio": "2027-01-01T15:56:30-04:00",
+  "nuevas": 2,
   "repetidas": 109,
-  "total_historial": 686
+  "total_historial": 688
 }
