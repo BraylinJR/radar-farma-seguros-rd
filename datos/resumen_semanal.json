@@ -1,16 +1,16 @@
 {
   "periodo": {
-    "inicio": "2026-12-25T00:00:00-04:00",
-    "fin": "2027-01-01T15:56:56-04:00",
-    "texto": "del 25 de diciembre de 2026 al 1 de enero de 2027"
+    "inicio": "2026-12-26T00:00:00-04:00",
+    "fin": "2027-01-02T02:35:13-04:00",
+    "texto": "del 26 de diciembre de 2026 al 2 de enero de 2027"
   },
-  "total": 52,
-  "de_medios": 50,
+  "total": 47,
+  "de_medios": 45,
   "de_organismos": 2,
   "por_prioridad": {
-    "alta": 3,
-    "media": 31,
-    "baja": 18
+    "alta": 2,
+    "media": 28,
+    "baja": 17
   },
   "alta": [
     {
@@ -36,35 +36,23 @@
       "tipo": "noticia",
       "prioridad": "alta",
       "motivo": "Menciona Ley 358-05"
-    },
-    {
-      "id": "15048d0fe2f8",
-      "titulo": "Medicamento cubano NeuralCIM obtiene registro sanitario para tratar el Alzheimer",
-      "medio": "Listín Diario",
-      "enlace": "https://listindiario.com/la-vida/salud/20261225/medicamento-cubano-neuralcim-obtiene-registro-sanitario-tratar-alzheimer_935050.html",
-      "fecha": "2026-12-25T22:56:53-04:00",
-      "precision": "dia",
-      "tema": "Regulación",
-      "tipo": "noticia",
-      "prioridad": "alta",
-      "motivo": "Menciona «registro sanitario»"
     }
   ],
   "por_sector": {
-    "Seguros de salud (ARS)": 25,
-    "Laboratorios": 17,
-    "Regulación y gobierno": 9,
+    "Seguros de salud (ARS)": 23,
+    "Laboratorios": 14,
+    "Regulación y gobierno": 8,
     "Seguros generales": 2,
     "Farmacia": 1
   },
   "por_tema": {
-    "Otros": 48,
-    "Regulación": 4
+    "Otros": 44,
+    "Regulación": 3
   },
   "empresas_mas_mencionadas": [
     [
       "SeNaSa",
-      23
+      21
     ],
     [
       "Pro Consumidor",
@@ -72,10 +60,6 @@
     ],
     [
       "SIPEN",
-      2
-    ],
-    [
-      "Ministerio de Salud Pública",
       2
     ],
     [
@@ -87,6 +71,10 @@
       1
     ],
     [
+      "Ministerio de Salud Pública",
+      1
+    ],
+    [
       "Servicio Nacional de Salud",
       1
     ]
@@ -94,18 +82,18 @@
   "medios_mas_activos": [
     [
       "Diario Libre",
-      10
+      9
     ],
     [
       "Listín Diario",
-      8
-    ],
-    [
-      "Acento",
-      7
+      6
     ],
     [
       "Noticias SIN",
+      5
+    ],
+    [
+      "Acento",
       5
     ],
     [
